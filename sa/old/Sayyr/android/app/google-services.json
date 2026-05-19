@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "815526719977",
+    "project_id": "sayyr-8fa4d",
+    "storage_bucket": "sayyr-8fa4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815526719977:android:d3bd743c06f53083cd9b78",
+        "android_client_info": {
+          "package_name": "com.example.sayyr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "815526719977-0te6qpmrkq12qil58hcgmnav7jfga88r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sayyr",
+            "certificate_hash": "b33f9ef50b581672b203235a37ac57710c75f0b1"
+          }
+        },
+        {
+          "client_id": "815526719977-8hnakqg6v9d08dho0al64gskcuj9cobn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sayyr",
+            "certificate_hash": "0e8a43a3bbae8b4bdc6430b86890d89303fd21c8"
+          }
+        },
+        {
+          "client_id": "815526719977-eum1cnhvo5cd8d0f8sved6coedm4jk35.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sayyr",
+            "certificate_hash": "88d9ad9bf8222bfe7f3c154614d5e9c483aa1b90"
+          }
+        },
+        {
+          "client_id": "815526719977-2uie509gef5mbu7ddircddu53gi07471.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt57rmsqTE_zSCSVw0j_z6SaRImB7LTo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "815526719977-2uie509gef5mbu7ddircddu53gi07471.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "815526719977-gf9jqk0eg9554qvbjb43cajsld2sge5g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sayyr"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815526719977:android:fb4b29efe9c912f2cd9b78",
+        "android_client_info": {
+          "package_name": "com.sayyr.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "815526719977-carrlo5qrven1g313jgefjnsklko3bol.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sayyr.app",
+            "certificate_hash": "88d9ad9bf8222bfe7f3c154614d5e9c483aa1b90"
+          }
+        },
+        {
+          "client_id": "815526719977-j4e2phs1jloqs593t78ae4dikocpi7hg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sayyr.app",
+            "certificate_hash": "b33f9ef50b581672b203235a37ac57710c75f0b1"
+          }
+        },
+        {
+          "client_id": "815526719977-na65dnb36utc5q2fn7mnu8tpd0p04jo6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sayyr.app",
+            "certificate_hash": "0e8a43a3bbae8b4bdc6430b86890d89303fd21c8"
+          }
+        },
+        {
+          "client_id": "815526719977-2uie509gef5mbu7ddircddu53gi07471.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt57rmsqTE_zSCSVw0j_z6SaRImB7LTo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "815526719977-2uie509gef5mbu7ddircddu53gi07471.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "815526719977-gf9jqk0eg9554qvbjb43cajsld2sge5g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.sayyr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

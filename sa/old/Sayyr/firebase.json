@@ -1,0 +1,61 @@
+{
+  "functions": {
+    "predeploy": [
+      "npm --prefix \"$RESOURCE_DIR\" run build"
+    ],
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "sayyr-8fa4d",
+          "appId": "1:815526719977:android:d3bd743c06f53083cd9b78",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "sayyr-8fa4d",
+          "appId": "1:815526719977:ios:4eb9c455a70107ebcd9b78",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "sayyr-8fa4d",
+          "appId": "1:815526719977:ios:4eb9c455a70107ebcd9b78",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "sayyr-8fa4d",
+          "configurations": {
+            "android": "1:815526719977:android:d3bd743c06f53083cd9b78",
+            "ios": "1:815526719977:ios:4eb9c455a70107ebcd9b78",
+            "macos": "1:815526719977:ios:4eb9c455a70107ebcd9b78",
+            "web": "1:815526719977:web:34245eb102f1964fcd9b78",
+            "windows": "1:815526719977:web:2eea4112bc459141cd9b78"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

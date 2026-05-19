@@ -1,0 +1,34 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Products/Release-iphonesimulator/geocoding_ios/geocoding_ios.framework/geocoding_ios'
+relocations:
+  - { offset: 0x61FA8, size: 0x8, addend: 0x0, symName: _geocoding_iosVersionString, symObjAddr: 0x0, symBinAddr: 0x2AB8, symSize: 0x0 }
+  - { offset: 0x61FDD, size: 0x8, addend: 0x0, symName: _geocoding_iosVersionNumber, symObjAddr: 0x30, symBinAddr: 0x2AE8, symSize: 0x0 }
+  - { offset: 0x6201A, size: 0x8, addend: 0x0, symName: '-[CLPlacemark(CLPlacemarkExtensions) toPlacemarkDictionary]', symObjAddr: 0x0, symBinAddr: 0xD00, symSize: 0x4D8 }
+  - { offset: 0x62028, size: 0x8, addend: 0x0, symName: '-[CLPlacemark(CLPlacemarkExtensions) toPlacemarkDictionary]', symObjAddr: 0x0, symBinAddr: 0xD00, symSize: 0x4D8 }
+  - { offset: 0x6207F, size: 0x8, addend: 0x0, symName: '-[CLPlacemark(CLPlacemarkExtensions) toLocationDictionary]', symObjAddr: 0x4D8, symBinAddr: 0x11D8, symSize: 0x200 }
+  - { offset: 0x620C6, size: 0x8, addend: 0x0, symName: '+[CLPlacemark(CLPlacemarkExtensions) currentTimeInMilliSeconds:]', symObjAddr: 0x6D8, symBinAddr: 0x13D8, symSize: 0x24 }
+  - { offset: 0x621B3, size: 0x8, addend: 0x0, symName: '-[GeocodingHandler init]', symObjAddr: 0x0, symBinAddr: 0x13FC, symSize: 0x64 }
+  - { offset: 0x621E5, size: 0x8, addend: 0x0, symName: '-[GeocodingHandler init]', symObjAddr: 0x0, symBinAddr: 0x13FC, symSize: 0x64 }
+  - { offset: 0x6221C, size: 0x8, addend: 0x0, symName: '-[GeocodingHandler geocodeFromAddress:locale:success:failure:]', symObjAddr: 0x64, symBinAddr: 0x1460, symSize: 0xF8 }
+  - { offset: 0x622A3, size: 0x8, addend: 0x0, symName: '___62-[GeocodingHandler geocodeFromAddress:locale:success:failure:]_block_invoke', symObjAddr: 0x15C, symBinAddr: 0x1558, symSize: 0x1C }
+  - { offset: 0x6230E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40b, symObjAddr: 0x178, symBinAddr: 0x1574, symSize: 0x3C }
+  - { offset: 0x62337, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x1B4, symBinAddr: 0x15B0, symSize: 0x28 }
+  - { offset: 0x62356, size: 0x8, addend: 0x0, symName: '-[GeocodingHandler geocodeToAddress:locale:success:failure:]', symObjAddr: 0x1DC, symBinAddr: 0x15D8, symSize: 0xCC }
+  - { offset: 0x623C9, size: 0x8, addend: 0x0, symName: '___60-[GeocodingHandler geocodeToAddress:locale:success:failure:]_block_invoke', symObjAddr: 0x2A8, symBinAddr: 0x16A4, symSize: 0x1C }
+  - { offset: 0x62434, size: 0x8, addend: 0x0, symName: '+[GeocodingHandler completeGeocodingWith:error:success:failure:]', symObjAddr: 0x2C4, symBinAddr: 0x16C0, symSize: 0xF4 }
+  - { offset: 0x624ED, size: 0x8, addend: 0x0, symName: '+[GeocodingHandler languageCode:]', symObjAddr: 0x3B8, symBinAddr: 0x17B4, symSize: 0x8 }
+  - { offset: 0x62530, size: 0x8, addend: 0x0, symName: '-[GeocodingHandler .cxx_destruct]', symObjAddr: 0x3C0, symBinAddr: 0x17BC, symSize: 0xC }
+  - { offset: 0x62807, size: 0x8, addend: 0x0, symName: '+[GeocodingPlugin registerWithRegistrar:]', symObjAddr: 0x0, symBinAddr: 0x17C8, symSize: 0xA4 }
+  - { offset: 0x6282C, size: 0x8, addend: 0x0, symName: '+[GeocodingPlugin registerWithRegistrar:]', symObjAddr: 0x0, symBinAddr: 0x17C8, symSize: 0xA4 }
+  - { offset: 0x6288B, size: 0x8, addend: 0x0, symName: '-[GeocodingPlugin handleMethodCall:result:]', symObjAddr: 0xA4, symBinAddr: 0x186C, symSize: 0x388 }
+  - { offset: 0x62964, size: 0x8, addend: 0x0, symName: '___43-[GeocodingPlugin handleMethodCall:result:]_block_invoke', symObjAddr: 0x42C, symBinAddr: 0x1BF4, symSize: 0x4C }
+  - { offset: 0x629CA, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x478, symBinAddr: 0x1C40, symSize: 0x10 }
+  - { offset: 0x629F3, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x488, symBinAddr: 0x1C50, symSize: 0x8 }
+  - { offset: 0x62A12, size: 0x8, addend: 0x0, symName: '___43-[GeocodingPlugin handleMethodCall:result:]_block_invoke.8', symObjAddr: 0x490, symBinAddr: 0x1C58, symSize: 0x54 }
+  - { offset: 0x62A88, size: 0x8, addend: 0x0, symName: '___43-[GeocodingPlugin handleMethodCall:result:]_block_invoke.18', symObjAddr: 0x4E4, symBinAddr: 0x1CAC, symSize: 0x4C }
+  - { offset: 0x62AEE, size: 0x8, addend: 0x0, symName: '___43-[GeocodingPlugin handleMethodCall:result:]_block_invoke_2', symObjAddr: 0x530, symBinAddr: 0x1CF8, symSize: 0x54 }
+  - { offset: 0x62B64, size: 0x8, addend: 0x0, symName: '+[GeocodingPlugin parseLocale:]', symObjAddr: 0x584, symBinAddr: 0x1D4C, symSize: 0xA0 }
+  - { offset: 0x62BA7, size: 0x8, addend: 0x0, symName: '+[GeocodingPlugin toLocationResult:]', symObjAddr: 0x624, symBinAddr: 0x1DEC, symSize: 0x13C }
+  - { offset: 0x62C19, size: 0x8, addend: 0x0, symName: '+[GeocodingPlugin toPlacemarkResult:]', symObjAddr: 0x760, symBinAddr: 0x1F28, symSize: 0x13C }
+...

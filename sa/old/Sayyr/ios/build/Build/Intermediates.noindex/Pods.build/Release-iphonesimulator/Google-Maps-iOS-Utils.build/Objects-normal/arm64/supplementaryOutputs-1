@@ -1,0 +1,12 @@
+{
+  "/Users/abdulazizalasmari/Developer/Sayyr/ios/Pods/Google-Maps-iOS-Utils/Sources/GoogleMapsUtils/GeometryUtils/Internal/CartesianPoint.swift" : {
+    "abi-baseline-json" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/GoogleMapsUtils.abi.json",
+    "const-values" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/Google-Maps-iOS-Utils-primary.swiftconstvalues",
+    "dependencies" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/Google-Maps-iOS-Utils-primary.d",
+    "diagnostics" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/Google-Maps-iOS-Utils-primary.dia",
+    "objc-header" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/GoogleMapsUtils-Swift.h",
+    "swiftdoc" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/GoogleMapsUtils.swiftdoc",
+    "swiftmodule" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/GoogleMapsUtils.swiftmodule",
+    "swiftsourceinfo" : "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/Objects-normal/arm64/GoogleMapsUtils.swiftsourceinfo"
+  }
+}

@@ -1,0 +1,46 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Products/Release-iphonesimulator/share_plus/share_plus.framework/share_plus'
+relocations:
+  - { offset: 0x5FA77, size: 0x8, addend: 0x0, symName: _share_plusVersionString, symObjAddr: 0x0, symBinAddr: 0x3A30, symSize: 0x0 }
+  - { offset: 0x5FAAC, size: 0x8, addend: 0x0, symName: _share_plusVersionNumber, symObjAddr: 0x28, symBinAddr: 0x3A58, symSize: 0x0 }
+  - { offset: 0x5FAE9, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion initWithResult:]', symObjAddr: 0x0, symBinAddr: 0xDB0, symSize: 0x78 }
+  - { offset: 0x5FC70, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion initWithResult:]', symObjAddr: 0x0, symBinAddr: 0xDB0, symSize: 0x78 }
+  - { offset: 0x5FCB7, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion dealloc]', symObjAddr: 0x78, symBinAddr: 0xE28, symSize: 0xB4 }
+  - { offset: 0x5FD19, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion result]', symObjAddr: 0x12C, symBinAddr: 0xEDC, symSize: 0xC }
+  - { offset: 0x5FD50, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion setResult:]', symObjAddr: 0x138, symBinAddr: 0xEE8, symSize: 0x8 }
+  - { offset: 0x5FD8F, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion activityType]', symObjAddr: 0x140, symBinAddr: 0xEF0, symSize: 0xC }
+  - { offset: 0x5FDC6, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion setActivityType:]', symObjAddr: 0x14C, symBinAddr: 0xEFC, symSize: 0x8 }
+  - { offset: 0x5FE05, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion completed]', symObjAddr: 0x154, symBinAddr: 0xF04, symSize: 0xC }
+  - { offset: 0x5FE3C, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion setCompleted:]', symObjAddr: 0x160, symBinAddr: 0xF10, symSize: 0x8 }
+  - { offset: 0x5FE79, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessCompanion .cxx_destruct]', symObjAddr: 0x168, symBinAddr: 0xF18, symSize: 0x30 }
+  - { offset: 0x5FEAC, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessController companion]', symObjAddr: 0x198, symBinAddr: 0xF48, symSize: 0x10 }
+  - { offset: 0x5FEE3, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessController setCompanion:]', symObjAddr: 0x1A8, symBinAddr: 0xF58, symSize: 0xC }
+  - { offset: 0x5FF22, size: 0x8, addend: 0x0, symName: '-[UIActivityViewSuccessController .cxx_destruct]', symObjAddr: 0x1B4, symBinAddr: 0xF64, symSize: 0x14 }
+  - { offset: 0x5FF55, size: 0x8, addend: 0x0, symName: '-[SharePlusData init]', symObjAddr: 0x1C8, symBinAddr: 0xF78, symSize: 0x50 }
+  - { offset: 0x5FF90, size: 0x8, addend: 0x0, symName: '-[SharePlusData initWithSubject:text:]', symObjAddr: 0x218, symBinAddr: 0xFC8, symSize: 0xCC }
+  - { offset: 0x5FFE7, size: 0x8, addend: 0x0, symName: '-[SharePlusData initWithFile:mimeType:]', symObjAddr: 0x2E4, symBinAddr: 0x1094, symSize: 0xA4 }
+  - { offset: 0x6003E, size: 0x8, addend: 0x0, symName: '-[SharePlusData initWithFile:mimeType:subject:]', symObjAddr: 0x388, symBinAddr: 0x1138, symSize: 0xFC }
+  - { offset: 0x600A5, size: 0x8, addend: 0x0, symName: '-[SharePlusData activityViewControllerPlaceholderItem:]', symObjAddr: 0x484, symBinAddr: 0x1234, symSize: 0xC }
+  - { offset: 0x600E8, size: 0x8, addend: 0x0, symName: '-[SharePlusData activityViewController:itemForActivityType:]', symObjAddr: 0x490, symBinAddr: 0x1240, symSize: 0xD0 }
+  - { offset: 0x60166, size: 0x8, addend: 0x0, symName: '-[SharePlusData activityViewController:subjectForActivityType:]', symObjAddr: 0x560, symBinAddr: 0x1310, symSize: 0x28 }
+  - { offset: 0x601B5, size: 0x8, addend: 0x0, symName: '-[SharePlusData activityViewController:thumbnailImageForActivityType:suggestedSize:]', symObjAddr: 0x588, symBinAddr: 0x1338, symSize: 0xCC }
+  - { offset: 0x60228, size: 0x8, addend: 0x0, symName: '-[SharePlusData imageWithImage:scaledToSize:]', symObjAddr: 0x654, symBinAddr: 0x1404, symSize: 0x78 }
+  - { offset: 0x602DC, size: 0x8, addend: 0x0, symName: '-[SharePlusData activityViewControllerLinkMetadata:]', symObjAddr: 0x6CC, symBinAddr: 0x147C, symSize: 0x25C }
+  - { offset: 0x6037E, size: 0x8, addend: 0x0, symName: '-[SharePlusData subject]', symObjAddr: 0x928, symBinAddr: 0x16D8, symSize: 0x8 }
+  - { offset: 0x603B5, size: 0x8, addend: 0x0, symName: '-[SharePlusData text]', symObjAddr: 0x930, symBinAddr: 0x16E0, symSize: 0x8 }
+  - { offset: 0x603EC, size: 0x8, addend: 0x0, symName: '-[SharePlusData path]', symObjAddr: 0x938, symBinAddr: 0x16E8, symSize: 0x8 }
+  - { offset: 0x60423, size: 0x8, addend: 0x0, symName: '-[SharePlusData mimeType]', symObjAddr: 0x940, symBinAddr: 0x16F0, symSize: 0x8 }
+  - { offset: 0x6045A, size: 0x8, addend: 0x0, symName: '-[SharePlusData .cxx_destruct]', symObjAddr: 0x948, symBinAddr: 0x16F8, symSize: 0x48 }
+  - { offset: 0x6048D, size: 0x8, addend: 0x0, symName: '+[FPPSharePlusPlugin registerWithRegistrar:]', symObjAddr: 0x990, symBinAddr: 0x1740, symSize: 0xB4 }
+  - { offset: 0x604E0, size: 0x8, addend: 0x0, symName: '___44+[FPPSharePlusPlugin registerWithRegistrar:]_block_invoke', symObjAddr: 0xA44, symBinAddr: 0x17F4, symSize: 0x850 }
+  - { offset: 0x60806, size: 0x8, addend: 0x0, symName: _RootViewController, symObjAddr: 0x1B78, symBinAddr: 0x2928, symSize: 0x228 }
+  - { offset: 0x60885, size: 0x8, addend: 0x0, symName: _TopViewControllerForViewController, symObjAddr: 0x1294, symBinAddr: 0x2044, symSize: 0xBC }
+  - { offset: 0x608BE, size: 0x8, addend: 0x0, symName: '+[FPPSharePlusPlugin share:withSubject:withController:atSource:toResult:withResult:]', symObjAddr: 0x1350, symBinAddr: 0x2100, symSize: 0x360 }
+  - { offset: 0x60A57, size: 0x8, addend: 0x0, symName: '___84+[FPPSharePlusPlugin share:withSubject:withController:atSource:toResult:withResult:]_block_invoke', symObjAddr: 0x16B0, symBinAddr: 0x2460, symSize: 0x34 }
+  - { offset: 0x60AD1, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x16E4, symBinAddr: 0x2494, symSize: 0x8 }
+  - { offset: 0x60AF8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x16EC, symBinAddr: 0x249C, symSize: 0x8 }
+  - { offset: 0x60B17, size: 0x8, addend: 0x0, symName: '+[FPPSharePlusPlugin shareUri:withController:atSource:toResult:withResult:]', symObjAddr: 0x16F4, symBinAddr: 0x24A4, symSize: 0x130 }
+  - { offset: 0x60BAD, size: 0x8, addend: 0x0, symName: '+[FPPSharePlusPlugin shareText:subject:withController:atSource:toResult:withResult:]', symObjAddr: 0x1824, symBinAddr: 0x25D4, symSize: 0x15C }
+  - { offset: 0x60C54, size: 0x8, addend: 0x0, symName: '+[FPPSharePlusPlugin shareFiles:withMimeType:withSubject:withText:withController:atSource:toResult:withResult:]', symObjAddr: 0x1980, symBinAddr: 0x2730, symSize: 0x1F8 }
+...

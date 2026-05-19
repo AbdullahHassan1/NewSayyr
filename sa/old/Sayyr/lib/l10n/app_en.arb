@@ -1,0 +1,2860 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sayyr",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  
+  "account": "Account",
+  "@account": {
+    "description": "Account section header"
+  },
+  
+  "personalInfo": "Personal Information",
+  "@personalInfo": {
+    "description": "Personal information option"
+  },
+  
+  "personalInfoSubtitle": "Email and date of birth",
+  "@personalInfoSubtitle": {
+    "description": "Personal information subtitle"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language option"
+  },
+  
+  "languageSubtitle": "Choose app language",
+  "@languageSubtitle": {
+    "description": "Language selection subtitle"
+  },
+  
+  "support": "Support",
+  "@support": {
+    "description": "Support section header"
+  },
+  
+  "contactUs": "Contact Us",
+  "@contactUs": {
+    "description": "Contact us option"
+  },
+  
+  "signOut": "Sign Out",
+  "@signOut": {
+    "description": "Sign out button"
+  },
+  
+  "languageSelection": "Language Selection",
+  "@languageSelection": {
+    "description": "Language selection page title"
+  },
+  
+  "selectLanguage": "Choose the app language",
+  "@selectLanguage": {
+    "description": "Select app language instruction"
+  },
+  
+  "arabic": "العربية",
+  "@arabic": {
+    "description": "Arabic language name"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  
+  "currentLanguage": "Current Language",
+  "@currentLanguage": {
+    "description": "Current language label"
+  },
+  
+  "languageChanged": "Language changed successfully",
+  "@languageChanged": {
+    "description": "Language changed success message"
+  },
+  
+  "restartApp": "You may need to restart the app to see all changes",
+  "@restartApp": {
+    "description": "Restart app message"
+  },
+  
+  "themeSelection": "Theme Selection",
+  "@themeSelection": {
+    "description": "Theme selection page title"
+  },
+  
+  "selectTheme": "Choose the app theme",
+  "@selectTheme": {
+    "description": "Select app theme instruction"
+  },
+  
+  "lightTheme": "Light Theme",
+  "@lightTheme": {
+    "description": "Light theme name"
+  },
+  
+  "darkTheme": "Dark Theme",
+  "@darkTheme": {
+    "description": "Dark theme name"
+  },
+  
+  "systemTheme": "System Theme",
+  "@systemTheme": {
+    "description": "System theme name"
+  },
+  
+  "lightThemeDescription": "Bright theme comfortable for daytime",
+  "@lightThemeDescription": {
+    "description": "Light theme description"
+  },
+  
+  "darkThemeDescription": "Dark theme that's easy on the eyes at night",
+  "@darkThemeDescription": {
+    "description": "Dark theme description"
+  },
+  
+  "systemThemeDescription": "Follows your device's theme settings",
+  "@systemThemeDescription": {
+    "description": "System theme description"
+  },
+  
+  "currentTheme": "Current Theme",
+  "@currentTheme": {
+    "description": "Current theme label"
+  },
+  
+  "themeChanged": "Theme changed to",
+  "@themeChanged": {
+    "description": "Theme changed success message"
+  },
+  
+  "themeSelectionInfo": "The theme will be applied to all app screens immediately",
+  "@themeSelectionInfo": {
+    "description": "Theme selection information"
+  },
+  
+  "appearance": "Appearance",
+  "@appearance": {
+    "description": "Appearance section header"
+  },
+  
+  "appearanceSubtitle": "Choose app theme",
+  "@appearanceSubtitle": {
+    "description": "Appearance subtitle"
+  },
+  
+  "welcomeTitle": "Welcome to Sayyr",
+  "@welcomeTitle": {
+    "description": "Welcome screen title"
+  },
+  
+  "welcomeSubtitle": "Discover new places and share your experiences",
+  "@welcomeSubtitle": {
+    "description": "Welcome screen subtitle"
+  },
+  
+  "login": "Log In",
+  "@login": {
+    "description": "Login button text"
+  },
+  
+  "createAccount": "Create New Account",
+  "@createAccount": {
+    "description": "Create account button text"
+  },
+  
+  "username": "Username",
+  "@username": {
+    "description": "Username field label"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+  
+  "dontHaveAccount": "Don't have an account?",
+  "@dontHaveAccount": {
+    "description": "Don't have account question"
+  },
+  
+  "alreadyHaveAccount": "Already have an account?",
+  "@alreadyHaveAccount": {
+    "description": "Already have account question"
+  },
+  
+  "signup": "Sign Up",
+  "@signup": {
+    "description": "Sign up button text"
+  },
+  
+  "orContinueWith": "Or continue with",
+  "@orContinueWith": {
+    "description": "Divider text for social login"
+  },
+  
+  "continueWithGoogle": "Continue with Google",
+  "@continueWithGoogle": {
+    "description": "Google login button"
+  },
+  
+  "agreeToTerms": "By signing up, you agree to our",
+  "@agreeToTerms": {
+    "description": "Terms agreement text"
+  },
+  
+  "termsAndConditions": "Terms and Conditions",
+  "@termsAndConditions": {
+    "description": "Terms and conditions link"
+  },
+  
+  "and": "and",
+  "@and": {
+    "description": "Conjunction word"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  
+  "verifying": "Verifying...",
+  "@verifying": {
+    "description": "Verifying loading message"
+  },
+  
+  "usernameAlreadyExists": "Username already exists",
+  "@usernameAlreadyExists": {
+    "description": "Username exists error"
+  },
+  
+  "usernameTooLong": "Username is too long",
+  "@usernameTooLong": {
+    "description": "Username too long error"
+  },
+  
+  "usernameAvailable": "Username available",
+  "@usernameAvailable": {
+    "description": "Username available success"
+  },
+  
+  "usernameMinLength": "Username must be at least 3 characters",
+  "@usernameMinLength": {
+    "description": "Username minimum length error"
+  },
+  
+  "name": "Name",
+  "@name": {
+    "description": "Name field label"
+  },
+  
+  "nameTooLong": "Name is too long",
+  "@nameTooLong": {
+    "description": "Name too long error"
+  },
+  
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile screen title"
+  },
+  
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile button/screen title"
+  },
+  
+  "saveProfile": "Save Profile",
+  "@saveProfile": {
+    "description": "Save profile button"
+  },
+  
+  "profileSavedSuccessfully": "Profile saved successfully",
+  "@profileSavedSuccessfully": {
+    "description": "Profile saved success message"
+  },
+  
+  "photoGallery": "Photo Gallery",
+  "@photoGallery": {
+    "description": "Photo gallery option"
+  },
+  
+  "camera": "Camera",
+  "@camera": {
+    "description": "Camera option"
+  },
+  
+  "removePhoto": "Remove Photo",
+  "@removePhoto": {
+    "description": "Remove photo option"
+  },
+  
+  "imageTooLarge": "Image is too large ({size}). Maximum is {maxSize}.",
+  "@imageTooLarge": {
+    "description": "Image too large error",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "maxSize": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button"
+  },
+  
+  "permissionDenied": "Permission to {source} was not granted",
+  "@permissionDenied": {
+    "description": "Permission denied error",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "settingsAction": "Settings",
+  "@settingsAction": {
+    "description": "Settings action button"
+  },
+  
+  "errorOccurred": "An error occurred: {message}",
+  "@errorOccurred": {
+    "description": "Generic error message",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "profilePhotoRemoved": "Profile photo removed",
+  "@profilePhotoRemoved": {
+    "description": "Photo removed message"
+  },
+  
+  "undo": "Undo",
+  "@undo": {
+    "description": "Undo action"
+  },
+  
+  "gender": "Gender",
+  "@gender": {
+    "description": "Gender field label"
+  },
+  
+  "male": "Male",
+  "@male": {
+    "description": "Male gender option"
+  },
+  
+  "female": "Female",
+  "@female": {
+    "description": "Female gender option"
+  },
+  
+  "preferNotToSay": "Prefer not to say",
+  "@preferNotToSay": {
+    "description": "Prefer not to say gender option"
+  },
+  
+  "selectGender": "Select Gender",
+  "@selectGender": {
+    "description": "Select gender prompt"
+  },
+  
+  "dateOfBirth": "Date of Birth",
+  "@dateOfBirth": {
+    "description": "Date of birth field"
+  },
+  
+  "explore": "Explore",
+  "@explore": {
+    "description": "Explore tab/section"
+  },
+  
+  "search": "Search",
+  "@search": {
+    "description": "Search tab/section"
+  },
+  
+  "plans": "Plans",
+  "@plans": {
+    "description": "Plans tab/section"
+  },
+  
+  "collections": "Collections",
+  "@collections": {
+    "description": "Collections tab/section"
+  },
+  
+  "yourPlans": "Your Plans",
+  "@yourPlans": {
+    "description": "Your plans title"
+  },
+  
+  "yourCollections": "Your Collections",
+  "@yourCollections": {
+    "description": "Your collections title"
+  },
+  
+  "interests": "Interests",
+  "@interests": {
+    "description": "Interests section title"
+  },
+  
+  "selectInterests": "Select Your Interests",
+  "@selectInterests": {
+    "description": "Select interests instruction"
+  },
+  
+  "selectInterestsSubtitle": "Choose at least 3 interests to help us personalize your experience",
+  "@selectInterestsSubtitle": {
+    "description": "Select interests subtitle"
+  },
+  
+  "continueButton": "Continue",
+  "@continueButton": {
+    "description": "Continue button"
+  },
+  
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button"
+  },
+  
+  "creatingAccount": "Creating account...",
+  "@creatingAccount": {
+    "description": "Creating account loading message"
+  },
+  
+  "whatIsFavoriteSport": "What is your favorite sport?",
+  "@whatIsFavoriteSport": {
+    "description": "Favorite sport question"
+  },
+  
+  "whatIsFavoriteCuisine": "What is your favorite cuisine?",
+  "@whatIsFavoriteCuisine": {
+    "description": "Favorite cuisine question"
+  },
+  
+  "whatAreFavoriteTeams": "What are your favorite teams?",
+  "@whatAreFavoriteTeams": {
+    "description": "Favorite teams question"
+  },
+  
+  "whatAreCulturalInterests": "What are your cultural interests?",
+  "@whatAreCulturalInterests": {
+    "description": "Cultural interests question"
+  },
+  
+  "loadingError": "An error occurred while loading data",
+  "@loadingError": {
+    "description": "Loading error message"
+  },
+  
+  "dateOfBirthUpdated": "Date of birth updated successfully",
+  "@dateOfBirthUpdated": {
+    "description": "Date of birth updated message"
+  },
+  
+  "updateDateOfBirthError": "An error occurred while updating date of birth",
+  "@updateDateOfBirthError": {
+    "description": "Update date of birth error"
+  },
+  
+  "createNewPlan": "Create New Plan",
+  "@createNewPlan": {
+    "description": "Create new plan button"
+  },
+  
+  "planName": "Plan Name",
+  "@planName": {
+    "description": "Plan name field"
+  },
+  
+  "enterPlanName": "Enter plan name",
+  "@enterPlanName": {
+    "description": "Enter plan name hint"
+  },
+  
+  "pleaseEnterPlanName": "Please enter a plan name",
+  "@pleaseEnterPlanName": {
+    "description": "Please enter plan name validation"
+  },
+  
+  "create": "Create",
+  "@create": {
+    "description": "Create button"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "addDestination": "Add Destination",
+  "@addDestination": {
+    "description": "Add destination button"
+  },
+  
+  "noDestinations": "No destinations added yet",
+  "@noDestinations": {
+    "description": "No destinations message"
+  },
+  
+  "noCurrentPlans": "No current plans",
+  "@noCurrentPlans": {
+    "description": "No current plans message"
+  },
+  
+  "createNewCollection": "Create New Collection",
+  "@createNewCollection": {
+    "description": "Create new collection button"
+  },
+  
+  "collectionName": "Collection Name",
+  "@collectionName": {
+    "description": "Collection name field"
+  },
+  
+  "enterCollectionName": "Enter collection name",
+  "@enterCollectionName": {
+    "description": "Enter collection name hint"
+  },
+  
+  "selectIcon": "Select Icon",
+  "@selectIcon": {
+    "description": "Select icon instruction"
+  },
+  
+  "addToCollection": "Add to Collection",
+  "@addToCollection": {
+    "description": "Add to collection button"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button"
+  },
+  
+  "share": "Share",
+  "@share": {
+    "description": "Share button"
+  },
+  
+  "favorites": "Favorites",
+  "@favorites": {
+    "description": "Favorites section"
+  },
+  
+  "addToFavorites": "Add to Favorites",
+  "@addToFavorites": {
+    "description": "Add to favorites action"
+  },
+  
+  "removeFromFavorites": "Remove from Favorites",
+  "@removeFromFavorites": {
+    "description": "Remove from favorites action"
+  },
+  
+  "searchDestinations": "Search destinations",
+  "@searchDestinations": {
+    "description": "Search destinations hint"
+  },
+  
+  "nearbyPlaces": "Nearby Places",
+  "@nearbyPlaces": {
+    "description": "Nearby places section"
+  },
+  
+  "topRated": "Top Rated",
+  "@topRated": {
+    "description": "Top rated section"
+  },
+  
+  "recommended": "Recommended",
+  "@recommended": {
+    "description": "Recommended section"
+  },
+  
+  "categories": "Categories",
+  "@categories": {
+    "description": "Categories section"
+  },
+  
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  
+  "noResults": "No results found",
+  "@noResults": {
+    "description": "No results message"
+  },
+  
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Try again button"
+  },
+  
+  "getDirections": "Get Directions",
+  "@getDirections": {
+    "description": "Get directions button"
+  },
+  
+  "openingHours": "Opening Hours",
+  "@openingHours": {
+    "description": "Opening hours label"
+  },
+  
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number label"
+  },
+  
+  "website": "Website",
+  "@website": {
+    "description": "Website label"
+  },
+  
+  "address": "Address",
+  "@address": {
+    "description": "Address label"
+  },
+  
+  "rating": "Rating",
+  "@rating": {
+    "description": "Rating label"
+  },
+  
+  "reviews": "Reviews",
+  "@reviews": {
+    "description": "Reviews label"
+  },
+  
+  "photos": "Photos",
+  "@photos": {
+    "description": "Photos label"
+  },
+  
+  "description": "Description",
+  "@description": {
+    "description": "Description label"
+  },
+  
+  "overview": "Overview",
+  "@overview": {
+    "description": "Overview label"
+  },
+  
+  "details": "Details",
+  "@details": {
+    "description": "Details label"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location label"
+  },
+  
+  "selectLocation": "Select Location",
+  "@selectLocation": {
+    "description": "Select location button"
+  },
+  
+  "currentLocation": "Current Location",
+  "@currentLocation": {
+    "description": "Current location option"
+  },
+  
+  "searchLocation": "Search for a location",
+  "@searchLocation": {
+    "description": "Search location hint"
+  },
+  
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button"
+  },
+  
+  "back": "Back",
+  "@back": {
+    "description": "Back button"
+  },
+  
+  "next": "Next",
+  "@next": {
+    "description": "Next button"
+  },
+  
+  "done": "Done",
+  "@done": {
+    "description": "Done button"
+  },
+  
+  "close": "Close",
+  "@close": {
+    "description": "Close button"
+  },
+  
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button"
+  },
+  
+  "no": "No",
+  "@no": {
+    "description": "No button"
+  },
+  
+  "areYouSure": "Are you sure?",
+  "@areYouSure": {
+    "description": "Confirmation question"
+  },
+  
+  "deleteConfirmation": "Are you sure you want to delete this?",
+  "@deleteConfirmation": {
+    "description": "Delete confirmation message"
+  },
+  
+  "distance": "Distance",
+  "@distance": {
+    "description": "Distance label"
+  },
+  
+  "duration": "Duration",
+  "@duration": {
+    "description": "Duration label"
+  },
+  
+  "route": "Route",
+  "@route": {
+    "description": "Route label"
+  },
+  
+  "start": "Start",
+  "@start": {
+    "description": "Start button"
+  },
+  
+  "end": "End",
+  "@end": {
+    "description": "End label"
+  },
+  
+  "stops": "Stops",
+  "@stops": {
+    "description": "Stops label"
+  },
+  
+  "noPlans": "No plans yet",
+  "@noPlans": {
+    "description": "No plans message"
+  },
+  
+  "noCollections": "No collections yet",
+  "@noCollections": {
+    "description": "No collections message"
+  },
+  
+  "createYourFirstPlan": "Create your first plan",
+  "@createYourFirstPlan": {
+    "description": "Create first plan prompt"
+  },
+  
+  "createYourFirstCollection": "Create your first collection",
+  "@createYourFirstCollection": {
+    "description": "Create first collection prompt"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button"
+  },
+  
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation"
+  },
+  
+  "open": "Open",
+  "@open": {
+    "description": "Open status"
+  },
+  
+  "closed": "Closed",
+  "@closed": {
+    "description": "Closed status"
+  },
+  
+  "closingSoon": "Closing soon",
+  "@closingSoon": {
+    "description": "Closing soon status"
+  },
+  
+  "openingSoon": "Opening soon",
+  "@openingSoon": {
+    "description": "Opening soon status"
+  },
+  
+  "allDay": "All day",
+  "@allDay": {
+    "description": "All day label"
+  },
+  
+  "notAvailable": "Not available",
+  "@notAvailable": {
+    "description": "Not available message"
+  },
+  
+  "filters": "Filters",
+  "@filters": {
+    "description": "Filters button"
+  },
+  
+  "sortBy": "Sort by",
+  "@sortBy": {
+    "description": "Sort by label"
+  },
+  
+  "sortByDistance": "Distance",
+  "@sortByDistance": {
+    "description": "Sort by distance option"
+  },
+  
+  "sortByRating": "Rating",
+  "@sortByRating": {
+    "description": "Sort by rating option"
+  },
+  
+  "sortByNewest": "Newest",
+  "@sortByNewest": {
+    "description": "Sort by newest option"
+  },
+  
+  "all": "All",
+  "@all": {
+    "description": "All filter option"
+  },
+  
+  "unitKilometer": "km",
+  "@unitKilometer": {
+    "description": "Kilometer unit abbreviation"
+  },
+  
+  "unitMeter": "m",
+  "@unitMeter": {
+    "description": "Meter unit abbreviation"
+  },
+  
+  "unitMinute": "minute",
+  "@unitMinute": {
+    "description": "Minute unit"
+  },
+  
+  "unitMinutes": "minutes",
+  "@unitMinutes": {
+    "description": "Minutes unit (plural)"
+  },
+  
+  "unitHour": "hour",
+  "@unitHour": {
+    "description": "Hour unit (singular)"
+  },
+  
+  "unitHours": "hours",
+  "@unitHours": {
+    "description": "Hours unit (plural)"
+  },
+  
+  "apply": "Apply",
+  "@apply": {
+    "description": "Apply button"
+  },
+  
+  "reset": "Reset",
+  "@reset": {
+    "description": "Reset button"
+  },
+  
+  "selectAll": "Select All",
+  "@selectAll": {
+    "description": "Select all button"
+  },
+  
+  "deselectAll": "Deselect All",
+  "@deselectAll": {
+    "description": "Deselect all button"
+  },
+  
+  "selectYourLocation": "Select location",
+  "@selectYourLocation": {
+    "description": "Select location prompt in app bar"
+  },
+  
+  "categoryRestaurants": "Restaurants",
+  "@categoryRestaurants": {
+    "description": "Restaurants category"
+  },
+  
+  "categoryCafes": "Cafes",
+  "@categoryCafes": {
+    "description": "Cafes category"
+  },
+  
+  "categoryParks": "Parks",
+  "@categoryParks": {
+    "description": "Parks category"
+  },
+  
+  "categoryShopping": "Shopping",
+  "@categoryShopping": {
+    "description": "Shopping category"
+  },
+  
+  "categoryTouristAttractions": "Tourist Attractions",
+  "@categoryTouristAttractions": {
+    "description": "Tourist attractions category"
+  },
+  
+  "categoryEntertainment": "Entertainment",
+  "@categoryEntertainment": {
+    "description": "Entertainment category"
+  },
+  
+  "categoryHealthBeauty": "Health & Beauty",
+  "@categoryHealthBeauty": {
+    "description": "Health and beauty category"
+  },
+  
+  "categoryServices": "Services",
+  "@categoryServices": {
+    "description": "Services category"
+  },
+  
+  "filterArabic": "Arabic",
+  "@filterArabic": {
+    "description": "Arabic cuisine filter"
+  },
+  
+  "filterItalian": "Italian",
+  "@filterItalian": {
+    "description": "Italian cuisine filter"
+  },
+  
+  "filterAsian": "Asian",
+  "@filterAsian": {
+    "description": "Asian cuisine filter"
+  },
+  
+  "filterAmerican": "American",
+  "@filterAmerican": {
+    "description": "American cuisine filter"
+  },
+  
+  "filterDesserts": "Desserts",
+  "@filterDesserts": {
+    "description": "Desserts filter"
+  },
+  
+  "filterSpecialtyCoffee": "Specialty Coffee",
+  "@filterSpecialtyCoffee": {
+    "description": "Specialty coffee filter"
+  },
+  
+  "filterPopularCafes": "Popular Cafes",
+  "@filterPopularCafes": {
+    "description": "Popular cafes filter"
+  },
+  
+  "filterQuietCafes": "Quiet Cafes",
+  "@filterQuietCafes": {
+    "description": "Quiet cafes filter"
+  },
+  
+  "filterWorkCafes": "Work Cafes",
+  "@filterWorkCafes": {
+    "description": "Work cafes filter"
+  },
+  
+  "filterPublicGardens": "Public Gardens",
+  "@filterPublicGardens": {
+    "description": "Public gardens filter"
+  },
+  
+  "filterPlaygrounds": "Playgrounds",
+  "@filterPlaygrounds": {
+    "description": "Playgrounds filter"
+  },
+  
+  "filterPicnicAreas": "Picnic Areas",
+  "@filterPicnicAreas": {
+    "description": "Picnic areas filter"
+  },
+  
+  "filterNaturalGardens": "Natural Gardens",
+  "@filterNaturalGardens": {
+    "description": "Natural gardens filter"
+  },
+  
+  "filterMalls": "Malls",
+  "@filterMalls": {
+    "description": "Malls filter"
+  },
+  
+  "filterTraditionalMarkets": "Traditional Markets",
+  "@filterTraditionalMarkets": {
+    "description": "Traditional markets filter"
+  },
+  
+  "filterSpecialtyStores": "Specialty Stores",
+  "@filterSpecialtyStores": {
+    "description": "Specialty stores filter"
+  },
+  
+  "filterOutlets": "Outlets",
+  "@filterOutlets": {
+    "description": "Outlets filter"
+  },
+  
+  "filterHistorical": "Historical",
+  "@filterHistorical": {
+    "description": "Historical filter"
+  },
+  
+  "filterCultural": "Cultural",
+  "@filterCultural": {
+    "description": "Cultural filter"
+  },
+  
+  "filterNatural": "Natural",
+  "@filterNatural": {
+    "description": "Natural filter"
+  },
+  
+  "filterRecreational": "Recreational",
+  "@filterRecreational": {
+    "description": "Recreational filter"
+  },
+  
+  "filterGames": "Games",
+  "@filterGames": {
+    "description": "Games filter"
+  },
+  
+  "filterCinema": "Cinema",
+  "@filterCinema": {
+    "description": "Cinema filter"
+  },
+  
+  "filterBowling": "Bowling",
+  "@filterBowling": {
+    "description": "Bowling filter"
+  },
+  
+  "filterKarting": "Karting",
+  "@filterKarting": {
+    "description": "Karting filter"
+  },
+  
+  "filterTrampoline": "Trampoline",
+  "@filterTrampoline": {
+    "description": "Trampoline filter"
+  },
+  
+  "filterSalons": "Salons",
+  "@filterSalons": {
+    "description": "Salons filter"
+  },
+  
+  "filterBeautyCenters": "Beauty Centers",
+  "@filterBeautyCenters": {
+    "description": "Beauty centers filter"
+  },
+  
+  "filterMassage": "Massage",
+  "@filterMassage": {
+    "description": "Massage filter"
+  },
+  
+  "filterGyms": "Gyms",
+  "@filterGyms": {
+    "description": "Gyms filter"
+  },
+  
+  "filterBanks": "Banks",
+  "@filterBanks": {
+    "description": "Banks filter"
+  },
+  
+  "filterATMs": "ATMs",
+  "@filterATMs": {
+    "description": "ATMs filter"
+  },
+  
+  "filterHospitals": "Hospitals",
+  "@filterHospitals": {
+    "description": "Hospitals filter"
+  },
+  
+  "filterPharmacies": "Pharmacies",
+  "@filterPharmacies": {
+    "description": "Pharmacies filter"
+  },
+  
+  "filterPostOffices": "Post Offices",
+  "@filterPostOffices": {
+    "description": "Post offices filter"
+  },
+  
+  "categoryRestaurantsSubtitle": "Discover the best restaurants",
+  "@categoryRestaurantsSubtitle": {
+    "description": "Restaurants category subtitle"
+  },
+  
+  "categoryCafesSubtitle": "Unique atmosphere and drinks",
+  "@categoryCafesSubtitle": {
+    "description": "Cafes category subtitle"
+  },
+  
+  "categoryParksSubtitle": "Enjoy nature",
+  "@categoryParksSubtitle": {
+    "description": "Parks category subtitle"
+  },
+  
+  "categoryShoppingSubtitle": "Shopping centers and malls",
+  "@categoryShoppingSubtitle": {
+    "description": "Shopping category subtitle"
+  },
+  
+  "categoryTouristAttractionsSubtitle": "Discover city history",
+  "@categoryTouristAttractionsSubtitle": {
+    "description": "Tourist attractions category subtitle"
+  },
+  
+  "categoryEntertainmentSubtitle": "Fun and exciting activities",
+  "@categoryEntertainmentSubtitle": {
+    "description": "Entertainment category subtitle"
+  },
+  
+  "categoryHealthBeautySubtitle": "Health and wellness",
+  "@categoryHealthBeautySubtitle": {
+    "description": "Health and beauty category subtitle"
+  },
+  
+  "categoryServicesSubtitle": "Banks and financial services",
+  "@categoryServicesSubtitle": {
+    "description": "Services category subtitle"
+  },
+  
+  "browseCategories": "Browse Categories",
+  "@browseCategories": {
+    "description": "Browse categories title"
+  },
+  
+  "sortAndFilter": "Sort & Filter:",
+  "@sortAndFilter": {
+    "description": "Sort and filter label"
+  },
+  
+  "filterOptions": "Filter & Sort Options",
+  "@filterOptions": {
+    "description": "Filter options title"
+  },
+  
+  "sortByLabel": "Sort by:",
+  "@sortByLabel": {
+    "description": "Sort by label"
+  },
+  
+  "filterByType": "Filter by type:",
+  "@filterByType": {
+    "description": "Filter by type label"
+  },
+  
+  "placesFound": "{count} place(s) found",
+  "@placesFound": {
+    "description": "Places found count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "nearYou": "Near you",
+  "@nearYou": {
+    "description": "Near you label"
+  },
+  
+  "noResultsFor": "No results for \"{query}\"",
+  "@noResultsFor": {
+    "description": "No results for search query",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "filterOptionsTooltip": "Filter options",
+  "@filterOptionsTooltip": {
+    "description": "Filter options tooltip"
+  },
+  
+  "noPlacesInCategory": "No places in this category",
+  "@noPlacesInCategory": {
+    "description": "No places in category message"
+  },
+  
+  "tryOtherKeywords": "Try searching with other keywords",
+  "@tryOtherKeywords": {
+    "description": "Try searching with other keywords"
+  },
+  
+  "tryOtherArea": "Try searching in another area",
+  "@tryOtherArea": {
+    "description": "Try searching in another area"
+  },
+  
+  "searchInCategory": "Search in {category}...",
+  "@searchInCategory": {
+    "description": "Search in category hint",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "searchHint": "Search for destinations, restaurants, cafes...",
+  "@searchHint": {
+    "description": "Search bar hint text"
+  },
+  
+  "tryOtherKeywordsOrSuggestions": "Try searching with other keywords or choose from suggestions",
+  "@tryOtherKeywordsOrSuggestions": {
+    "description": "Try other keywords or choose from suggestions"
+  },
+  
+  "newSearch": "New Search",
+  "@newSearch": {
+    "description": "New search button text"
+  },
+  
+  "searchHistory": "Search History",
+  "@searchHistory": {
+    "description": "Search history title"
+  },
+  
+  "clearAll": "Clear All",
+  "@clearAll": {
+    "description": "Clear all button text"
+  },
+  
+  "noPreviousSearches": "No previous searches",
+  "@noPreviousSearches": {
+    "description": "No previous searches message"
+  },
+  
+  "yourCurrentLocation": "Your Current Location",
+  "@yourCurrentLocation": {
+    "description": "Your current location label"
+  },
+  
+  "startingPoint": "Starting Point",
+  "@startingPoint": {
+    "description": "Starting point label for route"
+  },
+  
+  "placeTypeCafe": "Cafe",
+  "@placeTypeCafe": {
+    "description": "Cafe place type"
+  },
+  
+  "placeTypeRestaurant": "Restaurant",
+  "@placeTypeRestaurant": {
+    "description": "Restaurant place type"
+  },
+  
+  "placeTypeBakery": "Bakery",
+  "@placeTypeBakery": {
+    "description": "Bakery place type"
+  },
+  
+  "placeTypeBar": "Bar",
+  "@placeTypeBar": {
+    "description": "Bar place type"
+  },
+  
+  "placeTypeTouristAttraction": "Tourist Attraction",
+  "@placeTypeTouristAttraction": {
+    "description": "Tourist attraction place type"
+  },
+  
+  "placeTypeLandmark": "Landmark",
+  "@placeTypeLandmark": {
+    "description": "Landmark place type"
+  },
+  
+  "placeTypePointOfInterest": "Point of Interest",
+  "@placeTypePointOfInterest": {
+    "description": "Point of interest place type"
+  },
+  
+  "placeTypeStore": "Store",
+  "@placeTypeStore": {
+    "description": "Store place type"
+  },
+  
+  "placeTypeShoppingMall": "Shopping Mall",
+  "@placeTypeShoppingMall": {
+    "description": "Shopping mall place type"
+  },
+  
+  "placeTypeClothing": "Clothing",
+  "@placeTypeClothing": {
+    "description": "Clothing store place type"
+  },
+  
+  "placeTypeHotel": "Hotel",
+  "@placeTypeHotel": {
+    "description": "Hotel place type"
+  },
+  
+  "placeTypeResort": "Resort",
+  "@placeTypeResort": {
+    "description": "Resort place type"
+  },
+  
+  "placeTypeMuseum": "Museum",
+  "@placeTypeMuseum": {
+    "description": "Museum place type"
+  },
+  
+  "placeTypeArtGallery": "Art Gallery",
+  "@placeTypeArtGallery": {
+    "description": "Art gallery place type"
+  },
+  
+  "placeTypePark": "Park",
+  "@placeTypePark": {
+    "description": "Park place type"
+  },
+  
+  "placeTypeMosque": "Mosque",
+  "@placeTypeMosque": {
+    "description": "Mosque place type"
+  },
+  
+  "placeTypeStadium": "Stadium",
+  "@placeTypeStadium": {
+    "description": "Stadium place type"
+  },
+  
+  "placeTypeGym": "Gym",
+  "@placeTypeGym": {
+    "description": "Gym place type"
+  },
+  
+  "placeTypeSalon": "Salon",
+  "@placeTypeSalon": {
+    "description": "Beauty salon place type"
+  },
+  
+  "placeTypeBarber": "Barber",
+  "@placeTypeBarber": {
+    "description": "Barber shop place type"
+  },
+  
+  "placeTypeSupermarket": "Supermarket",
+  "@placeTypeSupermarket": {
+    "description": "Supermarket place type"
+  },
+  
+  "placeTypeLibrary": "Library",
+  "@placeTypeLibrary": {
+    "description": "Library place type"
+  },
+  
+  "placeTypeCinema": "Cinema",
+  "@placeTypeCinema": {
+    "description": "Cinema place type"
+  },
+  
+  "placeTypeSchool": "School",
+  "@placeTypeSchool": {
+    "description": "School place type"
+  },
+  
+  "placeTypeUniversity": "University",
+  "@placeTypeUniversity": {
+    "description": "University place type"
+  },
+  
+  "placeTypePharmacy": "Pharmacy",
+  "@placeTypePharmacy": {
+    "description": "Pharmacy place type"
+  },
+  
+  "placeTypeHospital": "Hospital",
+  "@placeTypeHospital": {
+    "description": "Hospital place type"
+  },
+  
+  "placeTypeSpa": "Spa",
+  "@placeTypeSpa": {
+    "description": "Spa place type"
+  },
+  
+  "placeTypeEntertainment": "Entertainment",
+  "@placeTypeEntertainment": {
+    "description": "Entertainment place type"
+  },
+  
+  "placeTypeElectronics": "Electronics",
+  "@placeTypeElectronics": {
+    "description": "Electronics store place type"
+  },
+  
+  "placeTypeDestination": "Destination",
+  "@placeTypeDestination": {
+    "description": "Generic destination place type"
+  },
+  
+  "savingChanges": "Saving...",
+  "@savingChanges": {
+    "description": "Saving changes loading message"
+  },
+  
+  "saveChanges": "Save Changes",
+  "@saveChanges": {
+    "description": "Save changes button"
+  },
+  
+  "onlyEnglishLetters": "Only English letters and numbers are allowed",
+  "@onlyEnglishLetters": {
+    "description": "Username validation error"
+  },
+  
+  "publicProfile": "This will not be part of your public profile",
+  "@publicProfile": {
+    "description": "Gender privacy message"
+  },
+  
+  "selectDateOfBirth": "Select Date of Birth",
+  "@selectDateOfBirth": {
+    "description": "Date picker title"
+  },
+  
+  "genderSelected": "Gender selected",
+  "@genderSelected": {
+    "description": "Default gender selected message"
+  },
+  
+  "nameMaxLength": "Name must not exceed 30 characters",
+  "@nameMaxLength": {
+    "description": "Name validation error"
+  },
+  
+  "usernameMaxLength": "Username must not exceed 15 characters",
+  "@usernameMaxLength": {
+    "description": "Username validation error"
+  },
+  
+  "usernameMinLengthValidation": "Username must be at least 3 characters",
+  "@usernameMinLengthValidation": {
+    "description": "Username min length validation"
+  },
+  
+  "yourStats": "Your Stats",
+  "@yourStats": {
+    "description": "Stats card title"
+  },
+  
+  "goodMorning": "Good Morning",
+  "@goodMorning": {
+    "description": "Morning greeting"
+  },
+  
+  "goodAfternoon": "Good Afternoon",
+  "@goodAfternoon": {
+    "description": "Afternoon greeting"
+  },
+  
+  "goodEvening": "Good Evening",
+  "@goodEvening": {
+    "description": "Evening greeting"
+  },
+  
+  "whereDoYouWantToExplore": "Where do you want to visit today?",
+  "@whereDoYouWantToExplore": {
+    "description": "Explore prompt message"
+  },
+  
+  "sayyrSelections": "Sayyr's Selections",
+  "@sayyrSelections": {
+    "description": "Sayyr's curated selections section title"
+  },
+  
+  "nearbyRestaurants": "Nearby Restaurants",
+  "@nearbyRestaurants": {
+    "description": "Nearby restaurants section title"
+  },
+  
+  "nearbyCoffeeShops": "Nearby Coffee Shops",
+  "@nearbyCoffeeShops": {
+    "description": "Nearby coffee shops section title"
+  },
+  
+  "noSelectionsAvailable": "No selections available",
+  "@noSelectionsAvailable": {
+    "description": "Empty state for selections"
+  },
+  
+  "noNearbyRestaurants": "No nearby restaurants",
+  "@noNearbyRestaurants": {
+    "description": "Empty state for restaurants"
+  },
+  
+  "noNearbyCoffeeShops": "No nearby coffee shops",
+  "@noNearbyCoffeeShops": {
+    "description": "Empty state for coffee shops"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  },
+  
+  "call": "Call",
+  "@call": {
+    "description": "Call button"
+  },
+  
+  "enterYourLocation": "Enter Your Location",
+  "@enterYourLocation": {
+    "description": "Enter your location title"
+  },
+  
+  "lookingForYou": "Looking for you...",
+  "@lookingForYou": {
+    "description": "Loading address message"
+  },
+  
+  "confirmLocation": "Confirm Location",
+  "@confirmLocation": {
+    "description": "Confirm location button"
+  },
+  
+  "saving": "Saving...",
+  "@saving": {
+    "description": "Saving message"
+  },
+  
+  "selectLocationInSaudi": "Please select a location within Saudi Arabia",
+  "@selectLocationInSaudi": {
+    "description": "Select location in Saudi Arabia message"
+  },
+  
+  "pleaseSelectLocation": "❗ Please select a location",
+  "@pleaseSelectLocation": {
+    "description": "Please select location message"
+  },
+  
+  "enterAddressManually": "Enter address manually",
+  "@enterAddressManually": {
+    "description": "Enter address manually hint"
+  },
+  
+  "locationNotFound": "⚠️ Unable to find this address, please try again",
+  "@locationNotFound": {
+    "description": "Location not found message"
+  },
+  
+  "locationPermissionDenied": "Location permission denied. Please enable it from device settings for a better experience.",
+  "@locationPermissionDenied": {
+    "description": "Location permission denied message"
+  },
+  
+  "unknownLocation": "Unknown location",
+  "@unknownLocation": {
+    "description": "Unknown location default text"
+  },
+  
+  "directions": "Directions",
+  "@directions": {
+    "description": "Directions button"
+  },
+  
+  "destinationNotAvailable": "Destination location not available",
+  "@destinationNotAvailable": {
+    "description": "Destination location not available"
+  },
+  
+  "failedToCall": "Failed to call destination",
+  "@failedToCall": {
+    "description": "Failed to call destination"
+  },
+  
+  "phoneNotAvailable": "Phone number not available",
+  "@phoneNotAvailable": {
+    "description": "Phone number not available"
+  },
+  
+  "failedToOpenWebsite": "Failed to open website",
+  "@failedToOpenWebsite": {
+    "description": "Failed to open website"
+  },
+  
+  "websiteNotAvailable": "Website not available",
+  "@websiteNotAvailable": {
+    "description": "Website not available"
+  },
+  
+  "openNow": "Open now",
+  "@openNow": {
+    "description": "Open now status"
+  },
+  
+  "closedNow": "Closed now",
+  "@closedNow": {
+    "description": "Closed now status"
+  },
+  
+  "unavailable": "Not available",
+  "@unavailable": {
+    "description": "Unavailable label"
+  },
+  
+  "notAvailableWith": "{item} not available",
+  "@notAvailableWith": {
+    "description": "Item not available",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ratingsCount": "{count} ratings",
+  "@ratingsCount": {
+    "description": "Ratings count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "reviewsSingular": "review",
+  "@reviewsSingular": {
+    "description": "Single review label"
+  },
+  
+  "noReviewsAvailable": "No reviews available",
+  "@noReviewsAvailable": {
+    "description": "No reviews available"
+  },
+  
+  "anonymousUser": "Anonymous user",
+  "@anonymousUser": {
+    "description": "Anonymous user"
+  },
+  
+  "arrivalTime": "Arrival time",
+  "@arrivalTime": {
+    "description": "Arrival time label"
+  },
+  
+  "withTraffic": "with traffic",
+  "@withTraffic": {
+    "description": "With traffic label"
+  },
+  
+  "arrivalTimeWithTraffic": "Arrival time: {time} (with traffic)",
+  "@arrivalTimeWithTraffic": {
+    "description": "Arrival time with traffic",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "arrivalTimeNormal": "Arrival time: {time}",
+  "@arrivalTimeNormal": {
+    "description": "Normal arrival time",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "changeTransportMode": "Change transport mode",
+  "@changeTransportMode": {
+    "description": "Change transport mode tooltip"
+  },
+  
+  "cannotCalculateTravelTime": "Cannot calculate travel time, location information not available",
+  "@cannotCalculateTravelTime": {
+    "description": "Cannot calculate travel time"
+  },
+  
+  "selectTransportMode": "Select transport mode",
+  "@selectTransportMode": {
+    "description": "Select transport mode"
+  },
+  
+  "from": "From",
+  "@from": {
+    "description": "From label"
+  },
+  
+  "fromLocation": "From: {location}",
+  "@fromLocation": {
+    "description": "From location",
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "car": "Car",
+  "@car": {
+    "description": "Car transport mode"
+  },
+  
+  "walking": "Walking",
+  "@walking": {
+    "description": "Walking transport mode"
+  },
+  
+  "transit": "Transit",
+  "@transit": {
+    "description": "Transit transport mode"
+  },
+  
+  "bicycle": "Bicycle",
+  "@bicycle": {
+    "description": "Bicycle transport mode"
+  },
+  
+  "locationNotAvailable": "Location not available",
+  "@locationNotAvailable": {
+    "description": "Location not available"
+  },
+  
+  "travelInfoNotAvailable": "Travel info not available",
+  "@travelInfoNotAvailable": {
+    "description": "Travel info not available"
+  },
+  
+  "distanceLabel": "Distance: {distance}",
+  "@distanceLabel": {
+    "description": "Distance label",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "unknownDestination": "Unknown destination",
+  "@unknownDestination": {
+    "description": "Unknown destination label"
+  },
+  
+  "failedToShareDestination": "Failed to share destination",
+  "@failedToShareDestination": {
+    "description": "Failed to share destination error"
+  },
+  
+  "addedToCollections": "Added to collections",
+  "@addedToCollections": {
+    "description": "Added to collections tooltip"
+  },
+  
+  "saveToCollections": "Save to collections",
+  "@saveToCollections": {
+    "description": "Save to collections tooltip"
+  },
+  
+  "additionalInformation": "Additional Information",
+  "@additionalInformation": {
+    "description": "Additional information section title"
+  },
+  
+  "locationOnMap": "Location on Map",
+  "@locationOnMap": {
+    "description": "Location on map section title"
+  },
+  
+  "ratingsSection": "Ratings",
+  "@ratingsSection": {
+    "description": "Ratings section title"
+  },
+  
+  "arrivalTimeSection": "Arrival Time",
+  "@arrivalTimeSection": {
+    "description": "Arrival time section title"
+  },
+  
+  "dineIn": "Dine-in",
+  "@dineIn": {
+    "description": "Dine-in attribute"
+  },
+  
+  "takeout": "Takeout",
+  "@takeout": {
+    "description": "Takeout attribute"
+  },
+  
+  "delivery": "Delivery",
+  "@delivery": {
+    "description": "Delivery attribute"
+  },
+  
+  "curbsidePickup": "Curbside pickup",
+  "@curbsidePickup": {
+    "description": "Curbside pickup attribute"
+  },
+  
+  "reservable": "Reservable",
+  "@reservable": {
+    "description": "Reservable attribute"
+  },
+  
+  "servesBreakfast": "Serves breakfast",
+  "@servesBreakfast": {
+    "description": "Serves breakfast attribute"
+  },
+  
+  "servesLunch": "Serves lunch",
+  "@servesLunch": {
+    "description": "Serves lunch attribute"
+  },
+  
+  "servesDinner": "Serves dinner",
+  "@servesDinner": {
+    "description": "Serves dinner attribute"
+  },
+  
+  "servesBeer": "Serves beer",
+  "@servesBeer": {
+    "description": "Serves beer attribute"
+  },
+  
+  "servesWine": "Serves wine",
+  "@servesWine": {
+    "description": "Serves wine attribute"
+  },
+  
+  "servesBrunch": "Serves brunch",
+  "@servesBrunch": {
+    "description": "Serves brunch attribute"
+  },
+  
+  "servesVegetarianFood": "Serves vegetarian food",
+  "@servesVegetarianFood": {
+    "description": "Serves vegetarian food attribute"
+  },
+  
+  "outdoorSeating": "Outdoor seating",
+  "@outdoorSeating": {
+    "description": "Outdoor seating attribute"
+  },
+  
+  "liveMusic": "Live music",
+  "@liveMusic": {
+    "description": "Live music attribute"
+  },
+  
+  "menuForChildren": "Menu for children",
+  "@menuForChildren": {
+    "description": "Menu for children attribute"
+  },
+  
+  "servesCocktails": "Serves cocktails",
+  "@servesCocktails": {
+    "description": "Serves cocktails attribute"
+  },
+  
+  "servesDessert": "Serves dessert",
+  "@servesDessert": {
+    "description": "Serves dessert attribute"
+  },
+  
+  "servesCoffee": "Serves coffee",
+  "@servesCoffee": {
+    "description": "Serves coffee attribute"
+  },
+  
+  "goodForChildren": "Good for children",
+  "@goodForChildren": {
+    "description": "Good for children attribute"
+  },
+  
+  "allowsDogs": "Allows dogs",
+  "@allowsDogs": {
+    "description": "Allows dogs attribute"
+  },
+  
+  "restroom": "Restroom",
+  "@restroom": {
+    "description": "Restroom attribute"
+  },
+  
+  "goodForGroups": "Good for groups",
+  "@goodForGroups": {
+    "description": "Good for groups attribute"
+  },
+  
+  "goodForWatchingSports": "Good for watching sports",
+  "@goodForWatchingSports": {
+    "description": "Good for watching sports attribute"
+  },
+  
+  "paymentOptions": "Payment options",
+  "@paymentOptions": {
+    "description": "Payment options attribute"
+  },
+  
+  "parkingOptions": "Parking options",
+  "@parkingOptions": {
+    "description": "Parking options attribute"
+  },
+  
+  "accessibilityOptions": "Accessibility options",
+  "@accessibilityOptions": {
+    "description": "Accessibility options attribute"
+  },
+  
+  "destinationOrderSaved": "Destination order saved successfully",
+  "@destinationOrderSaved": {
+    "description": "Destination order saved successfully"
+  },
+  
+  "changesCancelled": "Changes cancelled",
+  "@changesCancelled": {
+    "description": "Changes cancelled message"
+  },
+  
+  "notEnoughDestinationsForDirections": "Not enough destinations for directions",
+  "@notEnoughDestinationsForDirections": {
+    "description": "Not enough destinations for directions"
+  },
+  
+  "reorderDestinations": "Reorder Destinations",
+  "@reorderDestinations": {
+    "description": "Reorder destinations mode name"
+  },
+  
+  "more": "More",
+  "@more": {
+    "description": "More options tooltip"
+  },
+  
+  "dragToReorder": "Drag destinations to reorder them",
+  "@dragToReorder": {
+    "description": "Drag to reorder instruction"
+  },
+  
+  "byUser": "By User",
+  "@byUser": {
+    "description": "By user label"
+  },
+  
+  "destination": "Destination",
+  "@destination": {
+    "description": "Destination singular"
+  },
+  
+  "destinations": "Destinations",
+  "@destinations": {
+    "description": "Destinations plural"
+  },
+  
+  "calculatingTime": "Calculating time...",
+  "@calculatingTime": {
+    "description": "Calculating time message"
+  },
+  
+  "calculatingDistance": "Calculating distance...",
+  "@calculatingDistance": {
+    "description": "Calculating distance message"
+  },
+  
+  "destinationChangedSuccessfully": "Destination changed successfully",
+  "@destinationChangedSuccessfully": {
+    "description": "Destination changed successfully"
+  },
+  
+  "failedToChangeDestination": "Failed to change destination",
+  "@failedToChangeDestination": {
+    "description": "Failed to change destination"
+  },
+  
+  "deleteDestination": "Delete Destination",
+  "@deleteDestination": {
+    "description": "Delete destination dialog title"
+  },
+  
+  "deleteDestinationConfirmation": "Are you sure you want to delete {name}?\nThis action cannot be undone.",
+  "@deleteDestinationConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "thisDestination": "this destination",
+  "@thisDestination": {
+    "description": "This destination fallback"
+  },
+  
+  "destinationDeleted": "{name} deleted successfully",
+  "@destinationDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "theDestination": "the destination",
+  "@theDestination": {
+    "description": "The destination fallback"
+  },
+  
+  "failedToDeleteDestination": "Failed to delete destination",
+  "@failedToDeleteDestination": {
+    "description": "Failed to delete destination"
+  },
+  
+  "failedToAddDestination": "Failed to add destination",
+  "@failedToAddDestination": {
+    "description": "Failed to add destination"
+  },
+  
+  "destinationAdded": "{name} added successfully",
+  "@destinationAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "planUpdatedSuccessfully": "Plan updated successfully",
+  "@planUpdatedSuccessfully": {
+    "description": "Plan updated successfully"
+  },
+  
+  "planDeletedSuccessfully": "Plan deleted successfully",
+  "@planDeletedSuccessfully": {
+    "description": "Plan deleted successfully"
+  },
+  
+  "maxDestinationsReached": "You have reached the maximum number of destinations ({max})",
+  "@maxDestinationsReached": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "editPlan": "Edit Plan",
+  "@editPlan": {
+    "description": "Edit plan dialog title"
+  },
+  
+  "deletePlan": "Delete Plan",
+  "@deletePlan": {
+    "description": "Delete plan dialog title"
+  },
+  
+  "deletePlanConfirmation": "Are you sure you want to delete this plan?",
+  "@deletePlanConfirmation": {
+    "description": "Delete plan confirmation message"
+  },
+  
+  "planCreatedSuccessfully": "Plan created successfully",
+  "@planCreatedSuccessfully": {
+    "description": "Plan created successfully"
+  },
+  
+  "errorCreatingPlan": "An error occurred while creating the plan",
+  "@errorCreatingPlan": {
+    "description": "Error creating plan"
+  },
+  
+  "viewDetails": "View Details",
+  "@viewDetails": {
+    "description": "View details button"
+  },
+  
+  "searchInPlans": "Search in plans",
+  "@searchInPlans": {
+    "description": "Search in plans hint"
+  },
+  
+  "noSearchResultsFound": "No search results found",
+  "@noSearchResultsFound": {
+    "description": "No search results found"
+  },
+  
+  "tryDifferentKeywords": "Try different keywords",
+  "@tryDifferentKeywords": {
+    "description": "Try different keywords suggestion"
+  },
+  
+  "addNewPlanPrompt": "Add a new plan by clicking the add button",
+  "@addNewPlanPrompt": {
+    "description": "Add new plan prompt"
+  },
+  
+  "searchForDestinations": "Search for destinations, restaurants, cafes...",
+  "@searchForDestinations": {
+    "description": "Search for destinations hint"
+  },
+  
+  "nearbyCafes": "Nearby Cafes",
+  "@nearbyCafes": {
+    "description": "Nearby cafes"
+  },
+  
+  "parks": "Parks",
+  "@parks": {
+    "description": "Parks"
+  },
+  
+  "shoppingMall": "Shopping Mall",
+  "@shoppingMall": {
+    "description": "Shopping mall"
+  },
+  
+  "touristAttractions": "Tourist Attractions",
+  "@touristAttractions": {
+    "description": "Tourist attractions"
+  },
+  
+  "smartSearch": "Smart Search",
+  "@smartSearch": {
+    "description": "Smart search title"
+  },
+  
+  "smartSearchDescription": "Describe what you're looking for and Sayyr will find it for you",
+  "@smartSearchDescription": {
+    "description": "Smart search description"
+  },
+  
+  "loadingPlanDetails": "Loading plan details...",
+  "@loadingPlanDetails": {
+    "description": "Loading plan details message"
+  },
+  
+  "cannotAddMoreDestinations": "Cannot add more than {max} destinations",
+  "@cannotAddMoreDestinations": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error label"
+  },
+  
+  "mapServiceTakingTooLong": "Map service is taking too long. Please try again.",
+  "@mapServiceTakingTooLong": {
+    "description": "Map service taking too long error"
+  },
+  
+  "connectionTimeout": "Connection timeout. Please check your internet connection and try again.",
+  "@connectionTimeout": {
+    "description": "Connection timeout error"
+  },
+  
+  "errorLoadingMap": "An error occurred while loading the map. Please try again.",
+  "@errorLoadingMap": {
+    "description": "Error loading map"
+  },
+  
+  "noDestinationsSpecified": "No destinations specified",
+  "@noDestinationsSpecified": {
+    "description": "No destinations specified"
+  },
+  
+  "calculatingRoute": "Calculating route...",
+  "@calculatingRoute": {
+    "description": "Calculating route message"
+  },
+  
+  "cannotFindRoute": "Cannot find a route between the specified destinations. Please try again.",
+  "@cannotFindRoute": {
+    "description": "Cannot find route error"
+  },
+  
+  "needTwoDestinations": "Please specify at least two destinations to view the route",
+  "@needTwoDestinations": {
+    "description": "Need two destinations message"
+  },
+  
+  "destinationNumber": "Destination {number}",
+  "@destinationNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "planOnMap": "Plan on Map",
+  "@planOnMap": {
+    "description": "Plan on map title"
+  },
+  
+  "loadingMap": "Loading map...",
+  "@loadingMap": {
+    "description": "Loading map message"
+  },
+  
+  "maxDestinationsReachedInfo": "Maximum reached ({max} destinations)",
+  "@maxDestinationsReachedInfo": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "changeDestination": "Change Destination",
+  "@changeDestination": {
+    "description": "Change destination menu item"
+  },
+  
+  "deleteDestinationMenu": "Delete Destination",
+  "@deleteDestinationMenu": {
+    "description": "Delete destination menu item"
+  },
+  
+  "unknown": "Unknown",
+  "@unknown": {
+    "description": "Unknown fallback text"
+  },
+  
+  "addressNotAvailable": "Address not available",
+  "@addressNotAvailable": {
+    "description": "Address not available"
+  },
+  
+  "searchInCollections": "Search in collections",
+  "@searchInCollections": {
+    "description": "Search in collections hint"
+  },
+  
+  "noSearchResults": "No search results found",
+  "@noSearchResults": {
+    "description": "No search results message"
+  },
+  
+  "tryDifferentSearchTerms": "Try different search terms",
+  "@tryDifferentSearchTerms": {
+    "description": "Try different search terms suggestion"
+  },
+  
+  "noDestinationsYet": "No destinations yet",
+  "@noDestinationsYet": {
+    "description": "No destinations yet message"
+  },
+  
+  "singleDestination": "One destination",
+  "@singleDestination": {
+    "description": "Single destination text"
+  },
+  
+  "destinationsCount": "{count} destinations",
+  "@destinationsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "errorRemovingDestination": "An error occurred while removing the destination",
+  "@errorRemovingDestination": {
+    "description": "Error removing destination"
+  },
+  
+  "cannotDeleteDefaultCollection": "Cannot delete the default collection",
+  "@cannotDeleteDefaultCollection": {
+    "description": "Cannot delete default collection"
+  },
+  
+  "collectionDeletedSuccessfully": "\"{name}\" deleted successfully",
+  "@collectionDeletedSuccessfully": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorDeletingCollection": "An error occurred while deleting the collection",
+  "@errorDeletingCollection": {
+    "description": "Error deleting collection"
+  },
+  
+  "collectionWillBeDeletedPermanently": "The collection will be permanently deleted from your collections list.",
+  "@collectionWillBeDeletedPermanently": {
+    "description": "Collection will be deleted permanently message"
+  },
+  
+  "destinationsOrderSavedSuccessfully": "Destinations order saved successfully",
+  "@destinationsOrderSavedSuccessfully": {
+    "description": "Destinations order saved successfully"
+  },
+  
+  "errorSavingDestinationsOrder": "An error occurred while saving destinations order",
+  "@errorSavingDestinationsOrder": {
+    "description": "Error saving destinations order"
+  },
+  
+  "cannotReorderEmptyList": "Cannot reorder an empty list",
+  "@cannotReorderEmptyList": {
+    "description": "Cannot reorder empty list"
+  },
+  
+  "dragItemsToReorder": "Drag items to reorder them, then press save",
+  "@dragItemsToReorder": {
+    "description": "Drag items to reorder instruction"
+  },
+  
+  "cannotEditDefaultCollection": "Cannot edit the default collection",
+  "@cannotEditDefaultCollection": {
+    "description": "Cannot edit default collection"
+  },
+  
+  "newCollection": "New Collection",
+  "@newCollection": {
+    "description": "New collection title"
+  },
+  
+  "enterCollectionNameHint": "Enter a name for the collection",
+  "@enterCollectionNameHint": {
+    "description": "Enter collection name hint"
+  },
+  
+  "chooseIcon": "Choose Icon",
+  "@chooseIcon": {
+    "description": "Choose icon label"
+  },
+  
+  "chooseColor": "Choose Color",
+  "@chooseColor": {
+    "description": "Choose color label"
+  },
+  
+  "pleaseEnterCollectionName": "Please enter a collection name",
+  "@pleaseEnterCollectionName": {
+    "description": "Please enter collection name validation"
+  },
+  
+  "collectionCreatedSuccessfully": "Collection created successfully",
+  "@collectionCreatedSuccessfully": {
+    "description": "Collection created successfully"
+  },
+  
+  "errorCreatingCollection": "An error occurred while creating the collection",
+  "@errorCreatingCollection": {
+    "description": "Error creating collection"
+  },
+  
+  "removedFromCollection": "Removed \"{destinationName}\" from {collectionName}",
+  "@removedFromCollection": {
+    "description": "Message when destination is removed from collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorRemovingDestinationMessage": "An error occurred while removing the destination",
+  "@errorRemovingDestinationMessage": {
+    "description": "Error message when removing destination fails"
+  },
+  
+  "cannotDeleteDefaultCollectionMessage": "Cannot delete the default collection",
+  "@cannotDeleteDefaultCollectionMessage": {
+    "description": "Message when trying to delete default collection"
+  },
+  
+  "collectionDeletedMessage": "Successfully deleted \"{collectionName}\"",
+  "@collectionDeletedMessage": {
+    "description": "Success message when collection is deleted",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "confirmDelete": "Confirm Deletion",
+  "@confirmDelete": {
+    "description": "Confirm delete dialog title"
+  },
+  
+  "confirmDeleteCollection": "Are you sure you want to delete the collection \"{collectionName}\"?",
+  "@confirmDeleteCollection": {
+    "description": "Confirm delete collection message",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "destinationsOrderSavedMessage": "Destinations order saved successfully",
+  "@destinationsOrderSavedMessage": {
+    "description": "Success message when destinations order is saved"
+  },
+  
+  "errorSavingDestinationsOrderMessage": "An error occurred while saving destinations order",
+  "@errorSavingDestinationsOrderMessage": {
+    "description": "Error message when saving destinations order fails"
+  },
+  
+  "cannotReorderEmptyListMessage": "Cannot reorder an empty list",
+  "@cannotReorderEmptyListMessage": {
+    "description": "Message when trying to reorder empty list"
+  },
+  
+  "dragItemsToReorderMessage": "Drag items to reorder them, then press save",
+  "@dragItemsToReorderMessage": {
+    "description": "Instructions for reordering items"
+  },
+  
+  "errorSavingDestination": "An error occurred while saving the destination",
+  "@errorSavingDestination": {
+    "description": "Error message when saving destination fails"
+  },
+  
+  "addedToCollectionSuccess": "Added \"{destinationName}\" to {collectionName}",
+  "@addedToCollectionSuccess": {
+    "description": "Success message when destination is added to a collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "removedFromCollectionSuccess": "Removed \"{destinationName}\" from {collectionName}",
+  "@removedFromCollectionSuccess": {
+    "description": "Success message when destination is removed from a collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "savedToCollections": "Saved to collections",
+  "@savedToCollections": {
+    "description": "Success message when destination is saved to multiple collections"
+  },
+  
+  "editCollection": "Edit Collection",
+  "@editCollection": {
+    "description": "Edit collection menu item"
+  },
+  
+  "cannotEditDefaultCollectionMessage": "Cannot edit the default collection",
+  "@cannotEditDefaultCollectionMessage": {
+    "description": "Message when trying to edit default collection"
+  },
+  
+  "reorder": "Reorder",
+  "@reorder": {
+    "description": "Reorder menu item"
+  },
+  
+  "deleteCollection": "Delete Collection",
+  "@deleteCollection": {
+    "description": "Delete collection menu item"
+  },
+  
+  "cannotDeleteDefaultCollectionMenuItem": "Cannot delete the default collection",
+  "@cannotDeleteDefaultCollectionMenuItem": {
+    "description": "Menu item for default collection that cannot be deleted"
+  },
+  
+  "pleaseEnterCollectionNameMessage": "Please enter a collection name",
+  "@pleaseEnterCollectionNameMessage": {
+    "description": "Validation message when collection name is empty"
+  },
+  
+  "collectionUpdatedSuccessfully": "Collection updated successfully",
+  "@collectionUpdatedSuccessfully": {
+    "description": "Success message when collection is updated"
+  },
+  
+  "errorUpdatingCollection": "An error occurred while updating the collection",
+  "@errorUpdatingCollection": {
+    "description": "Error message when updating collection fails"
+  },
+  
+  "exploreDestinations": "Explore Destinations",
+  "@exploreDestinations": {
+    "description": "Explore destinations button"
+  },
+  
+  "destinationCount": "{count} {count, plural, =1{destination} other{destinations}}",
+  "@destinationCount": {
+    "description": "Destination count with proper pluralization",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "noDestinationsInCollection": "No destinations in {collectionName} yet",
+  "@noDestinationsInCollection": {
+    "description": "Message when collection has no destinations",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "addDestinationsToCollection": "Add destinations to {collectionName} to see them here",
+  "@addDestinationsToCollection": {
+    "description": "Instructions to add destinations to collection",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorDeletingCollectionDetails": "An error occurred while deleting the collection",
+  "@errorDeletingCollectionDetails": {
+    "description": "Error message when deleting collection fails in details screen"
+  },
+  
+  "passwordResetLinkSent": "Password reset link sent to {email}",
+  "@passwordResetLinkSent": {
+    "description": "Password reset link sent message",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "accountNotFoundEmail": "Sorry, we couldn't find an account associated with this email.",
+  "@accountNotFoundEmail": {
+    "description": "Account not found for email error"
+  },
+  
+  "errorWithMessage": "Error: {message}",
+  "@errorWithMessage": {
+    "description": "Generic error prefix",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "forgotPasswordTitle": "Forgot Password?",
+  "@forgotPasswordTitle": {
+    "description": "Forgot password screen title"
+  },
+  
+  "forgotPasswordInstructions": "Enter your email to receive a password reset link",
+  "@forgotPasswordInstructions": {
+    "description": "Forgot password instructions"
+  },
+  
+  "sendResetLink": "Send Reset Link",
+  "@sendResetLink": {
+    "description": "Send reset link button"
+  },
+  
+  "googleAccountAlreadyRegistered": "This Google account email is already registered, please login",
+  "@googleAccountAlreadyRegistered": {
+    "description": "Google account already registered error"
+  },
+  
+  "fillAllFields": "Please fill in all fields",
+  "@fillAllFields": {
+    "description": "Fill all fields validation error"
+  },
+  
+  "usernameMinLength3": "Username must be at least 3 characters",
+  "@usernameMinLength3": {
+    "description": "Username minimum 3 characters error"
+  },
+  
+  "usernameMaxLength15": "Username must not exceed 15 characters",
+  "@usernameMaxLength15": {
+    "description": "Username maximum 15 characters error"
+  },
+  
+  "emailTooLong": "Email is too long (maximum 254 characters)",
+  "@emailTooLong": {
+    "description": "Email too long error"
+  },
+  
+  "enterValidEmail": "Please enter a valid email",
+  "@enterValidEmail": {
+    "description": "Enter valid email error"
+  },
+  
+  "emailLocalPartTooLong": "Email local part is too long (maximum 64 characters)",
+  "@emailLocalPartTooLong": {
+    "description": "Email local part too long error"
+  },
+  
+  "emailDomainTooLong": "Email domain is too long (maximum 255 characters)",
+  "@emailDomainTooLong": {
+    "description": "Email domain too long error"
+  },
+  
+  "passwordMinLength8": "Password must be at least 8 characters",
+  "@passwordMinLength8": {
+    "description": "Password minimum 8 characters error"
+  },
+  
+  "passwordInvalidCharacters": "Password must contain only English letters, numbers, and symbols",
+  "@passwordInvalidCharacters": {
+    "description": "Password invalid characters error"
+  },
+  
+  "passwordsDoNotMatch": "Passwords do not match",
+  "@passwordsDoNotMatch": {
+    "description": "Passwords do not match error"
+  },
+  
+  "emailAlreadyInUse": "Email is already in use",
+  "@emailAlreadyInUse": {
+    "description": "Email already in use error"
+  },
+  
+  "pleaseEnterEmail": "Please enter email",
+  "@pleaseEnterEmail": {
+    "description": "Please enter email error"
+  },
+  
+  "emailFormatInvalid": "Email format is invalid",
+  "@emailFormatInvalid": {
+    "description": "Email format invalid error"
+  },
+  
+  "passwordStrength": "Password strength: {strength}",
+  "@passwordStrength": {
+    "description": "Password strength indicator",
+    "placeholders": {
+      "strength": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "passwordStrengthWeak": "Weak",
+  "@passwordStrengthWeak": {
+    "description": "Weak password strength"
+  },
+  
+  "passwordStrengthMedium": "Medium",
+  "@passwordStrengthMedium": {
+    "description": "Medium password strength"
+  },
+  
+  "passwordStrengthStrong": "Strong",
+  "@passwordStrengthStrong": {
+    "description": "Strong password strength"
+  },
+  
+  "passwordRequirements": "Must contain at least 8 characters with English letters",
+  "@passwordRequirements": {
+    "description": "Password requirements hint"
+  },
+  
+  "usernameAllowedCharacters": "Only English letters, numbers, and symbols - _ are allowed",
+  "@usernameAllowedCharacters": {
+    "description": "Username allowed characters hint"
+  },
+  
+  "createAccountButton": "Create Account",
+  "@createAccountButton": {
+    "description": "Create account button text in interests selection"
+  },
+  
+  "switchingToEnglish": "Switching to English...",
+  "@switchingToEnglish": {
+    "description": "Switching to English loading message"
+  },
+  
+  "switchingToArabic": "Switching to Arabic...",
+  "@switchingToArabic": {
+    "description": "Switching to Arabic loading message"
+  },
+  
+  "languageChangeError": "Error changing language",
+  "@languageChangeError": {
+    "description": "Language change error message"
+  },
+  
+  "invalidCredentials": "Invalid login credentials, please check and try again",
+  "@invalidCredentials": {
+    "description": "Invalid login credentials error"
+  },
+  
+  "emailAlreadyRegistered": "Email is already registered, please login or use another email",
+  "@emailAlreadyRegistered": {
+    "description": "Email already registered error"
+  },
+  
+  "invalidEmailAddress": "Invalid email address, please enter a valid email",
+  "@invalidEmailAddress": {
+    "description": "Invalid email address error"
+  },
+  
+  "weakPassword": "Password is too weak, it must be at least 6 characters",
+  "@weakPassword": {
+    "description": "Weak password error"
+  },
+  
+  "accountDisabled": "Account has been disabled, please contact support",
+  "@accountDisabled": {
+    "description": "Account disabled error"
+  },
+  
+  "tooManyAttempts": "Too many attempts, please try again later",
+  "@tooManyAttempts": {
+    "description": "Too many attempts error"
+  },
+  
+  "unexpectedError": "An unexpected error occurred, please try again",
+  "@unexpectedError": {
+    "description": "Unexpected error message"
+  },
+  
+  "pleaseEnterAllData": "Please enter all required data",
+  "@pleaseEnterAllData": {
+    "description": "Please enter all required data error"
+  },
+  
+  "invalidLoginCredentials": "Invalid login credentials",
+  "@invalidLoginCredentials": {
+    "description": "Invalid login credentials short error"
+  },
+  
+  "invalidCredentialsData": "Invalid credentials data",
+  "@invalidCredentialsData": {
+    "description": "Invalid credentials data error"
+  },
+  
+  "verificationError": "An error occurred during data verification",
+  "@verificationError": {
+    "description": "Verification error message"
+  },
+  
+  "invalidEmail": "Invalid email",
+  "@invalidEmail": {
+    "description": "Invalid email short error"
+  },
+  
+  "operationNotAllowed": "Operation not allowed",
+  "@operationNotAllowed": {
+    "description": "Operation not allowed error"
+  },
+  
+  "unknownError": "Unknown error occurred",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
+  
+  "accountCreationFailed": "Account creation failed, please try again",
+  "@accountCreationFailed": {
+    "description": "Account creation failed error"
+  },
+  
+  "googleSignInError": "An unexpected error occurred while signing in with Google",
+  "@googleSignInError": {
+    "description": "Google sign in error"
+  },
+  
+  "googleAccountNotRegistered": "Google account is not registered in the app, please create a new account first",
+  "@googleAccountNotRegistered": {
+    "description": "Google account not registered error"
+  },
+  
+  "passwordMinLength6": "Password must be at least 6 characters",
+  "@passwordMinLength6": {
+    "description": "Password minimum 6 characters error"
+  }
+}

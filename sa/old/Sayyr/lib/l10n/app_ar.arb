@@ -1,0 +1,2860 @@
+{
+  "@@locale": "ar",
+  "appTitle": "صير",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "settings": "الإعدادات",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  
+  "account": "الحساب",
+  "@account": {
+    "description": "Account section header"
+  },
+  
+  "personalInfo": "المعلومات الشخصية",
+  "@personalInfo": {
+    "description": "Personal information option"
+  },
+  
+  "personalInfoSubtitle": "البريد الإلكتروني وتاريخ الميلاد",
+  "@personalInfoSubtitle": {
+    "description": "Personal information subtitle"
+  },
+  
+  "language": "اللغة",
+  "@language": {
+    "description": "Language option"
+  },
+  
+  "languageSubtitle": "اختر لغة التطبيق",
+  "@languageSubtitle": {
+    "description": "Language selection subtitle"
+  },
+  
+  "support": "الدعم",
+  "@support": {
+    "description": "Support section header"
+  },
+  
+  "contactUs": "تواصل معنا",
+  "@contactUs": {
+    "description": "Contact us option"
+  },
+  
+  "signOut": "تسجيل الخروج",
+  "@signOut": {
+    "description": "Sign out button"
+  },
+  
+  "languageSelection": "اختيار اللغة",
+  "@languageSelection": {
+    "description": "Language selection page title"
+  },
+  
+  "selectLanguage": "اختر لغة التطبيق",
+  "@selectLanguage": {
+    "description": "Select app language instruction"
+  },
+  
+  "arabic": "العربية",
+  "@arabic": {
+    "description": "Arabic language name"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  
+  "currentLanguage": "اللغة الحالية",
+  "@currentLanguage": {
+    "description": "Current language label"
+  },
+  
+  "languageChanged": "تم تغيير اللغة بنجاح",
+  "@languageChanged": {
+    "description": "Language changed success message"
+  },
+  
+  "restartApp": "قد تحتاج إلى إعادة تشغيل التطبيق لرؤية جميع التغييرات",
+  "@restartApp": {
+    "description": "Restart app message"
+  },
+  
+  "themeSelection": "اختيار المظهر",
+  "@themeSelection": {
+    "description": "Theme selection page title"
+  },
+  
+  "selectTheme": "اختر مظهر التطبيق",
+  "@selectTheme": {
+    "description": "Select app theme instruction"
+  },
+  
+  "lightTheme": "المظهر الفاتح",
+  "@lightTheme": {
+    "description": "Light theme name"
+  },
+  
+  "darkTheme": "المظهر الداكن",
+  "@darkTheme": {
+    "description": "Dark theme name"
+  },
+  
+  "systemTheme": "مظهر النظام",
+  "@systemTheme": {
+    "description": "System theme name"
+  },
+  
+  "lightThemeDescription": "مظهر فاتح مريح للعين في النهار",
+  "@lightThemeDescription": {
+    "description": "Light theme description"
+  },
+  
+  "darkThemeDescription": "مظهر داكن يريح العين في الليل",
+  "@darkThemeDescription": {
+    "description": "Dark theme description"
+  },
+  
+  "systemThemeDescription": "يتبع إعدادات مظهر جهازك",
+  "@systemThemeDescription": {
+    "description": "System theme description"
+  },
+  
+  "currentTheme": "المظهر الحالي",
+  "@currentTheme": {
+    "description": "Current theme label"
+  },
+  
+  "themeChanged": "تم تغيير المظهر إلى",
+  "@themeChanged": {
+    "description": "Theme changed success message"
+  },
+  
+  "themeSelectionInfo": "سيتم تطبيق المظهر على جميع شاشات التطبيق فوراً",
+  "@themeSelectionInfo": {
+    "description": "Theme selection information"
+  },
+  
+  "appearance": "المظهر",
+  "@appearance": {
+    "description": "Appearance section header"
+  },
+  
+  "appearanceSubtitle": "اختر مظهر التطبيق",
+  "@appearanceSubtitle": {
+    "description": "Appearance subtitle"
+  },
+  
+  "welcomeTitle": "مرحبًا بك في سَيِّر",
+  "@welcomeTitle": {
+    "description": "Welcome screen title"
+  },
+  
+  "welcomeSubtitle": "اكتشف أماكن جديدة وشارك تجاربك",
+  "@welcomeSubtitle": {
+    "description": "Welcome screen subtitle"
+  },
+  
+  "login": "تسجيل الدخول",
+  "@login": {
+    "description": "Login button text"
+  },
+  
+  "createAccount": "إنشاء حساب جديد",
+  "@createAccount": {
+    "description": "Create account button text"
+  },
+  
+  "username": "اسم المستخدم",
+  "@username": {
+    "description": "Username field label"
+  },
+  
+  "email": "البريد الإلكتروني",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "كلمة المرور",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "confirmPassword": "تأكيد كلمة المرور",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+  
+  "dontHaveAccount": "ليس لديك حساب؟",
+  "@dontHaveAccount": {
+    "description": "Don't have account question"
+  },
+  
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "@alreadyHaveAccount": {
+    "description": "Already have account question"
+  },
+  
+  "signup": "تسجيل",
+  "@signup": {
+    "description": "Sign up button text"
+  },
+  
+  "orContinueWith": "أو تابع باستخدام",
+  "@orContinueWith": {
+    "description": "Divider text for social login"
+  },
+  
+  "continueWithGoogle": "متابعة مع جوجل",
+  "@continueWithGoogle": {
+    "description": "Google login button"
+  },
+  
+  "agreeToTerms": "بالتسجيل، أنت توافق على",
+  "@agreeToTerms": {
+    "description": "Terms agreement text"
+  },
+  
+  "termsAndConditions": "الشروط والأحكام",
+  "@termsAndConditions": {
+    "description": "Terms and conditions link"
+  },
+  
+  "and": "و",
+  "@and": {
+    "description": "Conjunction word"
+  },
+  
+  "privacyPolicy": "سياسة الخصوصية",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  
+  "verifying": "جاري التحقق...",
+  "@verifying": {
+    "description": "Verifying loading message"
+  },
+  
+  "usernameAlreadyExists": "اسم المستخدم موجود بالفعل",
+  "@usernameAlreadyExists": {
+    "description": "Username exists error"
+  },
+  
+  "usernameTooLong": "اسم المستخدم طويل جداً",
+  "@usernameTooLong": {
+    "description": "Username too long error"
+  },
+  
+  "usernameAvailable": "اسم المستخدم متاح",
+  "@usernameAvailable": {
+    "description": "Username available success"
+  },
+  
+  "usernameMinLength": "يجب أن يحتوي اسم المستخدم على 3 أحرف على الأقل",
+  "@usernameMinLength": {
+    "description": "Username minimum length error"
+  },
+  
+  "name": "الإسم",
+  "@name": {
+    "description": "Name field label"
+  },
+  
+  "nameTooLong": "الإسم طويل جداً",
+  "@nameTooLong": {
+    "description": "Name too long error"
+  },
+  
+  "profile": "الملف الشخصي",
+  "@profile": {
+    "description": "Profile screen title"
+  },
+  
+  "editProfile": "تعديل الملف الشخصي",
+  "@editProfile": {
+    "description": "Edit profile button/screen title"
+  },
+  
+  "saveProfile": "حفظ الملف",
+  "@saveProfile": {
+    "description": "Save profile button"
+  },
+  
+  "profileSavedSuccessfully": "تم حفظ الملف الشخصي بنجاح",
+  "@profileSavedSuccessfully": {
+    "description": "Profile saved success message"
+  },
+  
+  "photoGallery": "معرض الصور",
+  "@photoGallery": {
+    "description": "Photo gallery option"
+  },
+  
+  "camera": "الكاميرا",
+  "@camera": {
+    "description": "Camera option"
+  },
+  
+  "removePhoto": "إزالة الصورة",
+  "@removePhoto": {
+    "description": "Remove photo option"
+  },
+  
+  "imageTooLarge": "الصورة كبيرة جداً ({size}). الحد الأقصى هو {maxSize}.",
+  "@imageTooLarge": {
+    "description": "Image too large error",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "maxSize": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ok": "حسناً",
+  "@ok": {
+    "description": "OK button"
+  },
+  
+  "permissionDenied": "لم يتم السماح بالوصول إلى {source}",
+  "@permissionDenied": {
+    "description": "Permission denied error",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "settingsAction": "الإعدادات",
+  "@settingsAction": {
+    "description": "Settings action button"
+  },
+  
+  "errorOccurred": "حدث خطأ: {message}",
+  "@errorOccurred": {
+    "description": "Generic error message",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "profilePhotoRemoved": "تم إزالة الصورة الشخصية",
+  "@profilePhotoRemoved": {
+    "description": "Photo removed message"
+  },
+  
+  "undo": "تراجع",
+  "@undo": {
+    "description": "Undo action"
+  },
+  
+  "gender": "الجنس",
+  "@gender": {
+    "description": "Gender field label"
+  },
+  
+  "male": "ذكر",
+  "@male": {
+    "description": "Male gender option"
+  },
+  
+  "female": "أنثى",
+  "@female": {
+    "description": "Female gender option"
+  },
+  
+  "preferNotToSay": "أفضل عدم الإفصاح",
+  "@preferNotToSay": {
+    "description": "Prefer not to say gender option"
+  },
+  
+  "selectGender": "اختر الجنس",
+  "@selectGender": {
+    "description": "Select gender prompt"
+  },
+  
+  "dateOfBirth": "تاريخ الميلاد",
+  "@dateOfBirth": {
+    "description": "Date of birth field"
+  },
+  
+  "explore": "استكشف",
+  "@explore": {
+    "description": "Explore tab/section"
+  },
+  
+  "search": "ابحث",
+  "@search": {
+    "description": "Search tab/section"
+  },
+  
+  "plans": "خططك",
+  "@plans": {
+    "description": "Plans tab/section"
+  },
+  
+  "collections": "مجموعاتك",
+  "@collections": {
+    "description": "Collections tab/section"
+  },
+  
+  "yourPlans": "خططك",
+  "@yourPlans": {
+    "description": "Your plans title"
+  },
+  
+  "yourCollections": "مجموعاتك",
+  "@yourCollections": {
+    "description": "Your collections title"
+  },
+  
+  "interests": "الاهتمامات",
+  "@interests": {
+    "description": "Interests section title"
+  },
+  
+  "selectInterests": "اختر اهتماماتك",
+  "@selectInterests": {
+    "description": "Select interests instruction"
+  },
+  
+  "selectInterestsSubtitle": "اختر 3 اهتمامات على الأقل لمساعدتنا في تخصيص تجربتك",
+  "@selectInterestsSubtitle": {
+    "description": "Select interests subtitle"
+  },
+  
+  "continueButton": "متابعة",
+  "@continueButton": {
+    "description": "Continue button"
+  },
+  
+  "skip": "تخطي",
+  "@skip": {
+    "description": "Skip button"
+  },
+  
+  "creatingAccount": "جاري إنشاء الحساب...",
+  "@creatingAccount": {
+    "description": "Creating account loading message"
+  },
+  
+  "whatIsFavoriteSport": "ما هي رياضتك المفضلة؟",
+  "@whatIsFavoriteSport": {
+    "description": "Favorite sport question"
+  },
+  
+  "whatIsFavoriteCuisine": "ما هو مطبخك المفضل؟",
+  "@whatIsFavoriteCuisine": {
+    "description": "Favorite cuisine question"
+  },
+  
+  "whatAreFavoriteTeams": "ما هي فرقك المفضلة؟",
+  "@whatAreFavoriteTeams": {
+    "description": "Favorite teams question"
+  },
+  
+  "whatAreCulturalInterests": "ما هي اهتماماتك الثقافية؟",
+  "@whatAreCulturalInterests": {
+    "description": "Cultural interests question"
+  },
+  
+  "loadingError": "حدث خطأ أثناء تحميل البيانات",
+  "@loadingError": {
+    "description": "Loading error message"
+  },
+  
+  "dateOfBirthUpdated": "تم تحديث تاريخ الميلاد بنجاح",
+  "@dateOfBirthUpdated": {
+    "description": "Date of birth updated message"
+  },
+  
+  "updateDateOfBirthError": "حدث خطأ أثناء تحديث تاريخ الميلاد",
+  "@updateDateOfBirthError": {
+    "description": "Update date of birth error"
+  },
+  
+  "createNewPlan": "إنشاء خطة جديدة",
+  "@createNewPlan": {
+    "description": "Create new plan button"
+  },
+  
+  "planName": "اسم الخطة",
+  "@planName": {
+    "description": "Plan name field"
+  },
+  
+  "enterPlanName": "أدخل اسم الخطة",
+  "@enterPlanName": {
+    "description": "Enter plan name hint"
+  },
+  
+  "pleaseEnterPlanName": "الرجاء إدخال اسم للخطة",
+  "@pleaseEnterPlanName": {
+    "description": "Please enter plan name validation"
+  },
+  
+  "create": "إنشاء",
+  "@create": {
+    "description": "Create button"
+  },
+  
+  "cancel": "إلغاء",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "addDestination": "إضافة وجهة",
+  "@addDestination": {
+    "description": "Add destination button"
+  },
+  
+  "noDestinations": "لم تتم إضافة وجهات بعد",
+  "@noDestinations": {
+    "description": "No destinations message"
+  },
+  
+  "noCurrentPlans": "لا توجد خطط حالية",
+  "@noCurrentPlans": {
+    "description": "No current plans message"
+  },
+  
+  "createNewCollection": "إنشاء مجموعة جديدة",
+  "@createNewCollection": {
+    "description": "Create new collection button"
+  },
+  
+  "collectionName": "اسم المجموعة",
+  "@collectionName": {
+    "description": "Collection name field"
+  },
+  
+  "enterCollectionName": "أدخل اسم المجموعة",
+  "@enterCollectionName": {
+    "description": "Enter collection name hint"
+  },
+  
+  "selectIcon": "اختر أيقونة",
+  "@selectIcon": {
+    "description": "Select icon instruction"
+  },
+  
+  "addToCollection": "إضافة إلى مجموعة",
+  "@addToCollection": {
+    "description": "Add to collection button"
+  },
+  
+  "save": "حفظ",
+  "@save": {
+    "description": "Save button"
+  },
+  
+  "delete": "حذف",
+  "@delete": {
+    "description": "Delete button"
+  },
+  
+  "edit": "تعديل",
+  "@edit": {
+    "description": "Edit button"
+  },
+  
+  "share": "مشاركة",
+  "@share": {
+    "description": "Share button"
+  },
+  
+  "favorites": "المفضلة",
+  "@favorites": {
+    "description": "Favorites section"
+  },
+  
+  "addToFavorites": "إضافة إلى المفضلة",
+  "@addToFavorites": {
+    "description": "Add to favorites action"
+  },
+  
+  "removeFromFavorites": "إزالة من المفضلة",
+  "@removeFromFavorites": {
+    "description": "Remove from favorites action"
+  },
+  
+  "searchDestinations": "ابحث عن وجهات",
+  "@searchDestinations": {
+    "description": "Search destinations hint"
+  },
+  
+  "nearbyPlaces": "أماكن قريبة",
+  "@nearbyPlaces": {
+    "description": "Nearby places section"
+  },
+  
+  "topRated": "الأعلى تقييماً",
+  "@topRated": {
+    "description": "Top rated section"
+  },
+  
+  "recommended": "موصى به",
+  "@recommended": {
+    "description": "Recommended section"
+  },
+  
+  "categories": "الفئات",
+  "@categories": {
+    "description": "Categories section"
+  },
+  
+  "viewAll": "عرض الكل",
+  "@viewAll": {
+    "description": "View all button"
+  },
+  
+  "loading": "جاري التحميل...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  
+  "noResults": "لا توجد نتائج",
+  "@noResults": {
+    "description": "No results message"
+  },
+  
+  "tryAgain": "حاول مرة أخرى",
+  "@tryAgain": {
+    "description": "Try again button"
+  },
+  
+  "getDirections": "الحصول على الاتجاهات",
+  "@getDirections": {
+    "description": "Get directions button"
+  },
+  
+  "openingHours": "ساعات العمل",
+  "@openingHours": {
+    "description": "Opening hours label"
+  },
+  
+  "phoneNumber": "رقم الهاتف",
+  "@phoneNumber": {
+    "description": "Phone number label"
+  },
+  
+  "website": "الموقع",
+  "@website": {
+    "description": "Website label"
+  },
+  
+  "address": "العنوان",
+  "@address": {
+    "description": "Address label"
+  },
+  
+  "rating": "التقييم",
+  "@rating": {
+    "description": "Rating label"
+  },
+  
+  "reviews": "المراجعات",
+  "@reviews": {
+    "description": "Reviews label"
+  },
+  
+  "photos": "الصور",
+  "@photos": {
+    "description": "Photos label"
+  },
+  
+  "description": "الوصف",
+  "@description": {
+    "description": "Description label"
+  },
+  
+  "overview": "نظرة عامة",
+  "@overview": {
+    "description": "Overview label"
+  },
+  
+  "details": "التفاصيل",
+  "@details": {
+    "description": "Details label"
+  },
+  
+  "location": "الموقع",
+  "@location": {
+    "description": "Location label"
+  },
+  
+  "selectLocation": "اختر الموقع",
+  "@selectLocation": {
+    "description": "Select location button"
+  },
+  
+  "currentLocation": "الموقع الحالي",
+  "@currentLocation": {
+    "description": "Current location option"
+  },
+  
+  "searchLocation": "ابحث عن موقع",
+  "@searchLocation": {
+    "description": "Search location hint"
+  },
+  
+  "confirm": "تأكيد",
+  "@confirm": {
+    "description": "Confirm button"
+  },
+  
+  "back": "رجوع",
+  "@back": {
+    "description": "Back button"
+  },
+  
+  "next": "التالي",
+  "@next": {
+    "description": "Next button"
+  },
+  
+  "done": "تم",
+  "@done": {
+    "description": "Done button"
+  },
+  
+  "close": "إغلاق",
+  "@close": {
+    "description": "Close button"
+  },
+  
+  "yes": "نعم",
+  "@yes": {
+    "description": "Yes button"
+  },
+  
+  "no": "لا",
+  "@no": {
+    "description": "No button"
+  },
+  
+  "areYouSure": "هل أنت متأكد؟",
+  "@areYouSure": {
+    "description": "Confirmation question"
+  },
+  
+  "deleteConfirmation": "هل أنت متأكد من أنك تريد حذف هذا؟",
+  "@deleteConfirmation": {
+    "description": "Delete confirmation message"
+  },
+  
+  "distance": "المسافة",
+  "@distance": {
+    "description": "Distance label"
+  },
+  
+  "duration": "المدة",
+  "@duration": {
+    "description": "Duration label"
+  },
+  
+  "route": "المسار",
+  "@route": {
+    "description": "Route label"
+  },
+  
+  "start": "بداية",
+  "@start": {
+    "description": "Start button"
+  },
+  
+  "end": "نهاية",
+  "@end": {
+    "description": "End label"
+  },
+  
+  "stops": "محطات",
+  "@stops": {
+    "description": "Stops label"
+  },
+  
+  "noPlans": "لا توجد خطط بعد",
+  "@noPlans": {
+    "description": "No plans message"
+  },
+  
+  "noCollections": "لا توجد مجموعات بعد",
+  "@noCollections": {
+    "description": "No collections message"
+  },
+  
+  "createYourFirstPlan": "أنشئ خطتك الأولى",
+  "@createYourFirstPlan": {
+    "description": "Create first plan prompt"
+  },
+  
+  "createYourFirstCollection": "أنشئ مجموعتك الأولى",
+  "@createYourFirstCollection": {
+    "description": "Create first collection prompt"
+  },
+  
+  "logout": "تسجيل الخروج",
+  "@logout": {
+    "description": "Logout button"
+  },
+  
+  "logoutConfirmation": "هل أنت متأكد من تسجيل الخروج؟",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation"
+  },
+  
+  "open": "مفتوح",
+  "@open": {
+    "description": "Open status"
+  },
+  
+  "closed": "مغلق",
+  "@closed": {
+    "description": "Closed status"
+  },
+  
+  "closingSoon": "سيغلق قريباً",
+  "@closingSoon": {
+    "description": "Closing soon status"
+  },
+  
+  "openingSoon": "سيفتح قريباً",
+  "@openingSoon": {
+    "description": "Opening soon status"
+  },
+  
+  "allDay": "طوال اليوم",
+  "@allDay": {
+    "description": "All day label"
+  },
+  
+  "notAvailable": "غير متوفر",
+  "@notAvailable": {
+    "description": "Not available message"
+  },
+  
+  "filters": "الفلاتر",
+  "@filters": {
+    "description": "Filters button"
+  },
+  
+  "sortBy": "ترتيب حسب",
+  "@sortBy": {
+    "description": "Sort by label"
+  },
+  
+  "sortByDistance": "المسافة",
+  "@sortByDistance": {
+    "description": "Sort by distance option"
+  },
+  
+  "sortByRating": "التقييم",
+  "@sortByRating": {
+    "description": "Sort by rating option"
+  },
+  
+  "sortByNewest": "الأحدث",
+  "@sortByNewest": {
+    "description": "Sort by newest option"
+  },
+  
+  "all": "الكل",
+  "@all": {
+    "description": "All filter option"
+  },
+  
+  "unitKilometer": "كم",
+  "@unitKilometer": {
+    "description": "Kilometer unit abbreviation"
+  },
+  
+  "unitMeter": "م",
+  "@unitMeter": {
+    "description": "Meter unit abbreviation"
+  },
+  
+  "unitMinute": "دقيقة",
+  "@unitMinute": {
+    "description": "Minute unit"
+  },
+  
+  "unitMinutes": "دقائق",
+  "@unitMinutes": {
+    "description": "Minutes unit (plural)"
+  },
+  
+  "unitHour": "ساعة",
+  "@unitHour": {
+    "description": "Hour unit (singular)"
+  },
+  
+  "unitHours": "ساعات",
+  "@unitHours": {
+    "description": "Hours unit (plural)"
+  },
+  
+  "apply": "تطبيق",
+  "@apply": {
+    "description": "Apply button"
+  },
+  
+  "reset": "إعادة تعيين",
+  "@reset": {
+    "description": "Reset button"
+  },
+  
+  "selectAll": "اختر الكل",
+  "@selectAll": {
+    "description": "Select all button"
+  },
+  
+  "deselectAll": "إلغاء اختيار الكل",
+  "@deselectAll": {
+    "description": "Deselect all button"
+  },
+  
+  "selectYourLocation": "اختر موقعك",
+  "@selectYourLocation": {
+    "description": "Select location prompt in app bar"
+  },
+  
+  "categoryRestaurants": "المطاعم",
+  "@categoryRestaurants": {
+    "description": "Restaurants category"
+  },
+  
+  "categoryCafes": "المقاهي",
+  "@categoryCafes": {
+    "description": "Cafes category"
+  },
+  
+  "categoryParks": "المتنزهات",
+  "@categoryParks": {
+    "description": "Parks category"
+  },
+  
+  "categoryShopping": "التسوق",
+  "@categoryShopping": {
+    "description": "Shopping category"
+  },
+  
+  "categoryTouristAttractions": "المعالم السياحية",
+  "@categoryTouristAttractions": {
+    "description": "Tourist attractions category"
+  },
+  
+  "categoryEntertainment": "الترفيه",
+  "@categoryEntertainment": {
+    "description": "Entertainment category"
+  },
+  
+  "categoryHealthBeauty": "الصحة والجمال",
+  "@categoryHealthBeauty": {
+    "description": "Health and beauty category"
+  },
+  
+  "categoryServices": "الخدمات",
+  "@categoryServices": {
+    "description": "Services category"
+  },
+  
+  "filterArabic": "عربي",
+  "@filterArabic": {
+    "description": "Arabic cuisine filter"
+  },
+  
+  "filterItalian": "إيطالي",
+  "@filterItalian": {
+    "description": "Italian cuisine filter"
+  },
+  
+  "filterAsian": "آسيوي",
+  "@filterAsian": {
+    "description": "Asian cuisine filter"
+  },
+  
+  "filterAmerican": "أمريكي",
+  "@filterAmerican": {
+    "description": "American cuisine filter"
+  },
+  
+  "filterDesserts": "حلويات",
+  "@filterDesserts": {
+    "description": "Desserts filter"
+  },
+  
+  "filterSpecialtyCoffee": "قهوة مختصة",
+  "@filterSpecialtyCoffee": {
+    "description": "Specialty coffee filter"
+  },
+  
+  "filterPopularCafes": "مقاهي شعبية",
+  "@filterPopularCafes": {
+    "description": "Popular cafes filter"
+  },
+  
+  "filterQuietCafes": "مقاهي هادئة",
+  "@filterQuietCafes": {
+    "description": "Quiet cafes filter"
+  },
+  
+  "filterWorkCafes": "مقاهي عمل",
+  "@filterWorkCafes": {
+    "description": "Work cafes filter"
+  },
+  
+  "filterPublicGardens": "حدائق عامة",
+  "@filterPublicGardens": {
+    "description": "Public gardens filter"
+  },
+  
+  "filterPlaygrounds": "ملاعب أطفال",
+  "@filterPlaygrounds": {
+    "description": "Playgrounds filter"
+  },
+  
+  "filterPicnicAreas": "مناطق تنزه",
+  "@filterPicnicAreas": {
+    "description": "Picnic areas filter"
+  },
+  
+  "filterNaturalGardens": "حدائق طبيعية",
+  "@filterNaturalGardens": {
+    "description": "Natural gardens filter"
+  },
+  
+  "filterMalls": "مولات",
+  "@filterMalls": {
+    "description": "Malls filter"
+  },
+  
+  "filterTraditionalMarkets": "أسواق شعبية",
+  "@filterTraditionalMarkets": {
+    "description": "Traditional markets filter"
+  },
+  
+  "filterSpecialtyStores": "متاجر متخصصة",
+  "@filterSpecialtyStores": {
+    "description": "Specialty stores filter"
+  },
+  
+  "filterOutlets": "منافذ تجارية",
+  "@filterOutlets": {
+    "description": "Outlets filter"
+  },
+  
+  "filterHistorical": "تاريخية",
+  "@filterHistorical": {
+    "description": "Historical filter"
+  },
+  
+  "filterCultural": "ثقافية",
+  "@filterCultural": {
+    "description": "Cultural filter"
+  },
+  
+  "filterNatural": "طبيعية",
+  "@filterNatural": {
+    "description": "Natural filter"
+  },
+  
+  "filterRecreational": "ترفيهية",
+  "@filterRecreational": {
+    "description": "Recreational filter"
+  },
+  
+  "filterGames": "ألعاب",
+  "@filterGames": {
+    "description": "Games filter"
+  },
+  
+  "filterCinema": "سينما",
+  "@filterCinema": {
+    "description": "Cinema filter"
+  },
+  
+  "filterBowling": "بولينغ",
+  "@filterBowling": {
+    "description": "Bowling filter"
+  },
+  
+  "filterKarting": "كارتينغ",
+  "@filterKarting": {
+    "description": "Karting filter"
+  },
+  
+  "filterTrampoline": "ترامبولين",
+  "@filterTrampoline": {
+    "description": "Trampoline filter"
+  },
+  
+  "filterSalons": "صالونات",
+  "@filterSalons": {
+    "description": "Salons filter"
+  },
+  
+  "filterBeautyCenters": "مراكز تجميل",
+  "@filterBeautyCenters": {
+    "description": "Beauty centers filter"
+  },
+  
+  "filterMassage": "مساج",
+  "@filterMassage": {
+    "description": "Massage filter"
+  },
+  
+  "filterGyms": "نوادي رياضية",
+  "@filterGyms": {
+    "description": "Gyms filter"
+  },
+  
+  "filterBanks": "بنوك",
+  "@filterBanks": {
+    "description": "Banks filter"
+  },
+  
+  "filterATMs": "صرافات",
+  "@filterATMs": {
+    "description": "ATMs filter"
+  },
+  
+  "filterHospitals": "مستشفيات",
+  "@filterHospitals": {
+    "description": "Hospitals filter"
+  },
+  
+  "filterPharmacies": "صيدليات",
+  "@filterPharmacies": {
+    "description": "Pharmacies filter"
+  },
+  
+  "filterPostOffices": "مكاتب بريد",
+  "@filterPostOffices": {
+    "description": "Post offices filter"
+  },
+  
+  "categoryRestaurantsSubtitle": "اكتشف أفضل المطاعم",
+  "@categoryRestaurantsSubtitle": {
+    "description": "Restaurants category subtitle"
+  },
+  
+  "categoryCafesSubtitle": "أجواء مميزة ومشروبات",
+  "@categoryCafesSubtitle": {
+    "description": "Cafes category subtitle"
+  },
+  
+  "categoryParksSubtitle": "استمتع بالطبيعة",
+  "@categoryParksSubtitle": {
+    "description": "Parks category subtitle"
+  },
+  
+  "categoryShoppingSubtitle": "مراكز التسوق والمولات",
+  "@categoryShoppingSubtitle": {
+    "description": "Shopping category subtitle"
+  },
+  
+  "categoryTouristAttractionsSubtitle": "اكتشف تاريخ المدينة",
+  "@categoryTouristAttractionsSubtitle": {
+    "description": "Tourist attractions category subtitle"
+  },
+  
+  "categoryEntertainmentSubtitle": "أنشطة ممتعة ومثيرة",
+  "@categoryEntertainmentSubtitle": {
+    "description": "Entertainment category subtitle"
+  },
+  
+  "categoryHealthBeautySubtitle": "مراكز الصحة والعناية",
+  "@categoryHealthBeautySubtitle": {
+    "description": "Health and beauty category subtitle"
+  },
+  
+  "categoryServicesSubtitle": "بنوك ومصارف وخدمات",
+  "@categoryServicesSubtitle": {
+    "description": "Services category subtitle"
+  },
+  
+  "browseCategories": "تصفح الفئات",
+  "@browseCategories": {
+    "description": "Browse categories title"
+  },
+  
+  "sortAndFilter": "ترتيب وتصفية:",
+  "@sortAndFilter": {
+    "description": "Sort and filter label"
+  },
+  
+  "filterOptions": "خيارات التصفية والترتيب",
+  "@filterOptions": {
+    "description": "Filter options title"
+  },
+  
+  "sortByLabel": "ترتيب حسب:",
+  "@sortByLabel": {
+    "description": "Sort by label"
+  },
+  
+  "filterByType": "تصفية حسب النوع:",
+  "@filterByType": {
+    "description": "Filter by type label"
+  },
+  
+  "placesFound": "تم العثور على {count} مكان",
+  "@placesFound": {
+    "description": "Places found count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "nearYou": "بالقرب منك",
+  "@nearYou": {
+    "description": "Near you label"
+  },
+  
+  "noResultsFor": "لا توجد نتائج للبحث \"{query}\"",
+  "@noResultsFor": {
+    "description": "No results for search query",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "filterOptionsTooltip": "خيارات التصفية",
+  "@filterOptionsTooltip": {
+    "description": "Filter options tooltip"
+  },
+  
+  "noPlacesInCategory": "لا توجد أماكن في هذه الفئة",
+  "@noPlacesInCategory": {
+    "description": "No places in category message"
+  },
+  
+  "tryOtherKeywords": "جرب البحث بكلمات أخرى",
+  "@tryOtherKeywords": {
+    "description": "Try searching with other keywords"
+  },
+  
+  "tryOtherArea": "جرب البحث في منطقة أخرى",
+  "@tryOtherArea": {
+    "description": "Try searching in another area"
+  },
+  
+  "searchInCategory": "ابحث في {category}...",
+  "@searchInCategory": {
+    "description": "Search in category hint",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "searchHint": "ابحث عن وجهات، مطاعم، مقاهي...",
+  "@searchHint": {
+    "description": "Search bar hint text"
+  },
+  
+  "tryOtherKeywordsOrSuggestions": "جرب البحث بكلمات أخرى أو اختر من الاقتراحات",
+  "@tryOtherKeywordsOrSuggestions": {
+    "description": "Try other keywords or choose from suggestions"
+  },
+  
+  "newSearch": "بحث جديد",
+  "@newSearch": {
+    "description": "New search button text"
+  },
+  
+  "searchHistory": "البحث السابق",
+  "@searchHistory": {
+    "description": "Search history title"
+  },
+  
+  "clearAll": "مسح الكل",
+  "@clearAll": {
+    "description": "Clear all button text"
+  },
+  
+  "noPreviousSearches": "لا يوجد عمليات بحث سابقة",
+  "@noPreviousSearches": {
+    "description": "No previous searches message"
+  },
+  
+  "yourCurrentLocation": "موقعك الحالي",
+  "@yourCurrentLocation": {
+    "description": "Your current location label"
+  },
+  
+  "startingPoint": "نقطة البداية",
+  "@startingPoint": {
+    "description": "Starting point label for route"
+  },
+  
+  "placeTypeCafe": "مقهى",
+  "@placeTypeCafe": {
+    "description": "Cafe place type"
+  },
+  
+  "placeTypeRestaurant": "مطعم",
+  "@placeTypeRestaurant": {
+    "description": "Restaurant place type"
+  },
+  
+  "placeTypeBakery": "مخبز",
+  "@placeTypeBakery": {
+    "description": "Bakery place type"
+  },
+  
+  "placeTypeBar": "بار",
+  "@placeTypeBar": {
+    "description": "Bar place type"
+  },
+  
+  "placeTypeTouristAttraction": "معلم سياحي",
+  "@placeTypeTouristAttraction": {
+    "description": "Tourist attraction place type"
+  },
+  
+  "placeTypeLandmark": "معلم بارز",
+  "@placeTypeLandmark": {
+    "description": "Landmark place type"
+  },
+  
+  "placeTypePointOfInterest": "نقطة اهتمام",
+  "@placeTypePointOfInterest": {
+    "description": "Point of interest place type"
+  },
+  
+  "placeTypeStore": "متجر",
+  "@placeTypeStore": {
+    "description": "Store place type"
+  },
+  
+  "placeTypeShoppingMall": "مركز تسوق",
+  "@placeTypeShoppingMall": {
+    "description": "Shopping mall place type"
+  },
+  
+  "placeTypeClothing": "ملابس",
+  "@placeTypeClothing": {
+    "description": "Clothing store place type"
+  },
+  
+  "placeTypeHotel": "فندق",
+  "@placeTypeHotel": {
+    "description": "Hotel place type"
+  },
+  
+  "placeTypeResort": "منتجع",
+  "@placeTypeResort": {
+    "description": "Resort place type"
+  },
+  
+  "placeTypeMuseum": "متحف",
+  "@placeTypeMuseum": {
+    "description": "Museum place type"
+  },
+  
+  "placeTypeArtGallery": "معرض فني",
+  "@placeTypeArtGallery": {
+    "description": "Art gallery place type"
+  },
+  
+  "placeTypePark": "حديقة",
+  "@placeTypePark": {
+    "description": "Park place type"
+  },
+  
+  "placeTypeMosque": "مسجد",
+  "@placeTypeMosque": {
+    "description": "Mosque place type"
+  },
+  
+  "placeTypeStadium": "استاد",
+  "@placeTypeStadium": {
+    "description": "Stadium place type"
+  },
+  
+  "placeTypeGym": "صالة رياضية",
+  "@placeTypeGym": {
+    "description": "Gym place type"
+  },
+  
+  "placeTypeSalon": "صالون تجميل",
+  "@placeTypeSalon": {
+    "description": "Beauty salon place type"
+  },
+  
+  "placeTypeBarber": "حلاق",
+  "@placeTypeBarber": {
+    "description": "Barber shop place type"
+  },
+  
+  "placeTypeSupermarket": "سوبرماركت",
+  "@placeTypeSupermarket": {
+    "description": "Supermarket place type"
+  },
+  
+  "placeTypeLibrary": "مكتبة",
+  "@placeTypeLibrary": {
+    "description": "Library place type"
+  },
+  
+  "placeTypeCinema": "سينما",
+  "@placeTypeCinema": {
+    "description": "Cinema place type"
+  },
+  
+  "placeTypeSchool": "مدرسة",
+  "@placeTypeSchool": {
+    "description": "School place type"
+  },
+  
+  "placeTypeUniversity": "جامعة",
+  "@placeTypeUniversity": {
+    "description": "University place type"
+  },
+  
+  "placeTypePharmacy": "صيدلية",
+  "@placeTypePharmacy": {
+    "description": "Pharmacy place type"
+  },
+  
+  "placeTypeHospital": "مستشفى",
+  "@placeTypeHospital": {
+    "description": "Hospital place type"
+  },
+  
+  "placeTypeSpa": "سبا",
+  "@placeTypeSpa": {
+    "description": "Spa place type"
+  },
+  
+  "placeTypeEntertainment": "ترفيه",
+  "@placeTypeEntertainment": {
+    "description": "Entertainment place type"
+  },
+  
+  "placeTypeElectronics": "إلكترونيات",
+  "@placeTypeElectronics": {
+    "description": "Electronics store place type"
+  },
+  
+  "placeTypeDestination": "وجهة",
+  "@placeTypeDestination": {
+    "description": "Generic destination place type"
+  },
+  
+  "savingChanges": "جاري الحفظ...",
+  "@savingChanges": {
+    "description": "Saving changes loading message"
+  },
+  
+  "saveChanges": "حفظ التغييرات",
+  "@saveChanges": {
+    "description": "Save changes button"
+  },
+  
+  "onlyEnglishLetters": "يسمح فقط بالأحرف الإنجليزية والأرقام",
+  "@onlyEnglishLetters": {
+    "description": "Username validation error"
+  },
+  
+  "publicProfile": "لن تكون هذه جزءًا من ملفك العام",
+  "@publicProfile": {
+    "description": "Gender privacy message"
+  },
+  
+  "selectDateOfBirth": "اختر تاريخ الميلاد",
+  "@selectDateOfBirth": {
+    "description": "Date picker title"
+  },
+  
+  "genderSelected": "تم اختيار الجنس",
+  "@genderSelected": {
+    "description": "Default gender selected message"
+  },
+  
+  "nameMaxLength": "يجب ألا يتجاوز الاسم 30 حرفًا",
+  "@nameMaxLength": {
+    "description": "Name validation error"
+  },
+  
+  "usernameMaxLength": "يجب ألا يتجاوز اسم المستخدم 15 حرفًا",
+  "@usernameMaxLength": {
+    "description": "Username validation error"
+  },
+  
+  "usernameMinLengthValidation": "يجب أن يحتوي اسم المستخدم على 3 أحرف على الأقل",
+  "@usernameMinLengthValidation": {
+    "description": "Username min length validation"
+  },
+  
+  "yourStats": "إحصائياتك",
+  "@yourStats": {
+    "description": "Stats card title"
+  },
+  
+  "goodMorning": "صباح الخير",
+  "@goodMorning": {
+    "description": "Morning greeting"
+  },
+  
+  "goodAfternoon": "مساء الخير",
+  "@goodAfternoon": {
+    "description": "Afternoon greeting"
+  },
+  
+  "goodEvening": "مساء الخير",
+  "@goodEvening": {
+    "description": "Evening greeting"
+  },
+  
+  "whereDoYouWantToExplore": "وين تبي تسَيِّر اليوم؟",
+  "@whereDoYouWantToExplore": {
+    "description": "Explore prompt message"
+  },
+  
+  "sayyrSelections": "اختيارات سَيِّر",
+  "@sayyrSelections": {
+    "description": "Sayyr's curated selections section title"
+  },
+  
+  "nearbyRestaurants": "مطاعم قريبة منك",
+  "@nearbyRestaurants": {
+    "description": "Nearby restaurants section title"
+  },
+  
+  "nearbyCoffeeShops": "مقاهي قريبة منك",
+  "@nearbyCoffeeShops": {
+    "description": "Nearby coffee shops section title"
+  },
+  
+  "noSelectionsAvailable": "لا توجد اختيارات متاحة",
+  "@noSelectionsAvailable": {
+    "description": "Empty state for selections"
+  },
+  
+  "noNearbyRestaurants": "لا توجد مطاعم قريبة",
+  "@noNearbyRestaurants": {
+    "description": "Empty state for restaurants"
+  },
+  
+  "noNearbyCoffeeShops": "لا توجد مقاهي قريبة",
+  "@noNearbyCoffeeShops": {
+    "description": "Empty state for coffee shops"
+  },
+  
+  "retry": "إعادة المحاولة",
+  "@retry": {
+    "description": "Retry button"
+  },
+  
+  "call": "اتصال",
+  "@call": {
+    "description": "Call button"
+  },
+  
+  "enterYourLocation": "ادخل موقعك",
+  "@enterYourLocation": {
+    "description": "Enter your location title"
+  },
+  
+  "lookingForYou": "قاعدين ندورك ...",
+  "@lookingForYou": {
+    "description": "Loading address message"
+  },
+  
+  "confirmLocation": "تأكيد الموقع",
+  "@confirmLocation": {
+    "description": "Confirm location button"
+  },
+  
+  "saving": "جاري الحفظ...",
+  "@saving": {
+    "description": "Saving message"
+  },
+  
+  "selectLocationInSaudi": "الرجاء اختيار موقع داخل المملكة العربية السعودية",
+  "@selectLocationInSaudi": {
+    "description": "Select location in Saudi Arabia message"
+  },
+  
+  "pleaseSelectLocation": "❗ الرجاء اختيار موقع",
+  "@pleaseSelectLocation": {
+    "description": "Please select location message"
+  },
+  
+  "enterAddressManually": "أدخل العنوان يدوياً",
+  "@enterAddressManually": {
+    "description": "Enter address manually hint"
+  },
+  
+  "locationNotFound": "⚠️ تعذر العثور على هذا العنوان، يرجى المحاولة مرة أخرى",
+  "@locationNotFound": {
+    "description": "Location not found message"
+  },
+  
+  "locationPermissionDenied": "تم رفض إذن الموقع. يرجى تفعيله من إعدادات الجهاز للحصول على تجربة أفضل.",
+  "@locationPermissionDenied": {
+    "description": "Location permission denied message"
+  },
+  
+  "unknownLocation": "موقع غير معروف",
+  "@unknownLocation": {
+    "description": "Unknown location default text"
+  },
+  
+  "directions": "الإتجاهات",
+  "@directions": {
+    "description": "Directions button"
+  },
+  
+  "destinationNotAvailable": "موقع الوجهة غير متوفر",
+  "@destinationNotAvailable": {
+    "description": "Destination location not available"
+  },
+  
+  "failedToCall": "فشل في الاتصال بالوجهة",
+  "@failedToCall": {
+    "description": "Failed to call destination"
+  },
+  
+  "phoneNotAvailable": "رقم الهاتف غير متوفر",
+  "@phoneNotAvailable": {
+    "description": "Phone number not available"
+  },
+  
+  "failedToOpenWebsite": "فشل في فتح الموقع الإلكتروني",
+  "@failedToOpenWebsite": {
+    "description": "Failed to open website"
+  },
+  
+  "websiteNotAvailable": "الموقع الإلكتروني غير متوفر",
+  "@websiteNotAvailable": {
+    "description": "Website not available"
+  },
+  
+  "openNow": "مفتوح الآن",
+  "@openNow": {
+    "description": "Open now status"
+  },
+  
+  "closedNow": "مغلق الآن",
+  "@closedNow": {
+    "description": "Closed now status"
+  },
+  
+  "unavailable": "غير متوفر",
+  "@unavailable": {
+    "description": "Unavailable label"
+  },
+  
+  "notAvailableWith": "{item} غير متوفر",
+  "@notAvailableWith": {
+    "description": "Item not available",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "ratingsCount": "{count} تقييم",
+  "@ratingsCount": {
+    "description": "Ratings count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "reviewsSingular": "تقييم",
+  "@reviewsSingular": {
+    "description": "Single review label"
+  },
+  
+  "noReviewsAvailable": "لا توجد تقييمات متاحة",
+  "@noReviewsAvailable": {
+    "description": "No reviews available"
+  },
+  
+  "anonymousUser": "مستخدم مجهول",
+  "@anonymousUser": {
+    "description": "Anonymous user"
+  },
+  
+  "arrivalTime": "وقت الوصول",
+  "@arrivalTime": {
+    "description": "Arrival time label"
+  },
+  
+  "withTraffic": "مع حركة المرور",
+  "@withTraffic": {
+    "description": "With traffic label"
+  },
+  
+  "arrivalTimeWithTraffic": "وقت الوصول: {time} (مع حركة المرور)",
+  "@arrivalTimeWithTraffic": {
+    "description": "Arrival time with traffic",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "arrivalTimeNormal": "وقت الوصول: {time}",
+  "@arrivalTimeNormal": {
+    "description": "Normal arrival time",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "changeTransportMode": "تغيير وسيلة النقل",
+  "@changeTransportMode": {
+    "description": "Change transport mode tooltip"
+  },
+  
+  "cannotCalculateTravelTime": "لا يمكن حساب وقت السفر، معلومات الموقع غير متوفرة",
+  "@cannotCalculateTravelTime": {
+    "description": "Cannot calculate travel time"
+  },
+  
+  "selectTransportMode": "اختر وسيلة النقل",
+  "@selectTransportMode": {
+    "description": "Select transport mode"
+  },
+  
+  "from": "من",
+  "@from": {
+    "description": "From label"
+  },
+  
+  "fromLocation": "من: {location}",
+  "@fromLocation": {
+    "description": "From location",
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "car": "سيارة",
+  "@car": {
+    "description": "Car transport mode"
+  },
+  
+  "walking": "مشي",
+  "@walking": {
+    "description": "Walking transport mode"
+  },
+  
+  "transit": "مواصلات",
+  "@transit": {
+    "description": "Transit transport mode"
+  },
+  
+  "bicycle": "دراجة",
+  "@bicycle": {
+    "description": "Bicycle transport mode"
+  },
+  
+  "locationNotAvailable": "الموقع غير متوفر",
+  "@locationNotAvailable": {
+    "description": "Location not available"
+  },
+  
+  "travelInfoNotAvailable": "معلومات الوصول غير متوفرة",
+  "@travelInfoNotAvailable": {
+    "description": "Travel info not available"
+  },
+  
+  "distanceLabel": "المسافة: {distance}",
+  "@distanceLabel": {
+    "description": "Distance label",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "unknownDestination": "وجهة غير معروفة",
+  "@unknownDestination": {
+    "description": "Unknown destination label"
+  },
+  
+  "failedToShareDestination": "فشل في مشاركة الوجهة",
+  "@failedToShareDestination": {
+    "description": "Failed to share destination error"
+  },
+  
+  "addedToCollections": "تمت الإضافة للمجموعات",
+  "@addedToCollections": {
+    "description": "Added to collections tooltip"
+  },
+  
+  "saveToCollections": "حفظ في المجموعات",
+  "@saveToCollections": {
+    "description": "Save to collections tooltip"
+  },
+  
+  "additionalInformation": "معلومات إضافية",
+  "@additionalInformation": {
+    "description": "Additional information section title"
+  },
+  
+  "locationOnMap": "الموقع على الخريطة",
+  "@locationOnMap": {
+    "description": "Location on map section title"
+  },
+  
+  "ratingsSection": "التقييمات",
+  "@ratingsSection": {
+    "description": "Ratings section title"
+  },
+  
+  "arrivalTimeSection": "وقت الوصول",
+  "@arrivalTimeSection": {
+    "description": "Arrival time section title"
+  },
+  
+  "dineIn": "تناول الطعام في المكان",
+  "@dineIn": {
+    "description": "Dine-in attribute"
+  },
+  
+  "takeout": "طلب خارجي",
+  "@takeout": {
+    "description": "Takeout attribute"
+  },
+  
+  "delivery": "توصيل",
+  "@delivery": {
+    "description": "Delivery attribute"
+  },
+  
+  "curbsidePickup": "استلام من السيارة",
+  "@curbsidePickup": {
+    "description": "Curbside pickup attribute"
+  },
+  
+  "reservable": "قابل للحجز",
+  "@reservable": {
+    "description": "Reservable attribute"
+  },
+  
+  "servesBreakfast": "يقدم فطور",
+  "@servesBreakfast": {
+    "description": "Serves breakfast attribute"
+  },
+  
+  "servesLunch": "يقدم غداء",
+  "@servesLunch": {
+    "description": "Serves lunch attribute"
+  },
+  
+  "servesDinner": "يقدم عشاء",
+  "@servesDinner": {
+    "description": "Serves dinner attribute"
+  },
+  
+  "servesBeer": "يقدم بيرة",
+  "@servesBeer": {
+    "description": "Serves beer attribute"
+  },
+  
+  "servesWine": "يقدم نبيذ",
+  "@servesWine": {
+    "description": "Serves wine attribute"
+  },
+  
+  "servesBrunch": "يقدم برنش",
+  "@servesBrunch": {
+    "description": "Serves brunch attribute"
+  },
+  
+  "servesVegetarianFood": "يقدم طعام نباتي",
+  "@servesVegetarianFood": {
+    "description": "Serves vegetarian food attribute"
+  },
+  
+  "outdoorSeating": "جلسات خارجية",
+  "@outdoorSeating": {
+    "description": "Outdoor seating attribute"
+  },
+  
+  "liveMusic": "موسيقى حية",
+  "@liveMusic": {
+    "description": "Live music attribute"
+  },
+  
+  "menuForChildren": "قائمة للأطفال",
+  "@menuForChildren": {
+    "description": "Menu for children attribute"
+  },
+  
+  "servesCocktails": "يقدم كوكتيلات",
+  "@servesCocktails": {
+    "description": "Serves cocktails attribute"
+  },
+  
+  "servesDessert": "يقدم حلويات",
+  "@servesDessert": {
+    "description": "Serves dessert attribute"
+  },
+  
+  "servesCoffee": "يقدم قهوة",
+  "@servesCoffee": {
+    "description": "Serves coffee attribute"
+  },
+  
+  "goodForChildren": "مناسب للأطفال",
+  "@goodForChildren": {
+    "description": "Good for children attribute"
+  },
+  
+  "allowsDogs": "يسمح بالكلاب",
+  "@allowsDogs": {
+    "description": "Allows dogs attribute"
+  },
+  
+  "restroom": "دورة مياه",
+  "@restroom": {
+    "description": "Restroom attribute"
+  },
+  
+  "goodForGroups": "مناسب للمجموعات",
+  "@goodForGroups": {
+    "description": "Good for groups attribute"
+  },
+  
+  "goodForWatchingSports": "مناسب لمشاهدة الرياضة",
+  "@goodForWatchingSports": {
+    "description": "Good for watching sports attribute"
+  },
+  
+  "paymentOptions": "خيارات الدفع",
+  "@paymentOptions": {
+    "description": "Payment options attribute"
+  },
+  
+  "parkingOptions": "خيارات الوقوف",
+  "@parkingOptions": {
+    "description": "Parking options attribute"
+  },
+  
+  "accessibilityOptions": "خيارات الوصول",
+  "@accessibilityOptions": {
+    "description": "Accessibility options attribute"
+  },
+  
+  "destinationOrderSaved": "تم حفظ ترتيب الوجهات بنجاح",
+  "@destinationOrderSaved": {
+    "description": "Destination order saved successfully"
+  },
+  
+  "changesCancelled": "تم إلغاء التغييرات",
+  "@changesCancelled": {
+    "description": "Changes cancelled message"
+  },
+  
+  "notEnoughDestinationsForDirections": "لا توجد وجهات كافية للتوجيه",
+  "@notEnoughDestinationsForDirections": {
+    "description": "Not enough destinations for directions"
+  },
+  
+  "reorderDestinations": "إعادة ترتيب الوجهات",
+  "@reorderDestinations": {
+    "description": "Reorder destinations mode name"
+  },
+  
+  "more": "المزيد",
+  "@more": {
+    "description": "More options tooltip"
+  },
+  
+  "dragToReorder": "اسحب الوجهات لإعادة ترتيبها",
+  "@dragToReorder": {
+    "description": "Drag to reorder instruction"
+  },
+  
+  "byUser": "بواسطة المستخدم",
+  "@byUser": {
+    "description": "By user label"
+  },
+  
+  "destination": "وجهة",
+  "@destination": {
+    "description": "Destination singular"
+  },
+  
+  "destinations": "وجهات",
+  "@destinations": {
+    "description": "Destinations plural"
+  },
+  
+  "calculatingTime": "جاري حساب الوقت...",
+  "@calculatingTime": {
+    "description": "Calculating time message"
+  },
+  
+  "calculatingDistance": "جاري حساب المسافة...",
+  "@calculatingDistance": {
+    "description": "Calculating distance message"
+  },
+  
+  "destinationChangedSuccessfully": "تم تغيير الوجهة بنجاح",
+  "@destinationChangedSuccessfully": {
+    "description": "Destination changed successfully"
+  },
+  
+  "failedToChangeDestination": "فشل في تغيير الوجهة",
+  "@failedToChangeDestination": {
+    "description": "Failed to change destination"
+  },
+  
+  "deleteDestination": "حذف الوجهة",
+  "@deleteDestination": {
+    "description": "Delete destination dialog title"
+  },
+  
+  "deleteDestinationConfirmation": "هل أنت متأكد من حذف {name}؟\nلا يمكن التراجع عن هذا الإجراء.",
+  "@deleteDestinationConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "thisDestination": "هذه الوجهة",
+  "@thisDestination": {
+    "description": "This destination fallback"
+  },
+  
+  "destinationDeleted": "تم حذف {name} بنجاح",
+  "@destinationDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "theDestination": "الوجهة",
+  "@theDestination": {
+    "description": "The destination fallback"
+  },
+  
+  "failedToDeleteDestination": "فشل في حذف الوجهة",
+  "@failedToDeleteDestination": {
+    "description": "Failed to delete destination"
+  },
+  
+  "failedToAddDestination": "فشل في إضافة الوجهة",
+  "@failedToAddDestination": {
+    "description": "Failed to add destination"
+  },
+  
+  "destinationAdded": "تمت إضافة {name} بنجاح",
+  "@destinationAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "planUpdatedSuccessfully": "تم تحديث الخطة بنجاح",
+  "@planUpdatedSuccessfully": {
+    "description": "Plan updated successfully"
+  },
+  
+  "planDeletedSuccessfully": "تم حذف الخطة بنجاح",
+  "@planDeletedSuccessfully": {
+    "description": "Plan deleted successfully"
+  },
+  
+  "maxDestinationsReached": "لقد وصلت إلى الحد الأقصى من الوجهات ({max})",
+  "@maxDestinationsReached": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "editPlan": "تعديل الخطة",
+  "@editPlan": {
+    "description": "Edit plan dialog title"
+  },
+  
+  "deletePlan": "حذف الخطة",
+  "@deletePlan": {
+    "description": "Delete plan dialog title"
+  },
+  
+  "deletePlanConfirmation": "هل أنت متأكد من حذف هذه الخطة؟",
+  "@deletePlanConfirmation": {
+    "description": "Delete plan confirmation message"
+  },
+  
+  "planCreatedSuccessfully": "تم إنشاء الخطة بنجاح",
+  "@planCreatedSuccessfully": {
+    "description": "Plan created successfully"
+  },
+  
+  "errorCreatingPlan": "حدث خطأ أثناء إنشاء الخطة",
+  "@errorCreatingPlan": {
+    "description": "Error creating plan"
+  },
+  
+  "viewDetails": "عرض التفاصيل",
+  "@viewDetails": {
+    "description": "View details button"
+  },
+  
+  "searchInPlans": "ابحث في الخطط",
+  "@searchInPlans": {
+    "description": "Search in plans hint"
+  },
+  
+  "noSearchResultsFound": "لا توجد نتائج بحث",
+  "@noSearchResultsFound": {
+    "description": "No search results found"
+  },
+  
+  "tryDifferentKeywords": "حاول بكلمات بحث أخرى",
+  "@tryDifferentKeywords": {
+    "description": "Try different keywords suggestion"
+  },
+  
+  "addNewPlanPrompt": "أضف خطة جديدة بالنقر على زر الإضافة",
+  "@addNewPlanPrompt": {
+    "description": "Add new plan prompt"
+  },
+  
+  "searchForDestinations": "ابحث عن وجهات، مطاعم، مقاهي...",
+  "@searchForDestinations": {
+    "description": "Search for destinations hint"
+  },
+  
+  "nearbyCafes": "مقاهي قريبة",
+  "@nearbyCafes": {
+    "description": "Nearby cafes"
+  },
+  
+  "parks": "متنزهات",
+  "@parks": {
+    "description": "Parks"
+  },
+  
+  "shoppingMall": "مركز تسوق",
+  "@shoppingMall": {
+    "description": "Shopping mall"
+  },
+  
+  "touristAttractions": "معالم سياحية",
+  "@touristAttractions": {
+    "description": "Tourist attractions"
+  },
+  
+  "smartSearch": "البحث الذكي",
+  "@smartSearch": {
+    "description": "Smart search title"
+  },
+  
+  "smartSearchDescription": "اوصف اللي تبحث عنه وسَيِّر بيلقاه لك",
+  "@smartSearchDescription": {
+    "description": "Smart search description"
+  },
+  
+  "loadingPlanDetails": "جاري تحميل تفاصيل الخطة...",
+  "@loadingPlanDetails": {
+    "description": "Loading plan details message"
+  },
+  
+  "cannotAddMoreDestinations": "لا يمكن إضافة أكثر من {max} وجهات",
+  "@cannotAddMoreDestinations": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "error": "خطأ",
+  "@error": {
+    "description": "Error label"
+  },
+  
+  "mapServiceTakingTooLong": "خدمة الخرائط تستغرق وقتًا طويلًا. يرجى المحاولة مرة أخرى.",
+  "@mapServiceTakingTooLong": {
+    "description": "Map service taking too long error"
+  },
+  
+  "connectionTimeout": "انتهت مهلة الاتصال. يرجى التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى.",
+  "@connectionTimeout": {
+    "description": "Connection timeout error"
+  },
+  
+  "errorLoadingMap": "حدث خطأ أثناء تحميل الخريطة. يرجى المحاولة مرة أخرى.",
+  "@errorLoadingMap": {
+    "description": "Error loading map"
+  },
+  
+  "noDestinationsSpecified": "لا توجد وجهات محددة",
+  "@noDestinationsSpecified": {
+    "description": "No destinations specified"
+  },
+  
+  "calculatingRoute": "جاري حساب المسار...",
+  "@calculatingRoute": {
+    "description": "Calculating route message"
+  },
+  
+  "cannotFindRoute": "لا يمكن إيجاد مسار بين الوجهات المحددة. يرجى المحاولة مرة أخرى.",
+  "@cannotFindRoute": {
+    "description": "Cannot find route error"
+  },
+  
+  "needTwoDestinations": "يرجى تحديد وجهتين على الأقل لعرض المسار",
+  "@needTwoDestinations": {
+    "description": "Need two destinations message"
+  },
+  
+  "destinationNumber": "وجهة {number}",
+  "@destinationNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "planOnMap": "الخطة على الخريطة",
+  "@planOnMap": {
+    "description": "Plan on map title"
+  },
+  
+  "loadingMap": "جاري تحميل الخريطة...",
+  "@loadingMap": {
+    "description": "Loading map message"
+  },
+  
+  "maxDestinationsReachedInfo": "تم الوصول للحد الأقصى ({max} وجهات)",
+  "@maxDestinationsReachedInfo": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "changeDestination": "تغيير الوجهة",
+  "@changeDestination": {
+    "description": "Change destination menu item"
+  },
+  
+  "deleteDestinationMenu": "حذف الوجهة",
+  "@deleteDestinationMenu": {
+    "description": "Delete destination menu item"
+  },
+  
+  "unknown": "غير معروف",
+  "@unknown": {
+    "description": "Unknown fallback text"
+  },
+  
+  "addressNotAvailable": "عنوان غير متوفر",
+  "@addressNotAvailable": {
+    "description": "Address not available"
+  },
+  
+  "searchInCollections": "ابحث في المجموعات",
+  "@searchInCollections": {
+    "description": "Search in collections hint"
+  },
+  
+  "noSearchResults": "لا توجد نتائج بحث",
+  "@noSearchResults": {
+    "description": "No search results message"
+  },
+  
+  "tryDifferentSearchTerms": "حاول بكلمات بحث أخرى",
+  "@tryDifferentSearchTerms": {
+    "description": "Try different search terms suggestion"
+  },
+  
+  "noDestinationsYet": "لا توجد وجهات",
+  "@noDestinationsYet": {
+    "description": "No destinations yet message"
+  },
+  
+  "singleDestination": "وجهة واحدة",
+  "@singleDestination": {
+    "description": "Single destination text"
+  },
+  
+  "destinationsCount": "{count} وجهات",
+  "@destinationsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "errorRemovingDestination": "حدث خطأ أثناء إزالة الوجهة",
+  "@errorRemovingDestination": {
+    "description": "Error removing destination"
+  },
+  
+  "cannotDeleteDefaultCollection": "لا يمكن حذف المجموعة الافتراضية",
+  "@cannotDeleteDefaultCollection": {
+    "description": "Cannot delete default collection"
+  },
+  
+  "collectionDeletedSuccessfully": "تم حذف \"{name}\" بنجاح",
+  "@collectionDeletedSuccessfully": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorDeletingCollection": "حدث خطأ أثناء حذف المجموعة",
+  "@errorDeletingCollection": {
+    "description": "Error deleting collection"
+  },
+  
+  "collectionWillBeDeletedPermanently": "سيتم حذف المجموعة من قائمة مجموعاتك نهائيًا.",
+  "@collectionWillBeDeletedPermanently": {
+    "description": "Collection will be deleted permanently message"
+  },
+  
+  "destinationsOrderSavedSuccessfully": "تم حفظ ترتيب الوجهات بنجاح",
+  "@destinationsOrderSavedSuccessfully": {
+    "description": "Destinations order saved successfully"
+  },
+  
+  "errorSavingDestinationsOrder": "حدث خطأ أثناء حفظ ترتيب الوجهات",
+  "@errorSavingDestinationsOrder": {
+    "description": "Error saving destinations order"
+  },
+  
+  "cannotReorderEmptyList": "لا يمكن إعادة ترتيب قائمة فارغة",
+  "@cannotReorderEmptyList": {
+    "description": "Cannot reorder empty list"
+  },
+  
+  "dragItemsToReorder": "اسحب العناصر لإعادة ترتيبها ثم اضغط على حفظ",
+  "@dragItemsToReorder": {
+    "description": "Drag items to reorder instruction"
+  },
+  
+  "cannotEditDefaultCollection": "لا يمكن تعديل المجموعة الافتراضية",
+  "@cannotEditDefaultCollection": {
+    "description": "Cannot edit default collection"
+  },
+  
+  "newCollection": "مجموعة جديدة",
+  "@newCollection": {
+    "description": "New collection title"
+  },
+  
+  "enterCollectionNameHint": "أدخل اسمًا للمجموعة",
+  "@enterCollectionNameHint": {
+    "description": "Enter collection name hint"
+  },
+  
+  "chooseIcon": "اختر أيقونة",
+  "@chooseIcon": {
+    "description": "Choose icon label"
+  },
+  
+  "chooseColor": "اختر لون",
+  "@chooseColor": {
+    "description": "Choose color label"
+  },
+  
+  "pleaseEnterCollectionName": "يرجى إدخال اسم للمجموعة",
+  "@pleaseEnterCollectionName": {
+    "description": "Please enter collection name validation"
+  },
+  
+  "collectionCreatedSuccessfully": "تم إنشاء المجموعة بنجاح",
+  "@collectionCreatedSuccessfully": {
+    "description": "Collection created successfully"
+  },
+  
+  "errorCreatingCollection": "حدث خطأ أثناء إنشاء المجموعة",
+  "@errorCreatingCollection": {
+    "description": "Error creating collection"
+  },
+  
+  "removedFromCollection": "تمت إزالة \"{destinationName}\" من {collectionName}",
+  "@removedFromCollection": {
+    "description": "Message when destination is removed from collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorRemovingDestinationMessage": "حدث خطأ أثناء إزالة الوجهة",
+  "@errorRemovingDestinationMessage": {
+    "description": "Error message when removing destination fails"
+  },
+  
+  "cannotDeleteDefaultCollectionMessage": "لا يمكن حذف المجموعة الافتراضية",
+  "@cannotDeleteDefaultCollectionMessage": {
+    "description": "Message when trying to delete default collection"
+  },
+  
+  "collectionDeletedMessage": "تم حذف \"{collectionName}\" بنجاح",
+  "@collectionDeletedMessage": {
+    "description": "Success message when collection is deleted",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "confirmDelete": "تأكيد الحذف",
+  "@confirmDelete": {
+    "description": "Confirm delete dialog title"
+  },
+  
+  "confirmDeleteCollection": "هل أنت متأكد من حذف مجموعة \"{collectionName}\"؟",
+  "@confirmDeleteCollection": {
+    "description": "Confirm delete collection message",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "destinationsOrderSavedMessage": "تم حفظ ترتيب الوجهات بنجاح",
+  "@destinationsOrderSavedMessage": {
+    "description": "Success message when destinations order is saved"
+  },
+  
+  "errorSavingDestinationsOrderMessage": "حدث خطأ أثناء حفظ ترتيب الوجهات",
+  "@errorSavingDestinationsOrderMessage": {
+    "description": "Error message when saving destinations order fails"
+  },
+  
+  "cannotReorderEmptyListMessage": "لا يمكن إعادة ترتيب قائمة فارغة",
+  "@cannotReorderEmptyListMessage": {
+    "description": "Message when trying to reorder empty list"
+  },
+  
+  "dragItemsToReorderMessage": "اسحب العناصر لإعادة ترتيبها ثم اضغط على حفظ",
+  "@dragItemsToReorderMessage": {
+    "description": "Instructions for reordering items"
+  },
+  
+  "errorSavingDestination": "حدث خطأ أثناء حفظ الوجهة",
+  "@errorSavingDestination": {
+    "description": "Error message when saving destination fails"
+  },
+  
+  "addedToCollectionSuccess": "تمت إضافة \"{destinationName}\" إلى {collectionName}",
+  "@addedToCollectionSuccess": {
+    "description": "Success message when destination is added to a collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "removedFromCollectionSuccess": "تمت إزالة \"{destinationName}\" من {collectionName}",
+  "@removedFromCollectionSuccess": {
+    "description": "Success message when destination is removed from a collection",
+    "placeholders": {
+      "destinationName": {
+        "type": "String"
+      },
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "savedToCollections": "تم الحفظ في المجموعات",
+  "@savedToCollections": {
+    "description": "Success message when destination is saved to multiple collections"
+  },
+  
+  "editCollection": "تعديل المجموعة",
+  "@editCollection": {
+    "description": "Edit collection menu item"
+  },
+  
+  "cannotEditDefaultCollectionMessage": "لا يمكن تعديل المجموعة الافتراضية",
+  "@cannotEditDefaultCollectionMessage": {
+    "description": "Message when trying to edit default collection"
+  },
+  
+  "reorder": "إعادة الترتيب",
+  "@reorder": {
+    "description": "Reorder menu item"
+  },
+  
+  "deleteCollection": "حذف المجموعة",
+  "@deleteCollection": {
+    "description": "Delete collection menu item"
+  },
+  
+  "cannotDeleteDefaultCollectionMenuItem": "لا يمكن حذف المجموعة الافتراضية",
+  "@cannotDeleteDefaultCollectionMenuItem": {
+    "description": "Menu item for default collection that cannot be deleted"
+  },
+  
+  "pleaseEnterCollectionNameMessage": "يرجى إدخال اسم للمجموعة",
+  "@pleaseEnterCollectionNameMessage": {
+    "description": "Validation message when collection name is empty"
+  },
+  
+  "collectionUpdatedSuccessfully": "تم تحديث المجموعة بنجاح",
+  "@collectionUpdatedSuccessfully": {
+    "description": "Success message when collection is updated"
+  },
+  
+  "errorUpdatingCollection": "حدث خطأ أثناء تحديث المجموعة",
+  "@errorUpdatingCollection": {
+    "description": "Error message when updating collection fails"
+  },
+  
+  "exploreDestinations": "استكشف الوجهات",
+  "@exploreDestinations": {
+    "description": "Explore destinations button"
+  },
+  
+  "destinationCount": "{count} {count, plural, =1{وجهة} other{وجهات}}",
+  "@destinationCount": {
+    "description": "Destination count with proper pluralization",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "noDestinationsInCollection": "لا توجد وجهات في {collectionName} بعد",
+  "@noDestinationsInCollection": {
+    "description": "Message when collection has no destinations",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "addDestinationsToCollection": "قم بإضافة وجهات إلى {collectionName} لتظهر هنا",
+  "@addDestinationsToCollection": {
+    "description": "Instructions to add destinations to collection",
+    "placeholders": {
+      "collectionName": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorDeletingCollectionDetails": "حدث خطأ أثناء حذف المجموعة",
+  "@errorDeletingCollectionDetails": {
+    "description": "Error message when deleting collection fails in details screen"
+  },
+  
+  "passwordResetLinkSent": "تم إرسال رابط إعادة التعيين إلى {email}",
+  "@passwordResetLinkSent": {
+    "description": "Password reset link sent message",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "accountNotFoundEmail": "عذراً، لم نتمكن من العثور على حساب مرتبط بالبريد الإلكتروني.",
+  "@accountNotFoundEmail": {
+    "description": "Account not found for email error"
+  },
+  
+  "errorWithMessage": "خطأ: {message}",
+  "@errorWithMessage": {
+    "description": "Generic error prefix",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "forgotPasswordTitle": "نسيت كلمة المرور؟",
+  "@forgotPasswordTitle": {
+    "description": "Forgot password screen title"
+  },
+  
+  "forgotPasswordInstructions": "أدخل بريدك الإلكتروني لإرسال رابط إعادة التعيين",
+  "@forgotPasswordInstructions": {
+    "description": "Forgot password instructions"
+  },
+  
+  "sendResetLink": "إرسال رابط إعادة التعيين",
+  "@sendResetLink": {
+    "description": "Send reset link button"
+  },
+  
+  "googleAccountAlreadyRegistered": "البريد الإلكتروني لحساب جوجل مسجل بالفعل، يرجى تسجيل الدخول",
+  "@googleAccountAlreadyRegistered": {
+    "description": "Google account already registered error"
+  },
+  
+  "fillAllFields": "يرجى ملء جميع الحقول",
+  "@fillAllFields": {
+    "description": "Fill all fields validation error"
+  },
+  
+  "usernameMinLength3": "يجب أن يحتوي اسم المستخدم على ٣ أحرف على الأقل",
+  "@usernameMinLength3": {
+    "description": "Username minimum 3 characters error"
+  },
+  
+  "usernameMaxLength15": "يجب أن لا يتجاوز اسم المستخدم ١٥ حرف",
+  "@usernameMaxLength15": {
+    "description": "Username maximum 15 characters error"
+  },
+  
+  "emailTooLong": "البريد الإلكتروني طويل جداً (الحد الأقصى 254 حرف)",
+  "@emailTooLong": {
+    "description": "Email too long error"
+  },
+  
+  "enterValidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+  "@enterValidEmail": {
+    "description": "Enter valid email error"
+  },
+  
+  "emailLocalPartTooLong": "الجزء المحلي من البريد الإلكتروني طويل جداً (الحد الأقصى 64 حرف)",
+  "@emailLocalPartTooLong": {
+    "description": "Email local part too long error"
+  },
+  
+  "emailDomainTooLong": "مجال البريد الإلكتروني طويل جداً (الحد الأقصى 255 حرف)",
+  "@emailDomainTooLong": {
+    "description": "Email domain too long error"
+  },
+  
+  "passwordMinLength8": "كلمة المرور يجب أن تحتوي على ٨ أحرف على الأقل",
+  "@passwordMinLength8": {
+    "description": "Password minimum 8 characters error"
+  },
+  
+  "passwordInvalidCharacters": "كلمة المرور يجب أن تحتوي على أحرف إنجليزية وأرقام ورموز فقط",
+  "@passwordInvalidCharacters": {
+    "description": "Password invalid characters error"
+  },
+  
+  "passwordsDoNotMatch": "كلمات المرور غير متطابقة",
+  "@passwordsDoNotMatch": {
+    "description": "Passwords do not match error"
+  },
+  
+  "emailAlreadyInUse": "البريد الإلكتروني مستخدم بالفعل",
+  "@emailAlreadyInUse": {
+    "description": "Email already in use error"
+  },
+  
+  "pleaseEnterEmail": "يرجى إدخال البريد الإلكتروني",
+  "@pleaseEnterEmail": {
+    "description": "Please enter email error"
+  },
+  
+  "emailFormatInvalid": "تنسيق البريد الإلكتروني غير صحيح",
+  "@emailFormatInvalid": {
+    "description": "Email format invalid error"
+  },
+  
+  "passwordStrength": "قوة كلمة المرور: {strength}",
+  "@passwordStrength": {
+    "description": "Password strength indicator",
+    "placeholders": {
+      "strength": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "passwordStrengthWeak": "ضعيفة",
+  "@passwordStrengthWeak": {
+    "description": "Weak password strength"
+  },
+  
+  "passwordStrengthMedium": "متوسطة",
+  "@passwordStrengthMedium": {
+    "description": "Medium password strength"
+  },
+  
+  "passwordStrengthStrong": "قوية",
+  "@passwordStrengthStrong": {
+    "description": "Strong password strength"
+  },
+  
+  "passwordRequirements": "يجب أن تحتوي على ٨ أحرف على الأقل بأحرف إنجليزية",
+  "@passwordRequirements": {
+    "description": "Password requirements hint"
+  },
+  
+  "usernameAllowedCharacters": "يُسمح فقط بالحروف الإنجليزية والأرقام والرموز - _",
+  "@usernameAllowedCharacters": {
+    "description": "Username allowed characters hint"
+  },
+  
+  "createAccountButton": "إنشاء الحساب",
+  "@createAccountButton": {
+    "description": "Create account button text in interests selection"
+  },
+  
+  "switchingToEnglish": "Switching to English...",
+  "@switchingToEnglish": {
+    "description": "Switching to English loading message"
+  },
+  
+  "switchingToArabic": "جاري التغيير إلى العربية...",
+  "@switchingToArabic": {
+    "description": "Switching to Arabic loading message"
+  },
+  
+  "languageChangeError": "Error changing language / حدث خطأ أثناء تغيير اللغة",
+  "@languageChangeError": {
+    "description": "Language change error message"
+  },
+  
+  "invalidCredentials": "بيانات تسجيل الدخول غير صحيحة، يرجى التحقق والمحاولة مرة أخرى",
+  "@invalidCredentials": {
+    "description": "Invalid login credentials error"
+  },
+  
+  "emailAlreadyRegistered": "البريد الإلكتروني مسجل بالفعل، يرجى تسجيل الدخول أو استخدام بريد آخر",
+  "@emailAlreadyRegistered": {
+    "description": "Email already registered error"
+  },
+  
+  "invalidEmailAddress": "البريد الإلكتروني غير صالح، يرجى إدخال بريد صحيح",
+  "@invalidEmailAddress": {
+    "description": "Invalid email address error"
+  },
+  
+  "weakPassword": "كلمة المرور ضعيفة، يجب أن تحتوي على ٦ أحرف على الأقل",
+  "@weakPassword": {
+    "description": "Weak password error"
+  },
+  
+  "accountDisabled": "تم تعطيل الحساب، يرجى التواصل مع الدعم",
+  "@accountDisabled": {
+    "description": "Account disabled error"
+  },
+  
+  "tooManyAttempts": "عدد محاولات كثيرة، يرجى المحاولة لاحقاً",
+  "@tooManyAttempts": {
+    "description": "Too many attempts error"
+  },
+  
+  "unexpectedError": "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
+  "@unexpectedError": {
+    "description": "Unexpected error message"
+  },
+  
+  "pleaseEnterAllData": "يرجى إدخال جميع البيانات المطلوبة",
+  "@pleaseEnterAllData": {
+    "description": "Please enter all required data error"
+  },
+  
+  "invalidLoginCredentials": "بيانات تسجيل الدخول غير صحيحة",
+  "@invalidLoginCredentials": {
+    "description": "Invalid login credentials short error"
+  },
+  
+  "invalidCredentialsData": "بيانات تسجيل الدخول غير صالحة",
+  "@invalidCredentialsData": {
+    "description": "Invalid credentials data error"
+  },
+  
+  "verificationError": "حدث خطأ أثناء التحقق من البيانات",
+  "@verificationError": {
+    "description": "Verification error message"
+  },
+  
+  "invalidEmail": "البريد الإلكتروني غير صالح",
+  "@invalidEmail": {
+    "description": "Invalid email short error"
+  },
+  
+  "operationNotAllowed": "عملية غير مسموح بها",
+  "@operationNotAllowed": {
+    "description": "Operation not allowed error"
+  },
+  
+  "unknownError": "حدث خطأ غير معروف",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
+  
+  "accountCreationFailed": "فشل إنشاء الحساب، يرجى المحاولة مرة أخرى",
+  "@accountCreationFailed": {
+    "description": "Account creation failed error"
+  },
+  
+  "googleSignInError": "حدث خطأ غير متوقع أثناء تسجيل الدخول بحساب جوجل",
+  "@googleSignInError": {
+    "description": "Google sign in error"
+  },
+  
+  "googleAccountNotRegistered": "حساب جوجل غير مسجل في التطبيق، يرجى إنشاء حساب جديد أولاً",
+  "@googleAccountNotRegistered": {
+    "description": "Google account not registered error"
+  },
+  
+  "passwordMinLength6": "كلمة المرور يجب أن تحتوي على ٦ أحرف على الأقل",
+  "@passwordMinLength6": {
+    "description": "Password minimum 6 characters error"
+  }
+}

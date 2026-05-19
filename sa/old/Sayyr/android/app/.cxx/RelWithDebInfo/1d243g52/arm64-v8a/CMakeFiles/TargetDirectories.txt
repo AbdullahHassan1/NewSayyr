@@ -1,0 +1,2 @@
+/Users/abdulazizalasmari/Developer/Sayyr/android/app/.cxx/RelWithDebInfo/1d243g52/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/abdulazizalasmari/Developer/Sayyr/android/app/.cxx/RelWithDebInfo/1d243g52/arm64-v8a/CMakeFiles/rebuild_cache.dir

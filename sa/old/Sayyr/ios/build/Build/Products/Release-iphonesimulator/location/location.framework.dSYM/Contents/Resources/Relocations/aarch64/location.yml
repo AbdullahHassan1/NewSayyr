@@ -1,0 +1,38 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Products/Release-iphonesimulator/location/location.framework/location'
+relocations:
+  - { offset: 0x5231, size: 0x8, addend: 0x0, symName: _locationVersionString, symObjAddr: 0x0, symBinAddr: 0x2EB0, symSize: 0x0 }
+  - { offset: 0x5265, size: 0x8, addend: 0x0, symName: _locationVersionNumber, symObjAddr: 0x28, symBinAddr: 0x2ED8, symSize: 0x0 }
+  - { offset: 0x52A1, size: 0x8, addend: 0x0, symName: '+[LocationPlugin registerWithRegistrar:]', symObjAddr: 0x0, symBinAddr: 0xD48, symSize: 0xFC }
+  - { offset: 0x5414, size: 0x8, addend: 0x0, symName: '+[LocationPlugin registerWithRegistrar:]', symObjAddr: 0x0, symBinAddr: 0xD48, symSize: 0xFC }
+  - { offset: 0x547C, size: 0x8, addend: 0x0, symName: '-[LocationPlugin init]', symObjAddr: 0xFC, symBinAddr: 0xE44, symSize: 0x84 }
+  - { offset: 0x54B0, size: 0x8, addend: 0x0, symName: '-[LocationPlugin initLocation]', symObjAddr: 0x180, symBinAddr: 0xEC8, symSize: 0x124 }
+  - { offset: 0x54FD, size: 0x8, addend: 0x0, symName: '-[LocationPlugin handleMethodCall:result:]', symObjAddr: 0x2A4, symBinAddr: 0xFEC, symSize: 0x7E4 }
+  - { offset: 0x5613, size: 0x8, addend: 0x0, symName: '-[LocationPlugin requestPermission]', symObjAddr: 0xA88, symBinAddr: 0x17D0, symSize: 0x104 }
+  - { offset: 0x5643, size: 0x8, addend: 0x0, symName: '-[LocationPlugin isHighAccuracyPermitted]', symObjAddr: 0xB8C, symBinAddr: 0x18D4, symSize: 0x40 }
+  - { offset: 0x5694, size: 0x8, addend: 0x0, symName: '-[LocationPlugin isPermissionGranted]', symObjAddr: 0xBCC, symBinAddr: 0x1914, symSize: 0x28 }
+  - { offset: 0x56E2, size: 0x8, addend: 0x0, symName: '-[LocationPlugin onListenWithArguments:eventSink:]', symObjAddr: 0xBF4, symBinAddr: 0x193C, symSize: 0x6C }
+  - { offset: 0x5733, size: 0x8, addend: 0x0, symName: '-[LocationPlugin onCancelWithArguments:]', symObjAddr: 0xC60, symBinAddr: 0x19A8, symSize: 0x48 }
+  - { offset: 0x5774, size: 0x8, addend: 0x0, symName: '-[LocationPlugin locationManager:didUpdateLocations:]', symObjAddr: 0xCA8, symBinAddr: 0x19F0, symSize: 0x428 }
+  - { offset: 0x5821, size: 0x8, addend: 0x0, symName: '-[LocationPlugin locationManager:didChangeAuthorizationStatus:]', symObjAddr: 0x10D0, symBinAddr: 0x1E18, symSize: 0x124 }
+  - { offset: 0x588F, size: 0x8, addend: 0x0, symName: '-[LocationPlugin clLocationManager]', symObjAddr: 0x11F4, symBinAddr: 0x1F3C, symSize: 0x8 }
+  - { offset: 0x58C3, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setClLocationManager:]', symObjAddr: 0x11FC, symBinAddr: 0x1F44, symSize: 0x30 }
+  - { offset: 0x5900, size: 0x8, addend: 0x0, symName: '-[LocationPlugin flutterResult]', symObjAddr: 0x122C, symBinAddr: 0x1F74, symSize: 0x8 }
+  - { offset: 0x5934, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setFlutterResult:]', symObjAddr: 0x1234, symBinAddr: 0x1F7C, symSize: 0x8 }
+  - { offset: 0x596F, size: 0x8, addend: 0x0, symName: '-[LocationPlugin locationWanted]', symObjAddr: 0x123C, symBinAddr: 0x1F84, symSize: 0x8 }
+  - { offset: 0x59A3, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setLocationWanted:]', symObjAddr: 0x1244, symBinAddr: 0x1F8C, symSize: 0x8 }
+  - { offset: 0x59DA, size: 0x8, addend: 0x0, symName: '-[LocationPlugin permissionWanted]', symObjAddr: 0x124C, symBinAddr: 0x1F94, symSize: 0x8 }
+  - { offset: 0x5A0E, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setPermissionWanted:]', symObjAddr: 0x1254, symBinAddr: 0x1F9C, symSize: 0x8 }
+  - { offset: 0x5A45, size: 0x8, addend: 0x0, symName: '-[LocationPlugin waitNextLocation]', symObjAddr: 0x125C, symBinAddr: 0x1FA4, symSize: 0x8 }
+  - { offset: 0x5A79, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setWaitNextLocation:]', symObjAddr: 0x1264, symBinAddr: 0x1FAC, symSize: 0x8 }
+  - { offset: 0x5AB2, size: 0x8, addend: 0x0, symName: '-[LocationPlugin flutterEventSink]', symObjAddr: 0x126C, symBinAddr: 0x1FB4, symSize: 0x8 }
+  - { offset: 0x5AE6, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setFlutterEventSink:]', symObjAddr: 0x1274, symBinAddr: 0x1FBC, symSize: 0x8 }
+  - { offset: 0x5B21, size: 0x8, addend: 0x0, symName: '-[LocationPlugin flutterListening]', symObjAddr: 0x127C, symBinAddr: 0x1FC4, symSize: 0x8 }
+  - { offset: 0x5B55, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setFlutterListening:]', symObjAddr: 0x1284, symBinAddr: 0x1FCC, symSize: 0x8 }
+  - { offset: 0x5B8C, size: 0x8, addend: 0x0, symName: '-[LocationPlugin hasInit]', symObjAddr: 0x128C, symBinAddr: 0x1FD4, symSize: 0x8 }
+  - { offset: 0x5BC0, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setHasInit:]', symObjAddr: 0x1294, symBinAddr: 0x1FDC, symSize: 0x8 }
+  - { offset: 0x5BF7, size: 0x8, addend: 0x0, symName: '-[LocationPlugin applicationHasLocationBackgroundMode]', symObjAddr: 0x129C, symBinAddr: 0x1FE4, symSize: 0x8 }
+  - { offset: 0x5C2B, size: 0x8, addend: 0x0, symName: '-[LocationPlugin setApplicationHasLocationBackgroundMode:]', symObjAddr: 0x12A4, symBinAddr: 0x1FEC, symSize: 0x8 }
+  - { offset: 0x5C62, size: 0x8, addend: 0x0, symName: '-[LocationPlugin .cxx_destruct]', symObjAddr: 0x12AC, symBinAddr: 0x1FF4, symSize: 0x3C }
+...

@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Products/Release-iphonesimulator/Google-Maps-iOS-Utils/GoogleMapsUtils.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Products/Release-iphonesimulator/Google-Maps-iOS-Utils/GoogleMapsUtils.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "GoogleMapsUtils-Swift.h",
+      "external-contents": "/Users/abdulazizalasmari/Developer/Sayyr/ios/build/Build/Intermediates.noindex/Pods.build/Release-iphonesimulator/Google-Maps-iOS-Utils.build/unextended-interface-header.h",
+    }]
+  }]
+}
