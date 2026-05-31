@@ -932,6 +932,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sayyrSelections => 'Sayyr\'s Selections';
 
   @override
+  String get gamesAndActivities => 'Explore Games and Activities';
+
+  @override
+  String get noGamesAndActivities => 'No nearby games and activities';
+
+  @override
+  String get hotelBooking => 'Hotel Booking';
+
+  @override
+  String get ticketBooking => 'Ticket Booking';
+
+  @override
+  String get alqiddiyaNews => 'AlQiddiya News';
+
+  @override
+  String get noNews => 'No news available';
+
+  @override
   String get nearbyRestaurants => 'Nearby Restaurants';
 
   @override

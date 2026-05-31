@@ -13,6 +13,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sayyr/widgets/primary_app_bar.dart';
 import 'package:sayyr/widgets/destination_card.dart'; // Add import for DestinationCard
 import 'package:shimmer/shimmer.dart'; // Add this dependency to pubspec.yaml
+import 'package:sayyr/widgets/horizontal_activity_cards.dart';
+import 'package:sayyr/screens/home/tabs/explore/news_details_page.dart';
+import 'package:sayyr/screens/home/tabs/explore/dining_place_details_page.dart';
+import 'package:sayyr/screens/home/tabs/explore/hotel_booking_page.dart';
+import 'package:sayyr/screens/home/tabs/explore/ticket_booking_page.dart';
 import 'dart:convert';
 import 'package:sayyr/gen_l10n/app_localizations.dart';
 
@@ -53,6 +58,10 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
   List<Map<String, dynamic>> _nearbyCoffeeShops = [];
   // Add Sayyr's Selections list
   List<Map<String, dynamic>> _sayyrSelections = [];
+  // Add Games and Activities list
+  List<Map<String, dynamic>> _gamesAndActivities = [];
+  // AlQiddiya news list
+  List<Map<String, dynamic>> _alqiddiyaNews = [];
 
   // Define the Place IDs for Sayyr's Selections
   final List<String> _selectionPlaceIds = [
@@ -132,8 +141,10 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
     
     _loadUserLocationFromCache();  // First try loading from cache
     _fetchSayyrSelections(); // Fetch selections on initial load
+    _alqiddiyaNews = _defaultQiddiyaNews();
   }
-  
+
+
   // Add method to check if cache should be cleared (when user has changed)
   Future<void> _checkAndClearCacheIfNeeded() async {
     try {
@@ -702,6 +713,11 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
 
   // Fixed method to navigate to place details while preserving navigation stack
   Future<void> _navigateToDestinationDetails(Map<String, dynamic> place) async {
+    if (place['isCustomDining'] == true) {
+      await _openDiningPlaceDetails(place);
+      return;
+    }
+
     // Access the AppRouter state
     final navigationState = context.findAncestorStateOfType<AppRouterState>();
     if (navigationState != null) {
@@ -722,6 +738,20 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
             place: place,
             userLocation: _currentLocation,
           ),
+        ),
+      );
+    }
+  }
+
+  Future<void> _openDiningPlaceDetails(Map<String, dynamic> place) async {
+    final navigationState = context.findAncestorStateOfType<AppRouterState>();
+    if (navigationState != null) {
+      navigationState.pushToCurrentTab(DiningPlaceDetailsPage(place: place));
+    } else {
+      await Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => DiningPlaceDetailsPage(place: place),
         ),
       );
     }
@@ -1018,6 +1048,7 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
             PrimaryAppBar(
               showLocationSelector: true,
               onLocationChanged: _handleLocationChanged,
+              showSearch: true,
             ),
             SliverToBoxAdapter(
               child: _buildFullScreenSkeleton(),
@@ -1037,6 +1068,7 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
           PrimaryAppBar(
             showLocationSelector: true,
             onLocationChanged: _handleLocationChanged,
+            showSearch: true,
           ),
           SliverToBoxAdapter(
             child: Padding(
@@ -1090,10 +1122,48 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
                 SizedBox(height: 12),
                 _isLoadingSelections
                     ? _buildLoadingIndicator()
-                    : _sayyrSelections.isEmpty
-                        ? _buildEmptyPlaceholder(AppLocalizations.of(context)!.noSelectionsAvailable) // Placeholder if empty
-                        : _buildPlacesHorizontalList(_sayyrSelections),
+                    : _buildPlacesHorizontalList([
+                        ..._customDiningCardsForLocale(context),
+                        ..._sayyrSelections,
+                      ]),
                 SizedBox(height: 20), // Spacing after selections
+
+                // Games and Activities Section
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 16),
+                  child: _buildSectionTitle(
+                    AppLocalizations.of(context)!.gamesAndActivities,
+                    onArrowTap: () => _navigateToCategoryList('games_activities', AppLocalizations.of(context)!.gamesAndActivities, _gamesAndActivities),
+                  ),
+                ),
+                SizedBox(height: 12),
+                // Show loading or horizontal activity cards for games and activities
+                _isLoadingSelections
+                    ? _buildLoadingIndicator()
+                    : HorizontalActivityCards(
+                        activities: _gamesAndActivities,
+                        onTap: _navigateToDestinationDetails,
+                      ),
+                SizedBox(height: 20),
+
+                // AlQiddiya News Section (standalone)
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 16),
+                  child: _buildSectionTitle(
+                    AppLocalizations.of(context)!.alqiddiyaNews,
+                    onArrowTap: () => _navigateToCategoryList('alqiddiya_news', AppLocalizations.of(context)!.alqiddiyaNews, _alqiddiyaNews),
+                  ),
+                ),
+                SizedBox(height: 12),
+                _isLoadingSelections
+                    ? _buildLoadingIndicator()
+                  : HorizontalActivityCards(
+                    activities: _alqiddiyaNews,
+                    showTitle: true,
+                    titleFontSize: 18,
+                    onTap: _openQiddiyaNewsDetails,
+                    ),
+                SizedBox(height: 20),
 
                 // Nearby Restaurants Section
                 Padding(
@@ -1125,6 +1195,48 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
                     : _nearbyCoffeeShops.isEmpty
                         ? _buildEmptyPlaceholder(AppLocalizations.of(context)!.noNearbyCoffeeShops)
                         : _buildPlacesHorizontalList(_nearbyCoffeeShops),
+                // Quick action tiles: Hotel Booking & Ticket Booking (placed at bottom)
+                Padding(
+                  padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: GestureDetector(
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => const HotelBookingPage(),
+                              ),
+                            );
+                          },
+                          child: _buildQuickActionTile(
+                            icon: Icons.hotel,
+                            title: AppLocalizations.of(context)!.hotelBooking,
+                            margin: EdgeInsets.only(right: 8),
+                          ),
+                        ),
+                      ),
+                      Expanded(
+                        child: GestureDetector(
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => const TicketBookingPage(),
+                              ),
+                            );
+                          },
+                          child: _buildQuickActionTile(
+                            icon: Icons.confirmation_number,
+                            title: AppLocalizations.of(context)!.ticketBooking,
+                            margin: EdgeInsets.only(left: 8),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
                 SizedBox(height: 120),
               ]),
             ),
@@ -1182,10 +1294,41 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
     );
   }
 
+  Widget _buildQuickActionTile({
+    required IconData icon,
+    required String title,
+    EdgeInsetsGeometry margin = EdgeInsets.zero,
+  }) {
+    return Container(
+      width: double.infinity,
+      margin: margin,
+      padding: EdgeInsets.symmetric(vertical: 14),
+      decoration: BoxDecoration(
+        color: Theme.of(context).cardColor,
+        borderRadius: BorderRadius.circular(10),
+        boxShadow: Theme.of(context).brightness == Brightness.light
+            ? [BoxShadow(color: Colors.black12, blurRadius: 6)]
+            : null,
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 28, color: Theme.of(context).colorScheme.primary),
+          SizedBox(height: 8),
+          Text(
+            title,
+            style: TextStyle(fontFamily: 'ThmanyahSans', fontSize: 14),
+            textAlign: TextAlign.center,
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildPlacesHorizontalList(List<Map<String, dynamic>> destinations) {
     
     return SizedBox(
-      height: 210, // Adjust height to better fit DestinationCard
+      height: 248, // Keep enough room for card content to avoid overflow
       child: ListView.builder(
         padding: EdgeInsets.symmetric(horizontal: 16),
         scrollDirection: Axis.horizontal,
@@ -1255,6 +1398,72 @@ class _ExploreTabState extends State<ExploreTab> with SingleTickerProviderStateM
         ),
       ),
     );
+  }
+
+  void _openQiddiyaNewsDetails(Map<String, dynamic> news) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => QiddiyaNewsDetailsPage(
+          title: news['title'] as String? ?? AppLocalizations.of(context)!.alqiddiyaNews,
+          imagePath: news['image'] as String? ?? 'assets/MBS_Stadium.jpg',
+          newsText: news['subtitle'] as String? ?? '',
+        ),
+      ),
+    );
+  }
+
+  List<Map<String, dynamic>> _defaultQiddiyaNews() {
+    return [
+      {
+        'title': 'Mohammad bin Salman Stadium',
+        'subtitle': 'يحتضن استاد الأمير محمد بن سلمان أول مبارياته في كأس العالم للمنتخبات',
+        'image': 'assets/MBS_Stadium.jpg',
+      },
+      {
+        'title': 'AMG',
+        'subtitle': 'افتتاح عالم مرسيدس AMG في القدية… تجربة سرعة وسباقات أسطورية بجانب الحلبة مباشرة',
+        'image': 'assets/AMG.jpg',
+      },
+      {
+        'title': 'Speed Park',
+        'subtitle': 'ينطلق سبيد بارك في القدية ليأخذ عشاق السرعة إلى عالم مليء بالحماس والتحديات وتجارب السباقات الاستثنائية',
+        'image': 'assets/Speed_Park.jpg',
+      },
+    ];
+  }
+
+  List<Map<String, dynamic>> _customDiningCardsForLocale(BuildContext context) {
+    final isArabic = Localizations.localeOf(context).languageCode == 'ar';
+
+    return [
+      {
+        'id': 'qiddiya_upper_plateau_restaurant',
+        'isCustomDining': true,
+        'name': isArabic ? 'مطعم الهضبة العليا' : 'Upper Plateau Restaurant',
+        'nameAr': 'مطعم الهضبة العليا',
+        'slogan': isArabic ? 'عندما تلامس القدية السماء.' : 'When Qiddiya touches the sky.',
+        'sloganAr': 'عندما تلامس القدية السماء.',
+        'address': isArabic ? 'عندما تلامس القدية السماء.' : 'When Qiddiya touches the sky.',
+        'description': 'At the highest peaks of Qiddiya, where the city lights meet the horizon, and luxury blends with breathtaking views, a new dining experience begins at Upper Plateau Restaurant. Panoramic views, elegant atmosphere, and unforgettable sunsets… because some places are not just visited, they are experienced.',
+        'descriptionAr': 'في أعلى قمم القدية، حيث تمتد الأضواء إلى الأفق، ويمتزج الهدوء بعظمة المشهد، تأتيك تجربة استثنائية من مطعم الهضبة العليا. إطلالة بانورامية، أجواء فاخرة، وغروب لا يُنسى… لأن بعض الأماكن لا تُشاهد فقط، بل تُعاش.',
+        'assetImage': 'assets/Qiddiya Upper Plateau.png',
+        'primaryType': 'restaurant',
+      },
+      {
+        'id': 'qiddiya_speed_cafe',
+        'isCustomDining': true,
+        'name': isArabic ? 'مقهى السرعة' : 'Speed Café',
+        'nameAr': 'مقهى السرعة',
+        'slogan': isArabic ? 'حين تتحول السرعة إلى شعور.' : 'Where speed becomes a feeling.',
+        'sloganAr': 'حين تتحول السرعة إلى شعور.',
+        'address': isArabic ? 'حين تتحول السرعة إلى شعور.' : 'Where speed becomes a feeling.',
+        'description': 'Beside the roar of engines, and under the lights of Speed Park, a new experience comes to life for those who love adrenaline and atmosphere. Speed Café is more than coffee, it’s a front-row seat to the energy of the race. Signature drinks, racing vibes, and unforgettable nights… where every cup comes with a pulse of speed.',
+        'descriptionAr': 'بجانب أصوات المحركات، وعلى امتداد أضواء Speed Park، يولد مكان صُمم لعشاق الأدرينالين والهدوء معًا. مقهى السرعة ليس مجرد قهوة، بل تجربة تعيش فيها نبض السباق بإطلالة مباشرة على الحلبة وأجواء لا تنام. قهوتك… على وقع السرعة.',
+        'assetImage': 'assets/Speed Café.png',
+        'primaryType': 'cafe',
+      },
+    ];
   }
 }
 

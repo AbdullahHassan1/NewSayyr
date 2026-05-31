@@ -1538,6 +1538,36 @@
     "description": "Sayyr's curated selections section title"
   },
   
+  "gamesAndActivities": "استكشاف الألعاب والأنشطة",
+  "@gamesAndActivities": {
+    "description": "Games and activities section title"
+  },
+  
+  "noGamesAndActivities": "لا توجد ألعاب وأنشطة قريبة",
+  "@noGamesAndActivities": {
+    "description": "Empty state for games and activities"
+  },
+  
+  "hotelBooking": "حجز الفنادق",
+  "@hotelBooking": {
+    "description": "Hotel booking tile title"
+  },
+
+  "ticketBooking": "حجز التذاكر",
+  "@ticketBooking": {
+    "description": "Ticket booking tile title"
+  },
+  
+  "alqiddiyaNews": "اخبار القدية",
+  "@alqiddiyaNews": {
+    "description": "AlQiddiya news label"
+  },
+  
+  "noNews": "لا توجد اخبار",
+  "@noNews": {
+    "description": "Empty state for news section"
+  },
+  
   "nearbyRestaurants": "مطاعم قريبة منك",
   "@nearbyRestaurants": {
     "description": "Nearby restaurants section title"
@@ -2858,3 +2888,4 @@
     "description": "Password minimum 6 characters error"
   }
 }
+

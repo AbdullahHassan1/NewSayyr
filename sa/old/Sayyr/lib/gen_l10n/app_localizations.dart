@@ -1904,6 +1904,42 @@ abstract class AppLocalizations {
   /// **'Sayyr\'s Selections'**
   String get sayyrSelections;
 
+  /// Games and activities section title
+  ///
+  /// In en, this message translates to:
+  /// **'Explore Games and Activities'**
+  String get gamesAndActivities;
+
+  /// Empty state for games and activities
+  ///
+  /// In en, this message translates to:
+  /// **'No nearby games and activities'**
+  String get noGamesAndActivities;
+
+  /// Hotel booking tile title
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Booking'**
+  String get hotelBooking;
+
+  /// Ticket booking tile title
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket Booking'**
+  String get ticketBooking;
+
+  /// AlQiddiya news label
+  ///
+  /// In en, this message translates to:
+  /// **'AlQiddiya News'**
+  String get alqiddiyaNews;
+
+  /// Empty state for news section
+  ///
+  /// In en, this message translates to:
+  /// **'No news available'**
+  String get noNews;
+
   /// Nearby restaurants section title
   ///
   /// In en, this message translates to:

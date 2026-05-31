@@ -930,6 +930,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sayyrSelections => 'اختيارات سَيِّر';
 
   @override
+  String get gamesAndActivities => 'استكشاف الألعاب والأنشطة';
+
+  @override
+  String get noGamesAndActivities => 'لا توجد ألعاب وأنشطة قريبة';
+
+  @override
+  String get hotelBooking => 'حجز الفنادق';
+
+  @override
+  String get ticketBooking => 'حجز التذاكر';
+
+  @override
+  String get alqiddiyaNews => 'اخبار القدية';
+
+  @override
+  String get noNews => 'لا توجد اخبار';
+
+  @override
   String get nearbyRestaurants => 'مطاعم قريبة منك';
 
   @override

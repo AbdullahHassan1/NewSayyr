@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import '../screens/home/tabs/explore/explore_tab.dart';
-import '../screens/home/tabs/search/search_tab.dart';
+import '../screens/home/tabs/explore/transportation_page.dart';
 import '../screens/home/tabs/plans/plans_tab.dart';
-import '../screens/home/tabs/collections/collections_tab.dart';
+import '../screens/home/tabs/groups/groups_tab.dart';
 import '../screens/home/profile/profile.dart';
 import '../services/user_service.dart';
 import '../utils/logger.dart';
@@ -30,14 +30,13 @@ class AppRouterState extends State<AppRouter> with SingleTickerProviderStateMixi
   late final List<Widget> _tabs;
   
   // GlobalKey to access SearchTab state
-  final GlobalKey<SearchTabState> _searchTabKey = GlobalKey<SearchTabState>();
 
-  // Keep track of tab navigation stacks
+  // Keep track of tab navigation stacks (Explore, Transportation, Groups, Plans)
   final Map<int, List<Widget>> _navigationStacks = {
     0: [], // Explore tab stack
-    1: [], // Search tab stack
-    2: [], // Plans tab stack
-    3: [], // Collections tab stack
+    1: [], // Transportation tab stack
+    2: [], // Groups tab stack
+    3: [], // Plans tab stack
   };
 
   @override
@@ -47,11 +46,9 @@ class AppRouterState extends State<AppRouter> with SingleTickerProviderStateMixi
     // Initialize tabs with single instances to preserve state
     _tabs = [
       ExploreTab(),
-      SearchTab(key: _searchTabKey),
+      TransportationPage(),
+      GroupsTab(),
       PlansTab(
-        setCurrentTabIndex: setCurrentIndex,
-      ),
-      CollectionsTab(
         setCurrentTabIndex: setCurrentIndex,
       ),
     ];
@@ -213,19 +210,19 @@ class AppRouterState extends State<AppRouter> with SingleTickerProviderStateMixi
               label: AppLocalizations.of(context)!.explore,
             ),
             TabItem(
-              unselectedIcon: Icons.search_outlined,
-              selectedIcon: Icons.search,
-              label: AppLocalizations.of(context)!.search,
+              unselectedIcon: Icons.directions_bus_outlined,
+              selectedIcon: Icons.directions_bus,
+              label: Localizations.localeOf(context).languageCode == 'ar' ? 'المواصلات' : 'Transportation',
+            ),
+            TabItem(
+              unselectedIcon: Icons.group_outlined,
+              selectedIcon: Icons.group,
+              label: Localizations.localeOf(context).languageCode == 'ar' ? 'المجموعات' : 'Groups',
             ),
             TabItem(
               unselectedIcon: Icons.map_outlined,
               selectedIcon: Icons.map,
               label: AppLocalizations.of(context)!.plans,
-            ),
-            TabItem(
-              unselectedIcon: Icons.library_books_outlined,
-              selectedIcon: Icons.library_books,
-              label: AppLocalizations.of(context)!.collections,
             ),
           ],
         ),

@@ -1,0 +1,2 @@
+C:/Users/hp/Desktop/sa/old/Sayyr/android/app/.cxx/Debug/3l54263o/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/hp/Desktop/sa/old/Sayyr/android/app/.cxx/Debug/3l54263o/armeabi-v7a/CMakeFiles/rebuild_cache.dir

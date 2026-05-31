@@ -7,12 +7,13 @@ import 'package:sayyr/services/favorites_service.dart';
 import 'package:sayyr/screens/home/profile/settings/settings.dart';
 import 'package:sayyr/screens/home/profile/edit_profile.dart';
 import 'package:sayyr/utils/theme_utils.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sayyr/widgets/tab_bar.dart';
 import 'package:sayyr/widgets/secondary_app_bar.dart';
 import 'package:sayyr/widgets/button.dart';
+import 'package:sayyr/widgets/entry_barcode_card.dart';
 import 'package:shimmer/shimmer.dart'; // Add shimmer package import
 import 'package:sayyr/gen_l10n/app_localizations.dart';
+import 'package:sayyr/screens/home/tabs/collections/collections_tab.dart';
 
 class ProfileScreen extends StatefulWidget {
   // Add parameter to determine if we should show the tab bar
@@ -54,7 +55,7 @@ class _ProfileScreenState extends State<ProfileScreen> with TickerProviderStateM
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: 2, vsync: this); // Changed from 3 to 2
+    _tabController = TabController(length: 1, vsync: this); // Profile info only
     _animationController = AnimationController(
       vsync: this,
       duration: Duration(milliseconds: 600),
@@ -67,9 +68,6 @@ class _ProfileScreenState extends State<ProfileScreen> with TickerProviderStateM
 
     // Refresh user data first, then load it
     _refreshAndFetchUserProfile();
-    
-    // Load user's location
-    _loadSavedLocation();
   }
 
   // New method to refresh and then fetch user profile
@@ -232,93 +230,7 @@ class _ProfileScreenState extends State<ProfileScreen> with TickerProviderStateM
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    Widget profileContent = _isLoading 
-      ? ProfileSkeletonLoader()
-      : Padding(
-          padding: EdgeInsets.all(16),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.start,
-            children: [
-              SizedBox(height: 24),
-              ScaleTransition(
-                scale: _scaleAnimation,
-                child: CircleAvatar(
-                  radius: 50,
-                  backgroundColor: Theme.of(context).primaryColor.withAlpha(26),
-                  child: _profileImageUrl != null && _profileImageUrl!.isNotEmpty
-                    ? ClipRRect(
-                        borderRadius: BorderRadius.circular(50),
-                        child: Image.network(
-                          _profileImageUrl!,
-                          width: 100,
-                          height: 100,
-                          fit: BoxFit.cover,
-                          errorBuilder: (context, error, stackTrace) {
-                            // Handle image loading errors
-                            logger.e('Error loading profile image: $error');
-                            return Icon(
-                              Icons.person,
-                              size: 50,
-                              color: Theme.of(context).primaryColor,
-                            );
-                          },
-                        ),
-                      )
-                    : Icon(
-                        Icons.person,
-                        size: 50,
-                        color: Theme.of(context).primaryColor,
-                      ),
-                ),
-              ),
-              SizedBox(height: 16),
-              Column(
-                children: [
-                  // Show name if available
-                  if (_name.isNotEmpty)
-                    Text(
-                      _name,
-                      style: TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  Directionality(
-                    textDirection: TextDirection.ltr,
-                    child: Text(
-                      "@$_username",
-                      style: TextStyle(
-                        fontSize: 20,
-                        fontWeight: _name.isEmpty ? FontWeight.bold : FontWeight.normal,
-                        color: _name.isEmpty ? null : Colors.grey[700],
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              SizedBox(height: 24),
-              Padding(
-                padding: EdgeInsets.symmetric(horizontal: 16),
-                child: CustomButton(
-                  text: l10n.editProfile,
-                  onPressed: _navigateToEditProfile,
-                  icon: Icons.edit_note,
-                  isPrimary: true,
-                ),
-              ),
-              
-              SizedBox(height: 32), // Increased spacing for visual separation
-              
-              // Stats card moved below the edit button
-              ProfileStatsCard(
-                collectionsCount: _collectionsCount,
-                plansCount: _plansCount,
-                l10n: l10n,
-              ),
-            ],
-          ),
-        );
-
+    
     // Check if we're inside the AppRouter stack
     final isInAppRouter = context.findAncestorStateOfType<AppRouterState>() != null;
 
@@ -345,63 +257,190 @@ class _ProfileScreenState extends State<ProfileScreen> with TickerProviderStateM
                 SizedBox(width: 8),
               ],
             ),
+            // Tab bar for profile sections
+            SliverPersistentHeader(
+              delegate: _SliverAppBarDelegate(
+                TabBar(
+                  controller: _tabController,
+                  tabs: [
+                    Tab(text: l10n.profile),
+                  ],
+                ),
+              ),
+              pinned: true,
+            ),
           ];
         },
-        body: SingleChildScrollView(
-          child: SizedBox(
-            height: MediaQuery.of(context).size.height - 80, // Adjust height for proper scrolling
-            child: profileContent,
-          ),
-        ),
+        body: _isLoading
+            ? const Center(child: ProfileSkeletonLoader())
+            : TabBarView(
+                controller: _tabController,
+                children: [
+                  SingleChildScrollView(
+                    physics: const AlwaysScrollableScrollPhysics(),
+                    padding: EdgeInsets.only(
+                      left: 16,
+                      right: 16,
+                      top: 16,
+                      bottom: MediaQuery.of(context).padding.bottom + 120,
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const SizedBox(height: 24),
+                        Center(
+                          child: ScaleTransition(
+                            scale: _scaleAnimation,
+                            child: CircleAvatar(
+                              radius: 50,
+                              backgroundColor: Theme.of(context).primaryColor.withAlpha(26),
+                              child: _profileImageUrl != null && _profileImageUrl!.isNotEmpty
+                                  ? ClipRRect(
+                                      borderRadius: BorderRadius.circular(50),
+                                      child: Image.network(
+                                        _profileImageUrl!,
+                                        width: 100,
+                                        height: 100,
+                                        fit: BoxFit.cover,
+                                        errorBuilder: (context, error, stackTrace) {
+                                          logger.e('Error loading profile image: $error');
+                                          return Icon(
+                                            Icons.person,
+                                            size: 50,
+                                            color: Theme.of(context).primaryColor,
+                                          );
+                                        },
+                                      ),
+                                    )
+                                  : Icon(
+                                      Icons.person,
+                                      size: 50,
+                                      color: Theme.of(context).primaryColor,
+                                    ),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        Center(
+                          child: Column(
+                            children: [
+                              if (_name.isNotEmpty)
+                                Text(
+                                  _name,
+                                  style: const TextStyle(
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                              Directionality(
+                                textDirection: TextDirection.ltr,
+                                child: Text(
+                                  '@$_username',
+                                  style: TextStyle(
+                                    fontSize: 20,
+                                    fontWeight: _name.isEmpty ? FontWeight.bold : FontWeight.normal,
+                                    color: _name.isEmpty ? null : Colors.grey[700],
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 24),
+                        const EntryBarcodeCard(),
+                        const SizedBox(height: 24),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 16),
+                          child: CustomButton(
+                            text: l10n.editProfile,
+                            onPressed: _navigateToEditProfile,
+                            icon: Icons.edit_note,
+                            isPrimary: true,
+                          ),
+                        ),
+                        const SizedBox(height: 32),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 16),
+                          child: CustomButton(
+                            text: l10n.collections,
+                            onPressed: () {
+                              final appRouter = AppRouter.of(context);
+                              if (appRouter != null) {
+                                appRouter.pushToCurrentTab(CollectionsTab());
+                              } else {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) => CollectionsTab(),
+                                  ),
+                                );
+                              }
+                            },
+                            icon: Icons.library_books,
+                            isPrimary: false,
+                          ),
+                        ),
+                        const SizedBox(height: 32),
+                        ProfileStatsCard(
+                          collectionsCount: _collectionsCount,
+                          plansCount: _plansCount,
+                          l10n: l10n,
+                        ),
+                        const SizedBox(height: 24),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
       ),
       extendBody: true,
-      // Only show the tab bar if not in AppRouter (standalone profile)
-      bottomNavigationBar: (!isInAppRouter && widget.showTabBar) ? CustomTabBar(
-        currentIndex: -1, // No tab selected since we're in profile
-        onTabTapped: _handleTabSelection,
-        tabs: [
-          TabItem(
-            unselectedIcon: Icons.explore_outlined,
-            selectedIcon: Icons.explore,
-            label: AppLocalizations.of(context)!.explore,
-          ),
-          TabItem(
-            unselectedIcon: Icons.search_outlined,
-            selectedIcon: Icons.search,
-            label: AppLocalizations.of(context)!.search,
-          ),
-          TabItem(
-            unselectedIcon: Icons.map_outlined,
-            selectedIcon: Icons.map,
-            label: AppLocalizations.of(context)!.plans,
-          ),
-          TabItem(
-            unselectedIcon: Icons.library_books_outlined,
-            selectedIcon: Icons.library_books,
-            label: AppLocalizations.of(context)!.collections,
-          ),
-        ],
-      ) : null,
+      bottomNavigationBar: (!isInAppRouter && widget.showTabBar)
+          ? CustomTabBar(
+              currentIndex: -1,
+              onTabTapped: _handleTabSelection,
+              tabs: [
+                TabItem(
+                  unselectedIcon: Icons.explore_outlined,
+                  selectedIcon: Icons.explore,
+                  label: AppLocalizations.of(context)!.explore,
+                ),
+                TabItem(
+                  unselectedIcon: Icons.map_outlined,
+                  selectedIcon: Icons.map,
+                  label: AppLocalizations.of(context)!.plans,
+                ),
+              ],
+            )
+          : null,
     );
 
     return scaffold;
   }
+}
 
-  // Load location from SharedPreferences
-  Future<void> _loadSavedLocation() async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      final double? lat = prefs.getDouble('user_lat');
-      final double? lng = prefs.getDouble('user_lng');
-      
-      if (lat != null && lng != null) {
-        setState(() {
-        });
-        logger.i('Profile tab loaded location: $lat, $lng');
-      }
-    } catch (e) {
-      logger.e('Error loading location in profile tab: $e');
-    }
+// Delegate for the tab bar sliver
+class _SliverAppBarDelegate extends SliverPersistentHeaderDelegate {
+  final TabBar _tabBar;
+
+  _SliverAppBarDelegate(this._tabBar);
+
+  @override
+  double get minExtent => _tabBar.preferredSize.height;
+
+  @override
+  double get maxExtent => _tabBar.preferredSize.height;
+
+  @override
+  Widget build(BuildContext context, double shrinkOffset, bool overlapsContent) {
+    return Container(
+      color: Theme.of(context).scaffoldBackgroundColor,
+      child: _tabBar,
+    );
+  }
+
+  @override
+  bool shouldRebuild(_SliverAppBarDelegate oldDelegate) {
+    return false;
   }
 }
 

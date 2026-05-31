@@ -228,10 +228,7 @@ class _CollectionsTabState extends State<CollectionsTab> {
   void _navigateToCollection(Map<String, dynamic> item) {
     final appRouterState = AppRouter.of(context);
     if (appRouterState != null) {
-      // Switch to Collections tab if not already there (index 3) - was incorrectly set to index 2 (Plans tab)
-      appRouterState.setCurrentIndex(3);
-
-      // Navigate to the collection screen
+      // Push into the current tab's stack so the bottom navigation remains visible
       appRouterState.pushToCurrentTab(
         CollectionDetailsScreen(
           collection: item,
@@ -241,9 +238,38 @@ class _CollectionsTabState extends State<CollectionsTab> {
           onCollectionDeleted: _loadLibrary,
           navigateToExplore: () {
             if (widget.setCurrentTabIndex != null) {
-              widget.setCurrentTabIndex!(0); // Navigate to Explore Tab (index 0)
+              widget.setCurrentTabIndex!(0);
+              return;
+            }
+            final ar = AppRouter.of(context);
+            if (ar != null) {
+              ar.setCurrentIndex(0);
             }
           },
+        ),
+      );
+    } else {
+      // Fallback to a normal push if AppRouter isn't available
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => CollectionDetailsScreen(
+            collection: item,
+            userLocation: _selectedLocation,
+            favoritesService: _favoritesService,
+            onFavoritesUpdated: _loadLibrary,
+            onCollectionDeleted: _loadLibrary,
+            navigateToExplore: () {
+              if (widget.setCurrentTabIndex != null) {
+                widget.setCurrentTabIndex!(0);
+                return;
+              }
+              final ar = AppRouter.of(context);
+              if (ar != null) {
+                ar.setCurrentIndex(0);
+              }
+            },
+          ),
         ),
       );
     }
@@ -260,6 +286,37 @@ class _CollectionsTabState extends State<CollectionsTab> {
             showLocationSelector: true,
             onLocationChanged: _handleLocationChanged,
             actions: [], // Keep actions empty or add relevant ones
+            profileAdjacentAction: IconButton(
+              tooltip: AppLocalizations.of(context)!.back,
+              onPressed: () {
+                final ar = AppRouter.of(context);
+                if (ar != null) {
+                  // Return to previous page in the tab stack (Profile).
+                  ar.popFromCurrentTab();
+                } else {
+                  Navigator.pop(context);
+                }
+              },
+              icon: Container(
+                padding: EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: Color.fromRGBO(0, 0, 0, 0.3),
+                  shape: BoxShape.circle,
+                  boxShadow: [
+                    BoxShadow(
+                      color: Color.fromRGBO(0, 0, 0, 0.1),
+                      blurRadius: 10,
+                      spreadRadius: 1,
+                    ),
+                  ],
+                ),
+                child: Icon(
+                  Icons.arrow_back_ios_new_rounded,
+                  color: Colors.white,
+                  size: 20,
+                ),
+              ),
+            ),
           ),
         ],
         body: _isLoadingCollections

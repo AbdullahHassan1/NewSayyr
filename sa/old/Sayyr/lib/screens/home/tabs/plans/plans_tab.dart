@@ -273,8 +273,8 @@ class _PlansTabState extends State<PlansTab> {
   void _navigateToPlanDetails(Plan plan) {
     final appRouterState = AppRouter.of(context);
     if (appRouterState != null) {
-      // Switch to Plans tab if not already there (index 2)
-      appRouterState.setCurrentIndex(2);
+      // Switch to Plans tab if not already there (index 1)
+          appRouterState.setCurrentIndex(3);
       
       // Navigate to the plan details screen
       appRouterState.pushToCurrentTab(
@@ -304,6 +304,7 @@ class _PlansTabState extends State<PlansTab> {
           PrimaryAppBar(
             showLocationSelector: true,
             onLocationChanged: _handleLocationChanged,
+            showSearch: true,
             actions: [],
           ),
         ],

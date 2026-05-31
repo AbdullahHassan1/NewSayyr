@@ -9,6 +9,7 @@ import 'package:sayyr/services/user_service.dart';
 import 'package:logger/logger.dart';
 import 'package:sayyr/app/router.dart';
 import 'package:sayyr/screens/home/profile/profile.dart'; // Import ProfileScreen directly
+import 'package:sayyr/screens/home/tabs/search/search_tab.dart';
 import 'package:sayyr/gen_l10n/app_localizations.dart';
 
 class PrimaryAppBar extends StatefulWidget {
@@ -21,6 +22,8 @@ class PrimaryAppBar extends StatefulWidget {
   final bool showLocationSelector;
   final Function(LatLng, String, String)? onLocationChanged;
   final bool showProfilePicture; // Add this property
+  final bool showSearch; // show search icon
+  final Widget? profileAdjacentAction; // icon shown next to profile icon
 
   const PrimaryAppBar({
     super.key,
@@ -33,6 +36,8 @@ class PrimaryAppBar extends StatefulWidget {
     this.showLocationSelector = false,
     this.onLocationChanged,
     this.showProfilePicture = true, // Default to showing profile picture
+    this.showSearch = false,
+    this.profileAdjacentAction,
   });
 
   @override
@@ -132,13 +137,12 @@ class _PrimaryAppBarState extends State<PrimaryAppBar> {
     // Access the AppRouter state
     final navigationState = context.findAncestorStateOfType<AppRouterState>();
     if (navigationState != null) {
-      // Create the profile screen
-      final profileScreen = ProfileScreen(
-        showTabBar: false, // No need for tab bar since we're in AppRouter already
+      // Profile is no longer a bottom tab; push it into current tab stack.
+      navigationState.pushToCurrentTab(
+        ProfileScreen(
+          showTabBar: false,
+        ),
       );
-      
-      // Add it to the current tab's navigation stack
-      navigationState.pushToCurrentTab(profileScreen);
     } else {
       // Fallback to traditional navigation if AppRouterState isn't found
       Navigator.push(
@@ -155,6 +159,19 @@ class _PrimaryAppBarState extends State<PrimaryAppBar> {
             },
           )
         ),
+      );
+    }
+  }
+
+  // Navigate to search when search icon is tapped
+  void _navigateToSearch() {
+    final navigationState = context.findAncestorStateOfType<AppRouterState>();
+    if (navigationState != null) {
+      navigationState.pushToCurrentTab(const SearchTab());
+    } else {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const SearchTab()),
       );
     }
   }
@@ -513,6 +530,39 @@ class _PrimaryAppBarState extends State<PrimaryAppBar> {
                                     : null,
                                 ),
                           ),
+                        ),
+                      ),
+                    ),
+                  // Optional custom action next to profile icon
+                  if (widget.profileAdjacentAction != null)
+                    Positioned(
+                      left: isRTL ? 68 : null,
+                      right: isRTL ? null : 68,
+                      top: 0,
+                      bottom: 0,
+                      child: Center(
+                        child: widget.profileAdjacentAction!,
+                      ),
+                    ),
+                  // Search icon positioned next to profile (mirrors profile placement)
+                  if (widget.showSearch)
+                    Positioned(
+                      left: isRTL
+                          ? (widget.profileAdjacentAction != null ? 112 : 68)
+                          : null,
+                      right: isRTL
+                          ? null
+                          : (widget.profileAdjacentAction != null ? 112 : 68),
+                      top: 0,
+                      bottom: 0,
+                      child: Center(
+                        child: IconButton(
+                          icon: Icon(
+                            Icons.search,
+                            color: Theme.of(context).iconTheme.color,
+                          ),
+                          onPressed: _navigateToSearch,
+                          tooltip: AppLocalizations.of(context)!.search,
                         ),
                       ),
                     ),

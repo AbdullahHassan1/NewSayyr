@@ -49,6 +49,7 @@ class DestinationCard extends StatelessWidget {
     
     // Photo handling with fallbacks
     String? photoUrl = place['photoUrl'] ?? place['imageUrl'];
+    String? assetImagePath = place['assetImage'];
 
     return GestureDetector(
       onTap: () => onTap(place),
@@ -64,8 +65,8 @@ class DestinationCard extends StatelessWidget {
             ),
           ],
         ),
-        // Set a fixed height for the container to avoid Expanded with unbounded height
-        height: 230, // Adjust this value as needed
+        // Slightly taller card to fit localized text without clipping
+        height: 238,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -75,7 +76,7 @@ class DestinationCard extends StatelessWidget {
                 ClipRRect(
                   borderRadius: const BorderRadius.vertical(top: Radius.circular(25)),
                   child: Container(
-                    height: 120,
+                    height: 124,
                     width: double.infinity,
                     color: ThemeUtils.getPlaceholderColor(context),
                     child: photoUrl != null && photoUrl.isNotEmpty
@@ -103,13 +104,25 @@ class DestinationCard extends StatelessWidget {
                             ),
                           ),
                         )
-                      : Center(
-                          child: Icon(
-                            placeIcon,
-                            size: 40,
-                            color: iconColor.withAlpha((0.7 * 255).round()),
-                          ),
-                        ),
+                      : (assetImagePath != null && assetImagePath.isNotEmpty)
+                          ? Image.asset(
+                              assetImagePath,
+                              fit: BoxFit.cover,
+                              errorBuilder: (context, error, stackTrace) => Center(
+                                child: Icon(
+                                  placeIcon,
+                                  size: 40,
+                                  color: iconColor.withAlpha((0.7 * 255).round()),
+                                ),
+                              ),
+                            )
+                          : Center(
+                              child: Icon(
+                                placeIcon,
+                                size: 40,
+                                color: iconColor.withAlpha((0.7 * 255).round()),
+                              ),
+                            ),
                   ),
                 ),
 
@@ -157,7 +170,7 @@ class DestinationCard extends StatelessWidget {
             
             // Place Details - Replace Expanded with Padding
             Padding(
-              padding: EdgeInsets.all(10),
+              padding: EdgeInsets.fromLTRB(10, 10, 10, 12),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min, // Use min to avoid expanding
@@ -172,13 +185,13 @@ class DestinationCard extends StatelessWidget {
                             fontWeight: FontWeight.bold,
                             fontFamily: 'ThmanyahSans',
                           ),
-                          maxLines: 1,
+                          maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                         ),
                       ),
                     ],
                   ),
-                  SizedBox(height: 2),
+                  SizedBox(height: 4),
                   // Add location icon next to address
                   Row(
                     children: [
@@ -192,7 +205,7 @@ class DestinationCard extends StatelessWidget {
                             fontSize: 12,
                             fontFamily: 'ThmanyahSans',
                           ),
-                          maxLines: 1,
+                          maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                         ),
                       ),

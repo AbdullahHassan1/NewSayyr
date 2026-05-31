@@ -1538,6 +1538,36 @@
     "description": "Sayyr's curated selections section title"
   },
   
+  "gamesAndActivities": "Explore Games and Activities",
+  "@gamesAndActivities": {
+    "description": "Games and activities section title"
+  },
+  
+  "noGamesAndActivities": "No nearby games and activities",
+  "@noGamesAndActivities": {
+    "description": "Empty state for games and activities"
+  },
+  
+  "hotelBooking": "Hotel Booking",
+  "@hotelBooking": {
+    "description": "Hotel booking tile title"
+  },
+
+  "ticketBooking": "Ticket Booking",
+  "@ticketBooking": {
+    "description": "Ticket booking tile title"
+  },
+  
+  "alqiddiyaNews": "AlQiddiya News",
+  "@alqiddiyaNews": {
+    "description": "AlQiddiya news label"
+  },
+  
+  "noNews": "No news available",
+  "@noNews": {
+    "description": "Empty state for news section"
+  },
+  
   "nearbyRestaurants": "Nearby Restaurants",
   "@nearbyRestaurants": {
     "description": "Nearby restaurants section title"

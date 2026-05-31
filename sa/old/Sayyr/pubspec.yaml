@@ -42,7 +42,9 @@ dependencies:
   location: ^8.0.0
   firebase_core: ^3.12.1
   flutter_launcher_icons: ^0.14.3
-  intl: ^0.20.2
+  intl: ^0.19.0
+  # pinned to 0.19.0 to match flutter_localizations in the SDK
+  # pinned to 0.19.0 to match flutter_localizations in the SDK
   shimmer: ^3.0.0
   firebase_auth: ^5.4.2
   cloud_firestore: ^5.6.3 
@@ -66,6 +68,7 @@ dependencies:
   reorderables: ^0.6.0
   uuid: ^4.5.1  # Add this line
   flutter_native_splash: ^2.4.6
+  qr_flutter: ^4.1.0
 
 dev_dependencies:
   flutter_test:
@@ -85,8 +88,6 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
-  config:
-    enable-swift-package-manager: false
   generate: true  # Enable localization generation
   uses-material-design: true
   assets:
@@ -101,44 +102,8 @@ flutter:
     - assets/icons/cultural/
     - assets/g-logo.png
 
-  # To add custom fonts to your application, add a fonts section here,
-  # in this "flutter" section. Each entry in this list should have a
-  # "family" key with the font family name, and a "fonts" key with a
-  # list giving the asset and other descriptors for the font. For
-  # example:
+  # Only include font families that exist in assets/fonts
   fonts:
-    - family: Cairo
-      fonts:
-        - asset: assets/fonts/Cairo-Regular.ttf
-        - asset: assets/fonts/Cairo-Light.ttf
-          weight: 300
-        - asset: assets/fonts/Cairo-ExtraLight.ttf
-          weight: 200
-        - asset: assets/fonts/Cairo-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/Cairo-SemiBold.ttf
-          weight: 600
-        - asset: assets/fonts/Cairo-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/Cairo-ExtraBold.ttf
-          weight: 800
-        - asset: assets/fonts/Cairo-Black.ttf
-          weight: 900
-    - family: Tajawal
-      fonts:
-        - asset: assets/fonts/Tajawal-Regular.ttf
-        - asset: assets/fonts/Tajawal-Light.ttf
-          weight: 300
-        - asset: assets/fonts/Tajawal-ExtraLight.ttf
-          weight: 200
-        - asset: assets/fonts/Tajawal-Medium.ttf
-          weight: 500
-        - asset: assets/fonts/Tajawal-Bold.ttf
-          weight: 700
-        - asset: assets/fonts/Tajawal-ExtraBold.ttf
-          weight: 800
-        - asset: assets/fonts/Tajawal-Black.ttf
-          weight: 900
     - family: ThmanyahSans
       fonts:
         - asset: assets/fonts/thmanyahsans-Regular.otf
