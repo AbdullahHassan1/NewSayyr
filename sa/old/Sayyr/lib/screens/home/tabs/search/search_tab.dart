@@ -9,12 +9,14 @@ import '../../../../widgets/search_bar.dart';
 import '../../../../services/destination_service.dart';
 import '../../../../services/location_service.dart';
 import '../../../../services/gemini_service.dart'; // Import GeminiService
+import '../../../../utils/custom_dining_places.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../destination_details.dart'; // Import DestinationDetailsScreen
 import '../../../../app/router.dart'; // Import AppRouter for accessing AppRouterState
 import 'dart:math'; // Import for distance calculation
 import '../../../../widgets/destination_card.dart'; // Add this import for the DestinationCard
+import '../explore/dining_place_details_page.dart';
 import 'category_page.dart'; // Import CategoryPage
 
 // Add ShimmerEffect widget for skeleton UI
@@ -357,7 +359,8 @@ class SearchTabState extends State<SearchTab> with TickerProviderStateMixin, Aut
       _searchQuery = query;
       _showSearchHistory = query.isEmpty;
     });
-    // Do not trigger search here
+
+    _debounceTimer?.cancel();
     if (query.isEmpty) {
       setState(() {
         _searchResults = [];
@@ -366,7 +369,14 @@ class SearchTabState extends State<SearchTab> with TickerProviderStateMixin, Aut
       });
       _saveClearedSearchState(); // Save the cleared state
       _loadInitialPlaces();
+      return;
     }
+
+    _debounceTimer = Timer(const Duration(milliseconds: 500), () {
+      if (mounted && _searchQuery.trim().isNotEmpty) {
+        _searchDestinations();
+      }
+    });
   }
 
   // Improved search functionality with suggestions
@@ -382,17 +392,67 @@ class SearchTabState extends State<SearchTab> with TickerProviderStateMixin, Aut
       _hasSearched = true;
       _showSearchHistory = false;
       _originalQuery = _searchQuery;
-// Clear previous processed keywords
     });
 
     try {
+      final customMatches = searchCustomDiningPlaces(_searchQuery, Localizations.localeOf(context).languageCode);
+      if (customMatches.isNotEmpty) {
+        final sortedCustom = _addDistanceAndSort(customMatches);
+        if (mounted) {
+          setState(() {
+            _searchResults = sortedCustom;
+            _isSearching = false;
+          });
+        }
+        return;
+      }
+
+      List<Map<String, dynamic>> results = [];
+
+      final String rawCacheKey = 'raw_search_${_searchQuery.trim().toLowerCase()}_${_searchLocation.latitude.toStringAsFixed(4)}_${_searchLocation.longitude.toStringAsFixed(4)}';
+      if (_resultsCache.containsKey(rawCacheKey) &&
+          _lastCacheUpdate != null &&
+          DateTime.now().difference(_lastCacheUpdate!) < const Duration(minutes: 5)) {
+        results = _resultsCache[rawCacheKey]!;
+      } else {
+        results = await _destinationService.searchPlacesByQuery(
+          location: _searchLocation,
+          query: _searchQuery,
+          radius: 5000,
+        ).timeout(_apiTimeout, onTimeout: () {
+          debugPrint('Raw query search request timed out for: $_searchQuery');
+          return [];
+        });
+        results = results.take(10).toList();
+        _resultsCache[rawCacheKey] = results;
+        _lastCacheUpdate = DateTime.now();
+      }
+
+      if (results.isNotEmpty) {
+        results = _addDistanceAndSort(results);
+
+        if (results.isNotEmpty) {
+          await _saveToSearchHistory(_originalQuery);
+        }
+
+        if (mounted) {
+          setState(() {
+            _searchResults = results;
+            _isSearching = false;
+          });
+
+          if (results.isNotEmpty) {
+            _saveSearchState();
+          }
+        }
+        return;
+      }
+
       String? placeType;
       String? searchKeyword;
 
-      // Always use AI – convert to keywords
-      setState(() { });
+      // Use AI as a fallback to refine the search when raw text search returns no results
       try {
-        // Use the convertToKeywords method which now returns a formatted string like "type=cafe&keyword=quiet+study"
         final aiParamsString = await _geminiService.convertToKeywords(
           _searchQuery, 
           userLocation: _userLocation
@@ -400,40 +460,22 @@ class SearchTabState extends State<SearchTab> with TickerProviderStateMixin, Aut
         
         // Parse the parameters from the returned string
         if (aiParamsString.contains('type=') && aiParamsString.contains('&keyword=')) {
-          // Extract the type parameter
           placeType = RegExp(r'type=([a-z_]+)').firstMatch(aiParamsString)?.group(1);
-          
-          // Extract the keyword parameter
           searchKeyword = RegExp(r'keyword=([a-zA-Z0-9\+_]+)').firstMatch(aiParamsString)?.group(1);
           
           if (placeType != null && searchKeyword != null) {
-            // Replace + with spaces for display
-            searchKeyword.replaceAll('+', ' ');
-            
-            setState(() {
-            });
+            searchKeyword = searchKeyword.replaceAll('+', ' ');
             
             debugPrint('Original query: $_searchQuery');
             debugPrint('Using type: $placeType, keywords: $searchKeyword');
           }
         } else {
           debugPrint('AI conversion did not return the expected format. Using original query.');
-          // Clear the processed keywords if fallback occurs
-          setState(() {
-          });
         }
       } catch (e) {
         debugPrint('Error converting query to keywords: $e');
-        // Clear the processed keywords on error
-        setState(() {
-        });
       } finally {
-        setState(() {
-// Stop AI processing indicator
-        });
       }
-
-      List<Map<String, dynamic>> results = [];
       
       // If we have valid AI parameters, search using type and keyword parameters
       if (_aiSearchEnabled && placeType != null && searchKeyword != null) {
@@ -1520,6 +1562,13 @@ class SearchTabState extends State<SearchTab> with TickerProviderStateMixin, Aut
     await _saveSearchState();
 
     if (!mounted) return;
+
+    if (place['isCustomDining'] == true) {
+      final routerState = AppRouter.of(context);
+      final detailsScreen = DiningPlaceDetailsPage(place: place);
+      routerState?.pushToCurrentTab(detailsScreen);
+      return;
+    }
     
     final routerState = AppRouter.of(context);
     final detailsScreen = DestinationDetailsScreen(

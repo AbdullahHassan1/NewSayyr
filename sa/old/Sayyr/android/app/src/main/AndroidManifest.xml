@@ -17,7 +17,7 @@
         android:icon="@mipmap/ic_launcher">
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyDGQ7ZQ227pijciO93nbTXGfbztSEwFous"/>
+            android:value="AIzaSyAEXquNYvaRdbXUyb0bdAOmbAOqu_sH0Qg"/>
         <!-- Add this for Android 9+ compatibility -->
         <meta-data
             android:name="com.google.android.gms.version"

@@ -30,6 +30,57 @@ class DestinationService {
     }
   }
 
+  Future<List<Map<String, dynamic>>> searchPlacesByQuery({
+    required LatLng location,
+    required String query,
+    int radius = 5000,
+  }) async {
+    await _ensureApiKey();
+    final languageCode = await _getLanguageCode();
+
+    try {
+      final trimmedQuery = query.trim();
+      if (trimmedQuery.isEmpty) {
+        return [];
+      }
+
+      debugPrint('Searching places by raw query: $trimmedQuery');
+
+      final url = Uri.parse(
+        'https://maps.googleapis.com/maps/api/place/textsearch/json'
+        '?query=${Uri.encodeComponent(trimmedQuery)}'
+        '&location=${location.latitude},${location.longitude}'
+        '&radius=$radius'
+        '&language=$languageCode'
+        '&key=$_apiKey'
+      );
+
+      final response = await _client.get(url).timeout(_requestTimeout, onTimeout: () {
+        debugPrint('Raw query search request timed out');
+        throw TimeoutException('API request timed out');
+      });
+
+      if (response.statusCode == 200) {
+        final data = json.decode(response.body);
+        if (data['status'] == 'OK' && data.containsKey('results')) {
+          final places = (data['results'] as List).map((place) => _formatLegacydestinationData(place)).toList();
+          debugPrint('Found ${places.length} places for raw query: $trimmedQuery');
+          places.sort((a, b) => (b['rating'] ?? 0.0).compareTo(a['rating'] ?? 0.0));
+          return places;
+        }
+
+        debugPrint('No raw query results: ${response.body.substring(0, min(200, response.body.length))}');
+        return [];
+      }
+
+      debugPrint('Raw query search failed: ${response.statusCode}');
+      return [];
+    } catch (e) {
+      debugPrint('Error searching places by raw query: $e');
+      return [];
+    }
+  }
+
   // Cache for travel times
   final Map<String, Map<String, dynamic>> _travelTimeCache = {};
   

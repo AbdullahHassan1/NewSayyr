@@ -5,9 +5,11 @@ import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:sayyr/utils/theme_utils.dart';
 import '../services/destination_service.dart';
 import '../services/gemini_service.dart';
+import '../utils/custom_dining_places.dart';
 import '../theme/app_colors.dart';
 import 'destination_card.dart';
 import '../screens/home/destination_details.dart';
+import '../screens/home/tabs/explore/dining_place_details_page.dart';
 import 'dart:math';
 
 class SearchSheet extends StatefulWidget {
@@ -132,6 +134,21 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
     setState(() {
       _searchQuery = query;
     });
+
+    _debounceTimer?.cancel();
+    if (query.trim().isEmpty) {
+      setState(() {
+        _searchResults = [];
+        _hasSearched = false;
+      });
+      return;
+    }
+
+    _debounceTimer = Timer(const Duration(milliseconds: 500), () {
+      if (mounted) {
+        _searchDestinations();
+      }
+    });
   }
 
   // Improved search functionality with suggestions
@@ -147,13 +164,43 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
     });
 
     try {
+      final customMatches = searchCustomDiningPlaces(_searchQuery, Localizations.localeOf(context).languageCode);
+      if (customMatches.isNotEmpty) {
+        final sortedCustom = _addDistanceAndSort(customMatches);
+        if (mounted) {
+          setState(() {
+            _searchResults = sortedCustom;
+            _isSearching = false;
+          });
+        }
+        return;
+      }
+
+      final rawResults = await _destinationService.searchPlacesByQuery(
+        location: _searchLocation,
+        query: _searchQuery,
+        radius: 5000,
+      ).timeout(_apiTimeout, onTimeout: () {
+        debugPrint('Raw query search request timed out for: $_searchQuery');
+        return [];
+      });
+
+      if (rawResults.isNotEmpty) {
+        final sortedRaw = _addDistanceAndSort(rawResults.take(10).toList());
+        if (mounted) {
+          setState(() {
+            _searchResults = sortedRaw;
+            _isSearching = false;
+          });
+        }
+        return;
+      }
+
       String? placeType;
       String? searchKeyword;
 
-      // Always use AI - convert to keywords
-      setState(() {});
+      // Use AI only as a fallback when the raw query returns no results
       try {
-        // Use the convertToKeywords method
         final aiParamsString = await _geminiService.convertToKeywords(
           _searchQuery, 
           userLocation: widget.userLocation
@@ -161,16 +208,11 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
         
         // Parse the parameters from the returned string
         if (aiParamsString.contains('type=') && aiParamsString.contains('&keyword=')) {
-          // Extract the type parameter
           placeType = RegExp(r'type=([a-z_]+)').firstMatch(aiParamsString)?.group(1);
-          
-          // Extract the keyword parameter
           searchKeyword = RegExp(r'keyword=([a-zA-Z0-9\+_]+)').firstMatch(aiParamsString)?.group(1);
           
           if (placeType != null && searchKeyword != null) {
-            // Replace + with spaces for display
-            searchKeyword.replaceAll('+', ' ');
-            
+            searchKeyword = searchKeyword.replaceAll('+', ' ');
             debugPrint('Original query: $_searchQuery');
             debugPrint('Using type: $placeType, keywords: $searchKeyword');
           }
@@ -409,6 +451,7 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
               child: TextField(
                 controller: _searchController,
                 focusNode: _searchFocusNode,
+                textDirection: _getTextDirection(_searchQuery),
                 decoration: InputDecoration(
                   hintText: l10n.searchForDestinations,
                   hintStyle: TextStyle(color: ThemeUtils.getSecondaryTextColor(context), fontFamily: 'ThmanyahSans'),
@@ -431,7 +474,6 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
                   disabledBorder: InputBorder.none,
                   contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
                 ),
-                textDirection: TextDirection.rtl,
                 onChanged: _handleSearchInput,
                 onSubmitted: (_) => _searchDestinations(),
               ),
@@ -440,6 +482,14 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
         ),
       ),
     );
+  }
+
+  TextDirection _getTextDirection(String text) {
+    final trimmed = text.trimLeft();
+    if (trimmed.isEmpty) return TextDirection.ltr;
+    final first = trimmed.runes.first;
+    if (first >= 0x0600 && first <= 0x06FF) return TextDirection.rtl;
+    return TextDirection.ltr;
   }
 
   // Build quick search chips for common queries
@@ -484,6 +534,16 @@ class _SearchSheetState extends State<SearchSheet> with SingleTickerProviderStat
 
   // Handle destination selection
   void _handleDestinationSelected(Map<String, dynamic> place) {
+    if (place['isCustomDining'] == true) {
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => DiningPlaceDetailsPage(place: place),
+        ),
+      );
+      return;
+    }
+
     if (widget.onDestinationSelected != null) {
       widget.onDestinationSelected!(place);
       Navigator.pop(context);

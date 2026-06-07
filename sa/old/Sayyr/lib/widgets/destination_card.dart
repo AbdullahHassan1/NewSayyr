@@ -65,8 +65,8 @@ class DestinationCard extends StatelessWidget {
             ),
           ],
         ),
-        // Slightly taller card to fit localized text without clipping
-        height: 238,
+        // Increased card height to prevent overflow
+        height: 260,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -169,111 +169,109 @@ class DestinationCard extends StatelessWidget {
             ),
             
             // Place Details - Replace Expanded with Padding
-            Padding(
-              padding: EdgeInsets.fromLTRB(10, 10, 10, 12),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min, // Use min to avoid expanding
-                children: [
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          place['name'] ?? l10n.unknown,
-                          style: TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.bold,
-                            fontFamily: 'ThmanyahSans',
+            Flexible(
+              child: Padding(
+                padding: EdgeInsets.fromLTRB(10, 10, 10, 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min, // Use min to avoid expanding
+                  children: [
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            place['name'] ?? l10n.unknown,
+                            style: TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.bold,
+                              fontFamily: 'ThmanyahSans',
+                            ),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
                           ),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                         ),
-                      ),
-                    ],
-                  ),
-                  SizedBox(height: 4),
-                  // Add location icon next to address
-                  Row(
-                    children: [
-                      Icon(Icons.location_on, size: 12, color: ThemeUtils.getSecondaryTextColor(context)),
-                      SizedBox(width: 4),
-                      Expanded(
-                        child: Text(
-                          place['address'] ?? 'عنوان غير متوفر',
-                          style: TextStyle(
-                            color: ThemeUtils.getSecondaryTextColor(context),
-                            fontSize: 12,
-                            fontFamily: 'ThmanyahSans',
+                      ],
+                    ),
+                    SizedBox(height: 3),
+                    // Add location icon next to address
+                    Row(
+                      children: [
+                        Icon(Icons.location_on, size: 11, color: ThemeUtils.getSecondaryTextColor(context)),
+                        SizedBox(width: 3),
+                        Expanded(
+                          child: Text(
+                            place['address'] ?? 'عنوان غير متوفر',
+                            style: TextStyle(
+                              color: ThemeUtils.getSecondaryTextColor(context),
+                              fontSize: 11,
+                              fontFamily: 'ThmanyahSans',
+                            ),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
                           ),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                         ),
-                      ),
-                    ],
-                  ),
-                  SizedBox(height: 6),
-                  // Place type and rating chips
-                  Row(
-                    children: [
-                      if (placeType.isNotEmpty)
-                        Container(
-                          padding: EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                          decoration: BoxDecoration(
-                            color: iconColor.withAlpha((0.1 * 255).round()),
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(placeIcon, size: 12, color: iconColor),
-                              SizedBox(width: 4),
-                              Text(
-                                getLocalizedPlaceType(context, placeType),
-                                style: TextStyle(
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.bold,
-                                  color: iconColor,
-                                  fontFamily: 'ThmanyahSans',
-                                ),
+                      ],
+                    ),
+                    SizedBox(height: 5),
+                    // Place type and rating chips
+                    SingleChildScrollView(
+                      scrollDirection: Axis.horizontal,
+                      child: Row(
+                        children: [
+                          if (placeType.isNotEmpty)
+                            Container(
+                              padding: EdgeInsets.symmetric(horizontal: 5, vertical: 2),
+                              decoration: BoxDecoration(
+                                color: iconColor.withAlpha((0.1 * 255).round()),
+                                borderRadius: BorderRadius.circular(6),
                               ),
-                            ],
-                          ),
-                        ),
-                      if (placeType.isNotEmpty) SizedBox(width: 8),
-                      if (place.containsKey('rating'))
-                        Container(
-                          padding: EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                          decoration: BoxDecoration(
-                            color: Colors.amber.withAlpha((0.1 * 255).round()),
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Icon(Icons.star, size: 12, color: Colors.amber),
-                              SizedBox(width: 2),
-                              Text(
-                                '${place['rating']}',
-                                style: TextStyle(
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.bold,
-                                  color: Colors.amber[700],
-                                  fontFamily: 'ThmanyahSans',
-                                ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(placeIcon, size: 10, color: iconColor),
+                                  SizedBox(width: 3),
+                                  Text(
+                                    getLocalizedPlaceType(context, placeType),
+                                    style: TextStyle(
+                                      fontSize: 9,
+                                      fontWeight: FontWeight.bold,
+                                      color: iconColor,
+                                      fontFamily: 'ThmanyahSans',
+                                    ),
+                                  ),
+                                ],
                               ),
-                            ],
-                          ),
-                        ),
-                      if (showChevron && !place.containsKey('rating'))
-                        Padding(
-                          padding: EdgeInsets.only(left: 4),
-                          child: Icon(Icons.chevron_right, size: 16, color: ThemeUtils.getSecondaryTextColor(context)),
-                        ),
-                      // Add a Spacer instead of using Expanded
-                      Spacer(),
-                    ],
-                  ),
-                ],
+                            ),
+                          if (placeType.isNotEmpty) SizedBox(width: 6),
+                          if (place.containsKey('rating'))
+                            Container(
+                              padding: EdgeInsets.symmetric(horizontal: 5, vertical: 2),
+                              decoration: BoxDecoration(
+                                color: Colors.amber.withAlpha((0.1 * 255).round()),
+                                borderRadius: BorderRadius.circular(6),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(Icons.star, size: 10, color: Colors.amber),
+                                  SizedBox(width: 2),
+                                  Text(
+                                    '${place['rating']}',
+                                    style: TextStyle(
+                                      fontSize: 9,
+                                      fontWeight: FontWeight.bold,
+                                      color: Colors.amber[700],
+                                      fontFamily: 'ThmanyahSans',
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ],

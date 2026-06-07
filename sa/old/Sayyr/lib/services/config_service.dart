@@ -1,6 +1,6 @@
 // import 'package:cloud_functions/cloud_functions.dart';
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
+import 'app_secrets.dart';
 
 class ConfigService {
   static ConfigService? _instance;
@@ -54,42 +54,19 @@ class ConfigService {
     if (!_isInitialized) {
       throw Exception('ConfigService not initialized. Call initialize() first.');
     }
-    
-    // Check cache first (unless force refresh)
+
     const keyName = 'GOOGLE_MAPS_API_KEY';
-    if (!forceRefresh && 
-        _keyCache.containsKey(keyName) && 
+    if (!forceRefresh &&
+        _keyCache.containsKey(keyName) &&
         _cacheExpiry.containsKey(keyName) &&
         _cacheExpiry[keyName]!.isAfter(DateTime.now())) {
       debugPrint('ConfigService: Using cached Google Maps API key');
       return _keyCache[keyName]!;
     }
-    
-    // Check if user is authenticated
-    final user = FirebaseAuth.instance.currentUser;
-    if (user == null) {
-      throw Exception('User must be authenticated to retrieve API keys');
-    }
-    
-    try {
-      // Call dedicated Firebase Function
-      // final callable = _functions.httpsCallable('getGoogleMapsApiKey');
-      // final result = await callable.call();
-      // 
-      // final value = result.data['value'] as String;
-      // 
-      // // Cache the value with expiry
-      // _keyCache[keyName] = value;
-      // _cacheExpiry[keyName] = DateTime.now().add(cacheTTL);
-      // 
-      // debugPrint('ConfigService: Retrieved Google Maps API key from Firebase Function');
-      
-      // TODO: Re-enable cloud_functions when dependency issues are resolved
-      throw Exception('Cloud Functions temporarily disabled. Please use API keys from environment variables.');
-    } catch (e) {
-      debugPrint('ConfigService: Error getting Google Maps API key from Firebase Function: $e');
-      throw Exception('Failed to retrieve Google Maps API key: $e');
-    }
+
+    _keyCache[keyName] = AppSecrets.googleMapApiKey;
+    _cacheExpiry[keyName] = DateTime.now().add(cacheTTL);
+    return AppSecrets.googleMapApiKey;
   }
   
   /// Get Gemini API key using dedicated function
@@ -97,43 +74,19 @@ class ConfigService {
     if (!_isInitialized) {
       throw Exception('ConfigService not initialized. Call initialize() first.');
     }
-    
-    // Check cache first (unless force refresh)
+
     const keyName = 'GEMINI_API_KEY';
-    if (!forceRefresh && 
-        _keyCache.containsKey(keyName) && 
+    if (!forceRefresh &&
+        _keyCache.containsKey(keyName) &&
         _cacheExpiry.containsKey(keyName) &&
         _cacheExpiry[keyName]!.isAfter(DateTime.now())) {
       debugPrint('ConfigService: Using cached Gemini API key');
       return _keyCache[keyName]!;
     }
-    
-    // Check if user is authenticated
-    final user = FirebaseAuth.instance.currentUser;
-    if (user == null) {
-      throw Exception('User must be authenticated to retrieve API keys');
-    }
-    
-    try {
-      // Call dedicated Firebase Function
-      // final callable = _functions.httpsCallable('getGeminiApiKey');
-      // final result = await callable.call();
-      // 
-      // final value = result.data['value'] as String;
-      // 
-      // // Cache the value with expiry
-      // _keyCache[keyName] = value;
-      // _cacheExpiry[keyName] = DateTime.now().add(cacheTTL);
-      // 
-      // debugPrint('ConfigService: Retrieved Gemini API key from Firebase Function');
-      // return value;
-      
-      // TODO: Re-enable cloud_functions when dependency issues are resolved
-      throw Exception('Cloud Functions temporarily disabled. Please use API keys from environment variables.');
-    } catch (e) {
-      debugPrint('ConfigService: Error getting Gemini API key from Firebase Function: $e');
-      throw Exception('Failed to retrieve Gemini API key: $e');
-    }
+
+    _keyCache[keyName] = AppSecrets.geminiApiKey;
+    _cacheExpiry[keyName] = DateTime.now().add(cacheTTL);
+    return AppSecrets.geminiApiKey;
   }
   
   /// Clear cache
